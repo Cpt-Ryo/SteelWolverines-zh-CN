@@ -8,14 +8,15 @@
 
 请前往 [GitHub Releases](https://github.com/Cpt-Ryo/SteelWolverines-zh-CN/releases) 下载最新成品：
 
-- 文件：`SteelWolverines_汉化润色版_v1.0.0.zip`（15,270,030 字节）
+- 文件：`SteelWolverines_zh-CN_v1.0.0.zip`（15,270,030 字节）
+- GitHub 资产使用 ASCII 下载名，页面上的中文显示标签为「Steel Wolverines 简体中文润色版 v1.0.0」；这是平台对文件名的规范化，压缩包与包内版本均为 v1.0.0。
 - ZIP SHA-256：`ceb39e3b2bcdd15fc45b5bb9e980b214301a87278c882eb9d6305a1b1c018a07`
 - 安装后 `zh.po` SHA-256：`7f155cb62b6d7b0e5d681f2e44d0dba2bbd0fe58afa52c76d76e5be3e954bc50`
 
 在 PowerShell 中校验下载的压缩包：
 
 ```powershell
-Get-FileHash -LiteralPath ".\SteelWolverines_汉化润色版_v1.0.0.zip" -Algorithm SHA256
+Get-FileHash -LiteralPath ".\SteelWolverines_zh-CN_v1.0.0.zip" -Algorithm SHA256
 ```
 
 ## v1.0.0 内容
