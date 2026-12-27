@@ -1,0 +1,369 @@
+# 拉脱维亚 2030+ v2.0 (Steel Wolverines) - 简体中文社区汉化
+# msgid is the English the game passes to Localization.t().
+msgid ""
+msgstr ""
+"Project-Id-Version: 拉脱维亚 2030+ v2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"X-Language-Name: 简体中文\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "12.7x99mm M8 API"
+msgstr "12.7×99 毫米 M8 API 穿甲燃烧弹"
+
+msgid "12.7x99mm armor-piercing incendiary round for the M2HB heavy machine gun. Effective against soft-skinned vehicles, infantry, and lightly armored targets."
+msgstr "M2HB 重机枪的 12.7x99 毫米穿甲燃烧弹。对无装甲车辆、步兵和轻装甲目标有效。"
+
+msgid "2-man Latvian Piorun MANPAD team. Infrared short-range air defence against drones, loitering munitions, helicopters and aircraft. Its seeker can barely lock an electric FPV quadcopter, so the team leaves those to rifles and guns."
+msgstr "两人拉脱维亚 Piorun 便携式防空导弹组。用于对无人机、巡飞弹、直升机和飞机进行红外近程防空。其导引头几乎无法锁定电动 FPV 四旋翼无人机，因此该小组将其留给步枪和机枪处理。"
+
+msgid "2A75 125mm Smoothbore"
+msgstr "2A75 125毫米滑膛炮"
+
+msgid "2S25 Sprut-SD"
+msgstr "2S25 Sprut-SD"
+
+msgid "30mm Mk44 Bushmaster "
+msgstr "30 毫米 Mk44 Bushmaster 机炮"
+
+msgid "3BK14M 125mm HEAT"
+msgstr "3BK14M 125 毫米破甲弹"
+
+msgid "4-man RBS-70 MANPADS team. Laser beam-riding Bolide missile."
+msgstr "四人 RBS-70 便携式防空导弹组。采用激光驾束制导的 Bolide 导弹。"
+
+msgid "40x46mm LV (NATO)"
+msgstr "40×46 毫米 LV（北约）"
+
+msgid "5.56 light machine gun; point/area 600 m on bipod."
+msgstr "5.56 轻机枪；两脚架点/面 600 米。"
+
+msgid "5.56x45mm NATO"
+msgstr "5.56×45 毫米 NATO"
+
+msgid "7.62mm coaxial MG"
+msgstr "7.62毫米并列机枪"
+
+msgid "7.62x51mm NATO"
+msgstr "7.62×51 毫米 NATO"
+
+msgid "A U.S. Army attack-helicopter pair for repeated support from a selected battle position. The missile-heavy load is suited to an armored threat, while the mixed load adds rockets for softer targets alongside the M230 cannon. Use reconnaissance to find worthwhile targets and terrain to limit exposure between engagements. The pair has a limited time on station and finite ammunition, so avoid spending its best missiles on low-value targets."
+msgstr "一对美国陆军攻击直升机，从选定战斗阵位反复支援。导弹为主的挂载适合装甲威胁，混合挂载在 M230 机炮之外增加对软目标的火箭弹。用侦察寻找值得的目标，用地形限制交战间暴露。该双机编队的留空时间和弹药有限，避免将最佳导弹用于低价值目标。"
+
+msgid "A battery of M109A5 155 mm self-propelled howitzers. Latvia operates the M109A5Ö (Austrian-upgraded M109A5) 155 mm self-propelled howitzer as the backbone of its artillery arm under the Latvian National Armed Forces' Mechanised Infantry Brigade."
+msgstr "一队 M109A5 155 毫米自行榴弹炮。拉脱维亚装备 M109A5Ö（奥地利升级型 M109A5）155 毫米自行榴弹炮，作为拉脱维亚国民武装力量机械化步兵旅炮兵部队的主力。"
+
+msgid "A battery of towed Tampella-pattern M/41D 120 mm mortars."
+msgstr "一队牵引式 Tampella 型 M/41D 120 毫米迫击炮。"
+
+msgid "A high-explosive fragmentation warhead for soft targets. It favours damage against infantry and lightly protected positions over penetrating vehicle armor. Choose it when the anti-armor load would spend penetration capability on a target that does not need it."
+msgstr "对软目标的高爆破片战斗部。偏好对步兵和轻防护阵地的伤害而非穿透车辆装甲。当反装甲装药会把穿深能力花在不需要的目标上时选它。"
+
+msgid "A thermobaric load that prioritises damage over armor penetration. It is intended for soft targets rather than fighting through heavy vehicle armor. Compared with the other Warmate options, it offers the highest listed direct damage but the least penetration; select it for the target, not simply for the larger damage number."
+msgstr "优先伤害而非装甲穿深的温压装药。用于软目标而非打穿重车辆装甲。与其他 Warmate 选项相比提供最高列明直接伤害但最少穿深；为目标选择，而非仅为更大伤害数字。"
+
+msgid "AG36"
+msgstr "AG36"
+
+msgid "AH-64E"
+msgstr "AH-64E 阿帕奇"
+
+msgid "AH-64E Apache Guardian"
+msgstr "AH-64E Apache Guardian"
+
+msgid "AN/APG-78 LONGBOW"
+msgstr "AN/APG-78 LONGBOW"
+
+msgid "APC"
+msgstr "装甲运兵车"
+
+msgid "ARTILLERY-LED"
+msgstr "火炮主导"
+
+msgid "Bolide"
+msgstr "Bolide 防空导弹"
+
+msgid "CG_HEAT_751"
+msgstr "84 毫米 HEAT 751"
+
+msgid "COMBINED ARMS"
+msgstr "诸兵种合成"
+
+msgid "Carl Gustaf"
+msgstr "Carl Gustaf"
+
+msgid "Combined arms, light armour, artillery led."
+msgstr "合成兵种、轻型装甲、炮兵主导。"
+
+msgid "Dismount Recce Section"
+msgstr "下车侦察组"
+
+msgid "Early 125mm HEAT round for the 2A46 smoothbore. ~420mm RHA penetration. Largely obsolete against modern composite armor, but retained by second-line and export operators."
+msgstr "2A46 滑膛炮的早期 125 毫米破甲弹。约 420 毫米 RHA 穿深。对现代复合装甲基本过时，但二线及出口用户保留。"
+
+msgid "Effective range 600 m; integral 3x optic plus 1x reflex."
+msgstr "有效射程 600 米；内置 3 倍光学加 1 倍反射。"
+
+msgid "Eight-man light infantry squad, that can be carried by the ASCOD, Patria, or Unimog."
+msgstr "八人轻步兵班，可由 ASCOD、Patria 或 Unimog 运载。"
+
+msgid "Fire Support Section"
+msgstr "火力支援班"
+
+msgid "Four-man Latvian HQ team."
+msgstr "四人拉脱维亚指挥小组。"
+
+msgid "Four-man assault team: G36 rifles, a Carl Gustaf with its loader and an AG36 grenadier."
+msgstr "四人突击小组：装备 G36 步枪、一具 Carl Gustaf 及其装填手，以及一名 AG36 榴弹发射手。"
+
+msgid "G36"
+msgstr "G36"
+
+msgid "GK-1 HEAT Warhead"
+msgstr "GK-1 破甲战斗部"
+
+msgid "GO-1 HE-FRAG Warhead"
+msgstr "GO-1 杀伤破片战斗部"
+
+msgid "GOBLIN UGV (M2 HMG)"
+msgstr "GOBLIN 无人车（M2 重机枪）"
+
+msgid "GTB-1 Thermobaric Warhead"
+msgstr "GTB-1 温压战斗部"
+
+msgid "H&K AG36 on the Latvian G36; 350 m area target."
+msgstr "拉脱维亚 G36 上安装的 H&K AG36；面目标射程 350 米。"
+
+msgid "HMG"
+msgstr "HMG"
+
+msgid "HQ Team"
+msgstr "指挥组"
+
+msgid "IFV"
+msgstr "步兵战车"
+
+msgid "LATVIA"
+msgstr "拉脱维亚"
+
+msgid "LATVIA (MNB-LTV)"
+msgstr "拉脱维亚（MNB-LTV）"
+
+msgid "LIGHT ARMOR"
+msgstr "轻型装甲"
+
+msgid "LOITERING_MUNITION"
+msgstr "巡飞弹"
+
+msgid "LTV ASCOD 2 Mednieks"
+msgstr "拉脱维亚 ASCOD 2 Mednieks 步兵战车"
+
+msgid "LTV Assault Team"
+msgstr "拉脱维亚突击小组"
+
+msgid "LTV Drone Operator Team"
+msgstr "拉脱维亚无人机操作员小组。"
+
+msgid "LTV Fire Team"
+msgstr "拉脱维亚火力小组"
+
+msgid "LTV HQ Team"
+msgstr "拉脱维亚指挥小组"
+
+msgid "LTV Harrier UGV "
+msgstr "拉脱维亚 Harrier 无人地面车辆。"
+
+msgid "LTV Infantry Section"
+msgstr "拉脱维亚步兵班"
+
+msgid "LTV LIJA UGV "
+msgstr "拉脱维亚 LIJA 无人地面车辆"
+
+msgid "LTV M/41D 120mm Mortar"
+msgstr "拉脱维亚 M/41D 120 毫米迫击炮"
+
+msgid "LTV M109A5 155mm"
+msgstr "拉脱维亚 M109A5 155 毫米自行榴弹炮"
+
+msgid "LTV M142 HIMARS"
+msgstr "拉脱维亚 M142 HIMARS 高机动火箭炮"
+
+msgid "LTV MANPADS Section"
+msgstr "拉脱维亚便携式防空导弹组"
+
+msgid "LTV PBAS FPV Drone"
+msgstr "拉脱维亚 PBAS FPV 无人机"
+
+msgid "LTV Patria 6x6 APC"
+msgstr "拉脱维亚 Patria 6x6 装甲输送车"
+
+msgid "LTV Piorun MANPADS Team"
+msgstr "拉脱维亚 Piorun 便携式防空导弹组"
+
+msgid "LTV RBS-70 MANPADS"
+msgstr "拉脱维亚 RBS-70 便携式防空导弹组"
+
+msgid "LTV Recon Patrol"
+msgstr "拉脱维亚侦察巡逻队"
+
+msgid "LTV Sniper Team"
+msgstr "拉脱维亚狙击小组"
+
+msgid "LTV Spike LR Team"
+msgstr "拉脱维亚 Spike LR 反坦克导弹小组"
+
+msgid "LTV U5023 4x4 truck"
+msgstr "拉脱维亚 U5023 4×4 卡车"
+
+msgid "LTV Warmate Loitering Munition"
+msgstr "拉脱维亚 Warmate 巡飞弹"
+
+msgid "Latvia"
+msgstr "拉脱维亚"
+
+msgid "Latvia is buying six M142 HIMARS launchers with deliveries targeted around 2027."
+msgstr "拉脱维亚正在采购 6 套 M142 HIMARS 发射装置，交付时间预计在 2027 年前后。"
+
+msgid "Latvian Sniper/Recce Team."
+msgstr "拉脱维亚狙击/侦察小组。"
+
+msgid "Latvian Unimog tactical truck. One driver operates the unarmored vehicle; its troop body seats one full squad or carries one UGV."
+msgstr "拉脱维亚 Unimog 战术卡车。一名驾驶员操作这辆无装甲车辆；其运兵车厢可容纳一个完整步兵班，或运载一辆无人地面车辆。"
+
+msgid "Latvian four-man fire team."
+msgstr "四人拉脱维亚火力小组。"
+
+msgid "Latvian four-man reconnaissance patrol: G36 rifles with thermal sights, an FN Minimi, an AG36 grenadier and a Carl Gustaf. Sees far, is hard to find and calls fire as a trained observer."
+msgstr "四人拉脱维亚侦察巡逻队：装备带热成像瞄准镜的 G36 步枪、一挺 FN Minimi、一名 AG36 榴弹发射手和一具 Carl Gustaf。视野远、难以被发现，并作为训练有素的观察员呼叫火力。"
+
+msgid "Latvian variant of the ASCOD 2 Hunter, with the Elbit Systems UT30 Mk2 remote turret."
+msgstr "拉脱维亚版 ASCOD 2 Hunter，配备 Elbit Systems UT30 Mk2 遥控炮塔。"
+
+msgid "Light Infantry Section"
+msgstr "轻步兵班"
+
+msgid "Logistics Troop"
+msgstr "后勤排"
+
+msgid "M136 AT4 HEAT"
+msgstr "M136 AT4 破甲弹"
+
+msgid "M136_AT4"
+msgstr "M136 AT4 反坦克火箭筒"
+
+msgid "M153 CROWS M2HB .50 cal"
+msgstr "M153 CROWS M2HB .50口径"
+
+msgid "M2HB 12.7mm (ZMU-05)"
+msgstr "M2HB 12.7 毫米（ZMU-05 遥控武器站）"
+
+msgid "M2HB 12.7mm HMG"
+msgstr "M2HB 12.7毫米重机枪"
+
+msgid "MELLS (SPIKE-LR2)"
+msgstr "MELLS（SPIKE-LR2）"
+
+msgid "Mech Infantry Section"
+msgstr "机械化步兵班"
+
+msgid "Mech Infantry Troop"
+msgstr "机械化步兵排"
+
+msgid "Minimi"
+msgstr "Minimi"
+
+msgid "Minimi 7.62"
+msgstr "Minimi 7.62"
+
+msgid "Minimi 7.62 Mk3 LMG; full-power round, lighter than a GPMG."
+msgstr "Minimi 7.62 Mk3 轻机枪；全威力弹，比通用机枪轻。"
+
+msgid "Mk22 PSR"
+msgstr "Mk22 PSR"
+
+msgid "Mossberg 500"
+msgstr "Mossberg 500"
+
+msgid "NATO"
+msgstr "北约"
+
+msgid "OPFOR"
+msgstr "敌方"
+
+msgid "PBAS EFP Warhead"
+msgstr "PBAS 爆炸成型弹丸战斗部"
+
+msgid "PIORUN_SAM"
+msgstr "Piorun 防空导弹"
+
+msgid "PKTM"
+msgstr "PKTM"
+
+msgid "PKTM 7.62mm"
+msgstr "PKTM 7.62 毫米"
+
+msgid "Piorun MANPAD"
+msgstr "Piorun 便携式防空导弹"
+
+msgid "Poland"
+msgstr "波兰"
+
+msgid "Polish MACRO-SYSTEM GOBLIN unmanned ground vehicle: a six-wheeled electric carrier (one motor per wheel) with an M2 12.7 mm heavy machine gun in WB Group's ZMU-05 remote weapon station, which also carries smoke launchers. Dedicated IFV/APC load or solo support unit; driven by radio, about 2 km at most, from a drone operator team (on foot or riding in a carrier), which must be on the map."
+msgstr "波兰 MACRO-SYSTEM GOBLIN 无人地面车：六轮电动载车（每轮一电机），配 WB 集团 ZMU-05 遥控武器站的 M2 12.7 毫米重机枪，该站还带烟幕发射器。专用步兵战车/装甲运兵车载荷或单独支援单位；由无线电驾驶，最多约 2 公里，来自必须在地图上的无人机操作员组（徒步或乘载车）。"
+
+msgid "Polish Warmate loitering munition (WB Group). Single-use kamikaze drone with selectable HEAT, HE-FRAG, or thermobaric warhead."
+msgstr "波兰 Warmate 巡飞弹（WB 集团）。单次使用自杀无人机，可选破甲、高爆破片或温压战斗部。"
+
+msgid "Purpose-Built Attritable System: a 10-inch one-way FPV drone."
+msgstr "Purpose-Built Attritable System：10 英寸单向 FPV 无人机。"
+
+msgid "RBS-70"
+msgstr "RBS-70 防空导弹"
+
+msgid "RBS-70 Bolide"
+msgstr "RBS-70 Bolide 防空导弹"
+
+msgid "Recce Section"
+msgstr "侦察班"
+
+msgid "Russia"
+msgstr "俄罗斯"
+
+msgid "SPG"
+msgstr "自行火炮"
+
+msgid "Spike LR2 ATGM"
+msgstr "Spike LR2 反坦克导弹"
+
+msgid "The 2S25 Sprut-SD is a Russian airborne self-propelled tank destroyer/light tank. It mounts a stabilized 125mm 2A75 smoothbore with tank ammunition and 9M119 Svir gun-launched ATGMs on a lightly armored amphibious tracked chassis."
+msgstr "2S25 Sprut-SD 是俄罗斯空降自行反坦克炮/轻型坦克。在轻装甲两栖履带底盘上装稳定 125 毫米 2A75 滑膛炮配坦克弹药和 9M119 Svir 炮射反坦克导弹。"
+
+msgid "The PBAS drone's EFP warhead for attacks on thinner vehicle armor. Its cage-defeat behaviour gives it a better chance against cages than a basic shaped charge, but neither interception nor a failed penetration is ruled out. Look for a suitable aspect instead of treating it as a heavy anti-tank missile."
+msgstr "PBAS 无人机攻击较薄车辆装甲的 EFP 战斗部。其破格栅行为比基础聚能装药对格栅有更好机会，但拦截或穿深失败都不排除。寻找合适方位而非当作重型反坦克导弹。"
+
+msgid "The Patria 6×6 is an amphibious six-wheeled armoured personnel carrier (APC) built locally in Valmiera, Latvia, serving as the backbone of the Latvian Land Forces' wheeled mobility modernization under the multinational Common Armoured Vehicle System (CAVS) program."
+msgstr "Patria 6×6 是一款两栖六轮装甲输送车（APC），在拉脱维亚瓦尔米耶拉本地生产，是拉脱维亚陆军在跨国通用装甲车辆系统（CAVS）计划下推进轮式机动现代化的主力装备。"
+
+msgid "The Warmate's anti-armor warhead, concentrating its effect on penetration. It is better suited to vehicles than the fragmentation or thermobaric alternatives, but attack direction and armor thickness still matter. Reserve it for a target that justifies consuming a loitering munition."
+msgstr "Warmate 的反装甲战斗部，把效果集中于穿深。比破片或温压替代更适合车辆，但攻击方向和装甲厚度仍重要。留给值得消耗巡飞弹的目标。"
+
+msgid "Three-soldier Latvian team: gunner, loader, and team leader. Armed with one Spike launcher, two SPIKE-LR2 missiles, and G36 rifles for the loader and team leader."
+msgstr "三人拉脱维亚小组：炮手、装填手和组长。装备一具 Spike 发射装置、两枚 SPIKE-LR2 导弹，装填手和组长携带 G36 步枪。"
+
+msgid "U.S. Army attack helicopters · pair\nHold a battle position for several turns"
+msgstr "美国陆军攻击直升机 · 双机编队\n坚守战斗阵位数回合"
+
+msgid "Warmate"
+msgstr "Warmate"
+
+msgid "Wheeled Infantry Section"
+msgstr "轮式步兵班"
+
+msgid "Wheeled Infantry Troop"
+msgstr "轮式步兵排"
+
+msgid "Wireless FPV Drone"
+msgstr "无线 FPV 无人机"
+

@@ -1,0 +1,663 @@
+# 加拿大 2030+ v2.0 (Steel Wolverines) - 简体中文社区汉化
+# msgid is the English the game passes to Localization.t().
+msgid ""
+msgstr ""
+"Project-Id-Version: 加拿大 2030+ v2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"X-Language-Name: 简体中文\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid ".300 Norma Magnum"
+msgstr ".300 Norma Magnum"
+
+msgid "120mm L/55A1 smoothbore"
+msgstr "120毫米 L/55A1 滑膛炮"
+
+msgid "165mm High Explosive Plastic round for the Demolition Gun on the Kermode AEV."
+msgstr "Kermode AEV 的 165 毫米爆破炮所用高爆塑性弹。"
+
+msgid "2-man Canadian Carl Gustaf MAAWS team."
+msgstr "两人加拿大 Carl Gustaf MAAWS 小组。"
+
+msgid "2-man Canadian Sniper/Observer Team."
+msgstr "两人加拿大狙击手/观察员小组。"
+
+msgid "4-man RBS-70 MANPADS team. Laser beam-riding Bolide missile."
+msgstr "四人 RBS-70 便携式防空导弹组。采用激光驾束制导的 Bolide 导弹。"
+
+msgid "40 mm"
+msgstr "40 毫米"
+
+msgid "40mm AGLS RWS"
+msgstr "40 毫米 AGLS 遥控武器站"
+
+msgid "40x46mm LV (NATO)"
+msgstr "40×46 毫米 LV（北约）"
+
+msgid "40x53 mm high-explosive dual-purpose grenade for the Bundeswehr's GMW (Heckler & Koch GMG) automatic grenade launcher, effective against infantry and light vehicles."
+msgstr "联邦国防军 GMW（Heckler & Koch GMG）自动榴弹发射器的 40x53 毫米高爆双用途榴弹，对步兵和轻车辆有效。"
+
+msgid "4x RBS-70 Launcher"
+msgstr "4× RBS-70 发射装置"
+
+msgid "5.56 light machine gun; point/area 600 m on bipod."
+msgstr "5.56 轻机枪；两脚架点/面 600 米。"
+
+msgid "5.56x45mm NATO"
+msgstr "5.56×45 毫米 NATO"
+
+msgid "7.62x51mm NATO"
+msgstr "7.62×51 毫米 NATO"
+
+msgid "7.62x51mm NATO belt"
+msgstr "7.62×51 毫米 NATO 弹链"
+
+msgid "7.62x51mm NATO machine-gun belt for coaxial weapons."
+msgstr "供并列武器使用的 7.62×51 毫米 NATO 机枪弹链。"
+
+msgid "8-man Canadian infantry section. "
+msgstr "八人加拿大步兵班。 "
+
+msgid "84 mm ASM509"
+msgstr "84 毫米 ASM509"
+
+msgid "84 mm HEAT 551"
+msgstr "84 毫米破甲 551"
+
+msgid "84 mm HEAT 751"
+msgstr "84 毫米破甲 751"
+
+msgid "84 mm HEAT 751 "
+msgstr "84 毫米 HEAT 751"
+
+msgid "A Royal Canadian Air Force Gripen flight. SEAD, Air-to-Air, Stand-Off, and CAS missions in template."
+msgstr "加拿大皇家空军的一支 Gripen 双机编队。可执行 SEAD、空战、防区外打击和近距空中支援（CAS）任务。"
+
+msgid "A US Foreign Military Sale was approved in Oct. 2025 in response to a Canadian request to buy 26 HIMARS launchers, 328 GMLRS pods, 64 ATACMS pods, and related equipment for approximately US$1.75 billion. The formal contract was reportedly signed in January 2026, and in April 2026 production of HIMARS for Canada was confirmed in DoD contract announcements. The Canadian Army is planning to take delivery of the first systems in 2029."
+msgstr "美国于 2025 年 10 月批准了一项对外军售，以回应加拿大购买 26 套 HIMARS 发射装置、328 个 GMLRS 发射舱、64 个 ATACMS 发射舱及相关设备的请求，总价值约 17.5 亿美元。据报道，正式合同于 2026 年 1 月签署；2026 年 4 月，美国国防部合同公告确认了为加拿大生产 HIMARS 的消息。加拿大陆军计划于 2029 年接收首批系统。"
+
+msgid "A gunner, assistant, and ammunition bearer crew the C16 40mm AGLS."
+msgstr "一名射手、一名副射手和一名弹药手操作 C16 40 毫米自动榴弹发射器。"
+
+msgid "AIM-120D"
+msgstr "AIM-120D 空空导弹"
+
+msgid "APC"
+msgstr "装甲运兵车"
+
+msgid "ARTILLERY-LED"
+msgstr "火炮主导"
+
+msgid "ASM"
+msgstr "反工事"
+
+msgid "AT Section"
+msgstr "反坦克班"
+
+msgid "Afghanit"
+msgstr "Afghanit"
+
+msgid "Air Defence"
+msgstr "防空"
+
+msgid "Air Defence Section"
+msgstr "防空班"
+
+msgid "An 81mm Mortar mounted on a JLTV chassis."
+msgstr "安装在 JLTV 底盘上的 81 毫米迫击炮。"
+
+msgid "An IFPC Increment 2 Enduring Shield launcher off the map, firing AIM-9X infrared missiles cued by a Sentinel radar. Short reach (16 km) but a deep magazine of 18 missiles."
+msgstr "图外的 IFPC Increment 2 Enduring Shield 发射器，发射由哨兵雷达引导的 AIM-9X 红外导弹。短射程（16 公里）但 18 枚导弹的深弹库。"
+
+msgid "Anti-tandem Cage"
+msgstr "反串联格栅"
+
+msgid "Barrett MRAD precision sniper rifle; 1,500 m in .300 Norma Magnum. Sniper class: it fills the sniper team's support slot but fires aimed single rounds, so a hit takes one man (sniper kill table) and it never anchors an all-weapons volley; bolt-action volume shows in miss_suppression."
+msgstr "巴雷特 MRAD 精确狙击步枪；.300 Norma Magnum 1500 米。狙击类：填补狙击组支援槽但发射瞄准单发，故一次命中带走一人（狙击击杀表），且从不锚定全武器齐射；栓动火力体现在 miss_suppression。"
+
+msgid "Benelli M4 A.I. Drone Guardian"
+msgstr "Benelli M4 A.I. Drone Guardian"
+
+msgid "Bolide"
+msgstr "Bolide 防空导弹"
+
+msgid "Built in the faction creator"
+msgstr "在阵营创建器中构建"
+
+msgid "C16_40MM_AGLS"
+msgstr "C16 40 毫米自动榴弹发射器"
+
+msgid "C26"
+msgstr "C26 CMAR 卡宾枪"
+
+msgid "C6"
+msgstr "C6 7.62 毫米并列机枪"
+
+msgid "C6 7.62mm"
+msgstr "C6 7.62 毫米并列机枪"
+
+msgid "C6A1 FLEX"
+msgstr "C6A1 FLEX 7.62 毫米通用机枪"
+
+msgid "C6A1 FLEX 7.62mm; full-power round, GPMG."
+msgstr "C6A1 FLEX 7.62 毫米；全威力弹，通用机枪。"
+
+msgid "CAN Assault Engineer Section"
+msgstr "加拿大突击工兵班"
+
+msgid "CAN Assault Team"
+msgstr "加拿大突击小组"
+
+msgid "CAN Badger C1 IFV"
+msgstr "加拿大 Badger C1 步兵战车"
+
+msgid "CAN Bolide"
+msgstr "加拿大 Bolide 防空导弹"
+
+msgid "CAN C16 40mm AGLS"
+msgstr "加拿大 C16 40 毫米自动榴弹发射器小组"
+
+msgid "CAN C26 CMAR"
+msgstr "加拿大 C26 CMAR 卡宾枪"
+
+msgid "CAN C6A1 FLEX 7.62mm"
+msgstr "加拿大 C6A1 FLEX 7.62 毫米通用机枪"
+
+msgid "CAN Drone Operator Team"
+msgstr "加拿大无人机操作员小组"
+
+msgid "CAN Drone Operator Team."
+msgstr "加拿大无人机操作员小组。"
+
+msgid "CAN Fire Support Section"
+msgstr "加拿大火力支援班"
+
+msgid "CAN Fire Team"
+msgstr "加拿大火力小组"
+
+msgid "CAN GPMG Team"
+msgstr "加拿大通用机枪小组"
+
+msgid "CAN GTB-2 THERMOBARIC Warhead"
+msgstr "加拿大 GTB-2 温压战斗部"
+
+msgid "CAN HQ Team"
+msgstr "加拿大指挥小组"
+
+msgid "CAN Harrier Mk2 UGV"
+msgstr "加拿大 Harrier Mk2 无人地面车辆"
+
+msgid "CAN Harrier UGV"
+msgstr "加拿大 Harrier 无人地面车辆"
+
+msgid "CAN Infantry Section"
+msgstr "加拿大步兵班"
+
+msgid "CAN JAS39 Gripen"
+msgstr "加拿大 JAS39 Gripen 战斗机"
+
+msgid "CAN JLTV 81mm SP Mortar"
+msgstr "加拿大 JLTV 81 毫米自行迫击炮"
+
+msgid "CAN JLTV HGC (CAN)"
+msgstr "加拿大 JLTV 重型火力车（CAN）"
+
+msgid "CAN JLTV RWS (CAN)"
+msgstr "加拿大 JLTV 遥控武器站车（CAN）"
+
+msgid "CAN Kermode AEV"
+msgstr "加拿大 Kermode 突击工程车"
+
+msgid "CAN LAV 6 ICV"
+msgstr "加拿大 LAV 6 步兵战车"
+
+msgid "CAN LAV 6 ICV MK2"
+msgstr "加拿大 LAV 6 步兵战车 MK2"
+
+msgid "CAN LAV ACSV"
+msgstr "加拿大 LAV ACSV 装甲输送车"
+
+msgid "CAN LAV ACSV AGLS"
+msgstr "加拿大 LAV ACSV AGLS 装甲输送车"
+
+msgid "CAN LAV ACSV OPV"
+msgstr "加拿大 LAV ACSV OPV 侦察车"
+
+msgid "CAN LAV AMS 120mm SP Mortar"
+msgstr "加拿大 LAV AMS 120 毫米自行迫击炮"
+
+msgid "CAN LAV Skyranger 30"
+msgstr "加拿大 LAV Skyranger 30 防空车"
+
+msgid "CAN Leopard 2A6M"
+msgstr "加拿大 Leopard 2A6M 主战坦克"
+
+msgid "CAN Leopard 2A8"
+msgstr "加拿大 Leopard 2A8 主战坦克"
+
+msgid "CAN M1083 MTV"
+msgstr "加拿大 M1083 MTV 战术卡车"
+
+msgid "CAN M123A1 HEP"
+msgstr "加拿大 M123A1 HEP 高爆塑性弹"
+
+msgid "CAN M1301 ISV"
+msgstr "加拿大 M1301 ISV 步兵输送车"
+
+msgid "CAN M142 HIMARS"
+msgstr "加拿大 M142 HIMARS 高机动火箭炮"
+
+msgid "CAN M72A7 LAW "
+msgstr "加拿大 M72A7 LAW 反坦克火箭筒"
+
+msgid "CAN M72ASM Anti Structure Munition"
+msgstr "加拿大 M72ASM 反结构弹药"
+
+msgid "CAN MAAWS Team"
+msgstr "加拿大 MAAWS 小组"
+
+msgid "CAN Ookpik Quadrotor Drone"
+msgstr "加拿大 Ookpik 四旋翼无人机"
+
+msgid "CAN Phoenix ASM Drone"
+msgstr "加拿大 Phoenix 反工事无人机"
+
+msgid "CAN RBS-70 MANPADS"
+msgstr "加拿大 RBS-70 便携式防空导弹组"
+
+msgid "CAN Recon Patrol"
+msgstr "加拿大侦察巡逻组"
+
+msgid "CAN Sabre Loitering Munition"
+msgstr "加拿大 Sabre 巡飞弹"
+
+msgid "CAN Sniper Team"
+msgstr "加拿大狙击小组"
+
+msgid "CAN Stalker PBAS FPV Drone"
+msgstr "加拿大 Stalker PBAS FPV 无人机"
+
+msgid "CANADA"
+msgstr "加拿大"
+
+msgid "CANADA (MNB-LTV)"
+msgstr "加拿大（MNB-LTV）"
+
+msgid "CANADA (MNB-LTV) FORCE"
+msgstr "加拿大（MNB-LTV）部队"
+
+msgid "CG_HEAT_551"
+msgstr "84 毫米 HEAT 551"
+
+msgid "CG_HEAT_751"
+msgstr "84 毫米 HEAT 751"
+
+msgid "COMBINED ARMS"
+msgstr "诸兵种合成"
+
+msgid "CROWS-J M2HB .50 cal"
+msgstr "CROWS-J M2HB .50口径"
+
+msgid "Can Spike LR2 Team"
+msgstr "加拿大 Spike LR2 反坦克导弹小组"
+
+msgid "Canada"
+msgstr "加拿大"
+
+msgid "Canada Dismount Recce Team"
+msgstr "加拿大下车侦察组"
+
+msgid "Canadian Combat Team"
+msgstr "加拿大战斗队"
+
+msgid "Canadian Forces M1278.Its M153 CROWS remote weapon station carries an M2 QCB .50 cal heavy machine gun, the gunner fighting from under armor through a stabilized day/thermal sight. Crew: 1 + 4 passengers. Credit for the texture goes to Mikey Night Owl, used with his permission. "
+msgstr "加拿大军队 M1278。其 M153 CROWS 遥控武器站装有一挺 M2 QCB 12.7 毫米重机枪，射手在装甲防护下通过稳定式昼夜/热成像瞄准镜作战。乘员：1 人 + 4 名载员。材质致谢：Mikey Night Owl，经其许可使用。 "
+
+msgid "Canadian Harrier 2 UGV. a six-wheeled electric carrier (one motor per wheel) with an M2 12.7 mm heavy machine gun, as well as two ASM launchers, in WB Group's ZMU-05 remote weapon station, which also carries smoke launchers. Dedicated IFV/APC load or solo support unit; driven by radio, about 2 km at most, from a drone operator team (on foot or riding in a carrier), which must be on the map."
+msgstr "加拿大 Harrier Mk2 无人地面车辆：六轮电动底盘（每个车轮各有一台电机），在 WB Group 的 ZMU-05 遥控武器站上安装一挺 M2 12.7 毫米重机枪和两具 ASM 发射装置；该武器站还集成烟幕弹发射器。可作为步兵战车/装甲输送车的专用载荷或独立支援单位；由无人机操作员小组通过无线电遥控，最远约 2 公里，该小组（徒步或乘坐装甲输送车）必须位于地图上。"
+
+msgid "Canadian Harrier UGV. a six-wheeled electric carrier (one motor per wheel) with an M2 12.7 mm heavy machine gun, as well as two Spike LR launchers, in WB Group's ZMU-05 remote weapon station, which also carries smoke launchers. Dedicated IFV/APC load or solo support unit; driven by radio, about 2 km at most, from a drone operator team (on foot or riding in a carrier), which must be on the map."
+msgstr "加拿大 Harrier 无人地面车辆：六轮电动底盘（每个车轮各有一台电机），在 WB Group 的 ZMU-05 遥控武器站上安装一挺 M2 12.7 毫米重机枪和两具 Spike LR 发射装置；该武器站还集成烟幕弹发射器。可作为步兵战车/装甲输送车的专用载荷或独立支援单位；由无人机操作员小组通过无线电遥控，最远约 2 公里，该小组（徒步或乘坐装甲输送车）必须位于地图上。"
+
+msgid "Canadian JLTV Heavy Guns Carrier fitted with the CROWS-J remote weapon station: an M2HB .50 cal plus a Spike LR launcher on the same stabilized mount. One missile is ready on the rail; reloading means a crewman working outside the vehicle, so it is slow. Crew: 2 + 2 passengers. Credit for the texture goes to Mikey Night Owl, used with his permission."
+msgstr "加拿大 JLTV 重型火力车，配备 CROWS-J 遥控武器站：在同一稳定基座上装有一挺 M2HB 12.7 毫米重机枪和一个 Spike LR 发射装置。导轨上备有一枚待发导弹；再装填需要一名乘员在车外操作，因此速度较慢。乘员：2 人 + 2 名载员。材质致谢：Mikey Night Owl，经其许可使用。"
+
+msgid "Canadian Kermode Assault Engineer Vehicle. The Kermode AEV is based on a heavily modified Leopard 2A6M hull. It's main function is to support infantry fighting in an urban environment.  The large turret was removed and replaced by the GDLS XM760 165mm Demolition Gun System. This system is a complete package that does not compromise hull integrity and is built around the low velocity 165mm Demolition Gun. The system features a carousel loader that holds a combination of 24 HEP and thermobaric anti structure munitions. An armoured box launcher can launch two Spike ATGMs or other similar weapons. Night vision and thermal optics are slaved to the gun system. Eight 76mm smoke launchers firing multispectral rounds completes the turret package.\n\nThe hull has a protected crew capsule that encompasses the commander, gunner, driver, and loader, as well as an option to carry two passengers. The hull has been upgraded to Leopard 2A8+ protection by the fitting of an all-aspect MEXAS composite applique package. Trophy APS is standard, and drone coutermeasures such as cages and jammers can be mounted. A VIRSS system and laser designator completes the Kermode AEV."
+msgstr "加拿大 Kermode 突击工程车。Kermode AEV 基于经过大幅改装的 Leopard 2A6M 车体，主要任务是在城市环境中支援步兵作战。原大型炮塔被拆除，换装 GDLS XM760 165 毫米爆破炮系统；该系统是一套完整组件，不破坏车体完整性，以低速 165 毫米爆破炮为核心。系统配有旋转式装填机，可混合装填 24 发 HEP 与温压反结构弹药。装甲箱式发射装置可发射两枚 Spike 反坦克导弹或其他类似武器。夜视和热成像光学设备与火炮系统随动。炮塔还集成八具发射多光谱弹药的 76 毫米烟幕弹发射器。\n\n车体设有受保护的乘员舱，可容纳车长、炮手、驾驶员和装填手，并可选搭载两名乘客。车体通过加装全向 MEXAS 复合装甲附加套件，升级至 Leopard 2A8+ 防护水平。Trophy 主动防护系统为标准配置，还可安装笼式装甲和干扰器等反无人机对抗措施。VIRSS 系统和激光指示器使 Kermode AEV 的配置更加完整。"
+
+msgid "Canadian Leopard 2A6M main battle tank with a four-person crew, reinforced modular protection, improved optronics, and the Rheinmetall L55A1 120mm gun. Its 37-round combat load uses DM73 APFSDS-T, DM11 programmable HE, and DM12A1 HEAT-MP. This 2A6M baseline does not carry Trophy."
+msgstr "加拿大 Leopard 2A6M 主战坦克，配备四人乘员组、强化模块化防护、改进型光电设备以及 Rheinmetall L55A1 120 毫米火炮。其 37 发携行弹药包括 DM73 APFSDS-T（尾翼稳定脱壳穿甲弹）、DM11 可编程高爆弹以及 DM12A1 HEAT-MP（多用途破甲弹）。该 2A6M 基准型未配备 Trophy。"
+
+msgid "Canadian Leopard 2A8 new-production main battle tank with a four-person crew, reinforced modular armor, improved sights and controls, the Rheinmetall L55A1 120mm gun, and factory-installed Trophy hard-kill active protection. It carries 42 main-gun rounds and retains two 7.62mm machine guns and sixteen smoke grenade dischargers."
+msgstr "加拿大 Leopard 2A8 新生产型主战坦克，配备四人乘员组、强化模块化装甲、改进的瞄准具与操控装置、Rheinmetall L55A1 120 毫米火炮，以及出厂安装的 Trophy 硬杀伤主动防护系统。该车携带 42 发主炮弹，并保留两挺 7.62 毫米机枪和十六具烟幕弹发射器。"
+
+msgid "Carbine barrel; 550 m with C79/ELCAN optic (400 m iron)."
+msgstr "卡宾枪管；配 C79/ELCAN 光学 550 米（机械 400 米）。"
+
+msgid "Carl Gustaf"
+msgstr "Carl Gustaf"
+
+msgid "Carl Gustaf 84 mm ASM 509 (Anti-Structure Munition). Enhanced high-explosive blast effects."
+msgstr "Carl Gustaf 84 毫米 ASM 509（反结构弹药）。增强的高爆冲击波效果。"
+
+msgid "Carl Gustaf M4"
+msgstr "Carl Gustaf M4"
+
+msgid "Combined arms,artillery-led, thermal-heavy. Multi-National Brigade - Latvia"
+msgstr "合成兵种、炮兵主导、热成像强化。驻拉脱维亚多国旅"
+
+msgid "Disposable anti-tank rocket carried by infantry."
+msgstr "由步兵携带的一次性反坦克火箭筒。"
+
+msgid "Eight-man Canadian Assault Engineer Section. "
+msgstr "八人加拿大突击工兵班。"
+
+msgid "Eight-man Canadian fire support section. "
+msgstr "八人加拿大火力支援班。 "
+
+msgid "Extra AT"
+msgstr "额外反坦克"
+
+msgid "FFV 551: the Carl Gustaf's rocket-assisted 84 mm HEAT round, about 400 mm of steel. Teams also carry HE and HEDP rounds for men and buildings."
+msgstr "FFV 551：卡尔·古斯塔夫的火箭助推 84 毫米破甲弹，约 400 毫米钢。组也携高爆和高爆双用途弹对人和建筑。"
+
+msgid "FFV 751: the Carl Gustaf's tandem 84 mm HEAT round, its precursor charge clearing reactive armour for about 500 mm of steel behind it. Teams also carry HE and HEDP rounds."
+msgstr "FFV 751：卡尔·古斯塔夫的串联 84 毫米破甲弹，前置装药清除反应装甲后约 500 毫米钢。组也携高爆和高爆双用途弹。"
+
+msgid "Field mod"
+msgstr "野战改装"
+
+msgid "Four-man Canadian C6 FLEX GPMG team."
+msgstr "四人加拿大 C6 FLEX 通用机枪小组。"
+
+msgid "Four-man Canadian HQ team."
+msgstr "四人加拿大指挥小组。"
+
+msgid "Four-man Canadian Spike LR Team."
+msgstr "四人加拿大 Spike LR 反坦克导弹小组。"
+
+msgid "Four-man Canadian assault team. "
+msgstr "四人加拿大突击小组。 "
+
+msgid "Four-man Canadian fire team."
+msgstr "四人加拿大火力小组。"
+
+msgid "Four-man Canadian reconnaissance patrol."
+msgstr "四人加拿大侦察巡逻组。"
+
+msgid "Fuel-air explosive warhead for the 165mm Demolition Gun on the CAN Kermode AEV."
+msgstr "供加拿大 Kermode AEV 的 165 毫米爆破炮使用的燃料空气（温压）战斗部。"
+
+msgid "GM Defense M1301 Infantry Squad Vehicle,a nine-seat open 4x4 built on a Chevrolet Colorado ZR2 chassis. Light enough to sling under a helicopter and fast across country, but it has no armor at all: rifle fire and fragments go straight through it."
+msgstr "GM Defense M1301 步兵班用车，一款九座敞篷 4×4，基于 Chevrolet Colorado ZR2 底盘打造。重量轻到可由直升机吊运，且越野速度快，但完全没有装甲：步枪火力和破片会直接穿透车体。"
+
+msgid "GMW 40x53mm HEDP"
+msgstr "GMW 40x53 毫米高爆双用途弹"
+
+msgid "GTB-2 THERMOBARIC Warhead"
+msgstr "GTB-2 温压战斗部"
+
+msgid "HMG"
+msgstr "HMG"
+
+msgid "HQ Section"
+msgstr "指挥班"
+
+msgid "Heavy stand-off cage\nPG-7/PG-7T drone protection"
+msgstr "重型防区外格栅\nPG-7/PG-7T 无人机防护"
+
+msgid "IFPC"
+msgstr "IFPC"
+
+msgid "IFPC Inc 2 Enduring Shield"
+msgstr "IFPC Inc 2 Enduring Shield"
+
+msgid "IFV"
+msgstr "步兵战车"
+
+msgid "ISR"
+msgstr "情报监视侦察"
+
+msgid "Improved Optics"
+msgstr "改进光学仪器"
+
+msgid "Infantry upgrade\n+2 AT rounds, or +1 missile"
+msgstr "步兵升级\n+2 发反坦克弹，或 +1 枚导弹"
+
+msgid "Infantry upgrade\n+2 hexes of sight, better spotting and identification"
+msgstr "步兵升级\n+2 六角格视野，更好的发现与识别"
+
+msgid "JAS 39"
+msgstr "JAS 39"
+
+msgid "KCE 30x173mm Revolver Cannon"
+msgstr "KCE 30x173毫米转膛炮"
+
+msgid "Kermode AEV turret roof blow-off panels"
+msgstr "Kermode AEV 炮塔顶部泄压板"
+
+msgid "LAV 6 ICV MK2: a Double-V-hull LAV 6 with the unmanned Medium Caliber Weapon System turret, an XM813 30mm Bushmaster and coaxial C6 MG. Three crew (driver, commander and gunner) plus can carry an eight-man ssection. The MK2 has significant upgrades over the original: a bolt-on MEXAS composite armour suite that increases protection against kinetic and chemical energy rounds by 25% across all surfaces; the Trophy Active Protection System; an armoured box launcher for four Spike LR ATGMs. The weight increase yields a decrease in top speed of roughly 10%."
+msgstr "LAV 6 步兵战车 MK2：采用双 V 形车底的 LAV 6，配备无人中型口径武器系统炮塔、一门 XM813 30 毫米 Bushmaster 机炮和并列 C6 机枪。三名乘员（驾驶员、车长和炮手），另可搭载一个八人步兵班。MK2 相比原版有重大升级：螺栓固定式 MEXAS 复合装甲套件使全车各表面对动能弹和化学能弹的防护提升 25%；Trophy 主动防护系统；一座可装填四枚 Spike LR 反坦克导弹的装甲箱式发射装置。重量增加使最高速度下降约 10%。"
+
+msgid "LAV 6 ICV: a Double-V-hull LAV 6 with the unmanned Medium Caliber Weapon System turret, an XM813 30mm Bushmaster and coaxial C6 MG. Three crew (driver, commander and gunner) plus an eight-man squad; the stabilized 30mm out-ranges the guns on BMPs and BTRs and gives Canadian infantry a direct-fire answer to enemy IFVs."
+msgstr "LAV 6 步兵战车：采用双 V 形车底的 LAV 6，配备无人中型口径武器系统炮塔、一门 XM813 30 毫米 Bushmaster 以及并列 C6 机枪。三名乘员（驾驶员、车长和炮手）外加一个八人步兵班；稳定化的 30 毫米炮射程超过 BMP 和 BTR 上的火炮，为加拿大步兵提供了对抗敌方步兵战车的直射火力手段。"
+
+msgid "LAV ACSV, Double-V hull. Two crew plus a eight-man infantry squad in an 8x8 that keeps up with the brigade on roads at close to 100 km/h. Armed with a Kongsberg 40mm AGLS weapons station; the hull stops heavy machine-gun fire and artillery fragments, not autocannon. Carries Spike LR reloads."
+msgstr "LAV ACSV 装甲输送车，双 V 形车底。两名乘员外加一个八人步兵班，采用 8×8 底盘，在公路上能以接近 100 公里/小时的速度跟上旅级部队。武器为一座 Kongsberg 40 毫米 AGLS 武器站；车体可挡住重机枪弹和炮弹破片，但挡不住机关炮。携带 Spike LR 再装填弹。"
+
+msgid "LAV ACSV, Double-V hull. Two crew plus a eight-man infantry squad in an 8x8 that keeps up with the brigade on roads at close to 100 km/h. Armed with an M2HB .50 cal on an M153 CROWS; the hull stops heavy machine-gun fire and artillery fragments, not autocannon. Carries Spike LR reloads."
+msgstr "LAV ACSV 装甲输送车，双 V 形车底。两名乘员外加一个八人步兵班，采用 8×8 底盘，在公路上能以接近 100 公里/小时的速度跟上旅级部队。武器为安装在 M153 CROWS 上的 M2HB 12.7 毫米重机枪；车体可挡住重机枪弹和炮弹破片，但挡不住机关炮。携带 Spike LR 再装填弹。"
+
+msgid "LAV Skyranger 30 hybrid short-range air-defence vehicle. Its 30x173mm KCE revolver cannon fires programmable AHEAD airburst ammunition, while four ready RBS-70 Bolide missiles extend the engagement envelope. AESA radar and optronic sensors provide autonomous 360-degree surveillance and fire control."
+msgstr "LAV Skyranger 30 是一款混合型近程防空车。其 30×173 毫米 KCE 转膛炮发射可编程 AHEAD 空爆弹，同时四枚待发的 RBS-70 Bolide 防空导弹可进一步扩大交战包线。AESA 雷达和光电传感器提供自主的 360 度监视与火控。"
+
+msgid "LOITERING_MUNITION"
+msgstr "巡飞弹"
+
+msgid "LRSS Ground Surveillance Radar "
+msgstr "LRSS 地面监视雷达 "
+
+msgid "Leopard 2 turret-bustle blow-off panels"
+msgstr "豹 2 炮塔尾舱泄压板"
+
+msgid "Light Infantry Troop"
+msgstr "轻步兵排"
+
+msgid "Logistics Troop"
+msgstr "后勤排"
+
+msgid "M123A1 HEP"
+msgstr "M123A1 HEP 高爆塑性弹"
+
+msgid "M153 CROWS M2HB .50 cal"
+msgstr "M153 CROWS M2HB .50口径"
+
+msgid "M2HB 12.7mm HMG"
+msgstr "M2HB 12.7毫米重机枪"
+
+msgid "M320"
+msgstr "M320"
+
+msgid "M3A1 MAAWS"
+msgstr "M3A1 MAAWS"
+
+msgid "M72 LAW"
+msgstr "M72 LAW"
+
+msgid "M72A7 LAW (CAN)"
+msgstr "M72A7 LAW（加拿大）"
+
+msgid "M72ASM"
+msgstr "M72ASM 发射器"
+
+msgid "M72ASM: a 66 mm unguided rocket in a sealed, disposable tube, carrying a thermobaric (fuel-air) fill. It has no armor penetration to speak of; its overpressure wave reaches into buildings, trenches and fighting positions that would stop fragments, and it wrecks soft-skinned and very lightly armored vehicles. Iron-sight reach is about 200 m."
+msgstr "M72ASM：一种封装在一次性发射筒内的 66 毫米无制导火箭弹，装填温压（燃料空气）战斗部。它几乎没有穿甲能力；其超压波可以进入破片会被阻挡的建筑物、战壕和战斗阵地，并能摧毁软皮和极轻装甲车辆。机械瞄具射程约 200 米。"
+
+msgid "MBT"
+msgstr "主战坦克"
+
+msgid "MG3"
+msgstr "MG3 7.62 毫米通用机枪"
+
+msgid "MG3 7.62mm coaxial MG"
+msgstr "MG3 7.62毫米并列机枪"
+
+msgid "MG3 7.62mm commander's MG"
+msgstr "MG3 7.62毫米车长机枪"
+
+msgid "MLRS"
+msgstr "MLRS"
+
+msgid "MLRS M30A1"
+msgstr "MLRS M30A1 制导火箭弹"
+
+msgid "Mech Infantry Section"
+msgstr "机械化步兵班"
+
+msgid "Mech Infantry Troop"
+msgstr "机械化步兵排"
+
+msgid "Minimi"
+msgstr "Minimi"
+
+msgid "Minimi 7.62"
+msgstr "Minimi 7.62"
+
+msgid "Minimi 7.62 Mk3 LMG; full-power round, lighter than a GPMG."
+msgstr "Minimi 7.62 Mk3 轻机枪；全威力弹，比通用机枪轻。"
+
+msgid "Mk22 PSR"
+msgstr "Mk22 PSR"
+
+msgid "Mk44 Bushmaster II 30mm"
+msgstr "Mk44 Bushmaster II 30毫米机炮"
+
+msgid "Mossberg 500"
+msgstr "Mossberg 500"
+
+msgid "Motorized Troop"
+msgstr "摩托化排"
+
+msgid "Mounted Infantry Section"
+msgstr "乘车步兵班"
+
+msgid "NATO"
+msgstr "北约"
+
+msgid "Off-map SAM launcher, Sentinel radar cueing\nAIM-9X (IR) · 16 km · 18 missiles"
+msgstr "图外防空导弹发射器，Sentinel 雷达指示\nAIM-9X（红外）· 16 km · 18 枚导弹"
+
+msgid "Oshkosh M1083A1P2 MTV (Medium Tactical Vehicle). A Caterpillar C7 diesel gives it 94 km/h on the road and a 10,000 lb (4,536 kg) payload across country. One driver operates it from the three-seat cab; with the troop seat kit on its drop-side bed it seats sixteen dismounts, or it carries one UGV. Unarmored: small arms, fragments and mines go through the cab and the bed alike. Carries Spike LR reloads."
+msgstr "Oshkosh M1083A1P2 MTV（中型战术车辆）。Caterpillar C7 柴油发动机使其公路速度达到 94 公里/小时，越野载重达 10,000 磅（4,536 千克）。一名驾驶员在三座驾驶室中操作该车；在可翻下侧板的货厢上安装运兵座椅套件后，可搭载十六名步兵，或运载一辆无人地面车辆。无装甲防护：轻武器火力、破片和地雷都能轻易穿透驾驶室与货厢。携带 Spike LR 再装填弹。"
+
+msgid "PBAS ASM Warhead"
+msgstr "PBAS 反工事战斗部"
+
+msgid "PBAS EFP Warhead"
+msgstr "PBAS 爆炸成型弹丸战斗部"
+
+msgid "Phoenix ASM Drone's thermobaric warhead provides blast effect vs troops in structures."
+msgstr "Phoenix 反工事无人机的温压战斗部可对建筑物内的步兵产生爆炸杀伤效果。"
+
+msgid "Purpose-Built Attritable System: a 10-inch one-way FPV drone with a thermobaric warhead and safe-arm unit."
+msgstr "Purpose-Built Attritable System：一型 10 英寸单向 FPV 无人机，配备温压战斗部和保险解除装置。"
+
+msgid "Purpose-Built Attritable System: a 10-inch one-way FPV drone with an explosively formed penetrator and safe-arm unit."
+msgstr "专用消耗型系统（PBAS）：一架 10 英寸单向 FPV 无人机，配备爆炸成形弹丸（EFP）和保险解除装置。"
+
+msgid "RBS-70"
+msgstr "RBS-70 防空导弹"
+
+msgid "RBS-70 "
+msgstr "RBS-70 "
+
+msgid "RBS-70 Bolide"
+msgstr "RBS-70 Bolide 防空导弹"
+
+msgid "RBS-70 laser guided surface-to-air missile. It provides short-range defence against UAVs, helicopters, and low-flying aircraft."
+msgstr "RBS-70 激光制导防空导弹。它为无人机、直升机和低空飞行的飞机提供短程防御。"
+
+msgid "RCAF · flight of 2\nPick the loadout: CAP or CAS"
+msgstr "加拿大皇家空军 · 双机编队\n选择挂载方案：制空（CAP）或近距空中支援（CAS）"
+
+msgid "Rafael's fire-and-forget / fire-and-observe ATGM (EuroSpike in Germany and Lithuania, Mesko's licence in Poland) with a tandem warhead and top attack against MBTs. Man-in-the-loop guidance via fiber optic; 5.5 km from the ground or a vehicle."
+msgstr "拉斐尔发射后不管/发射后观察反坦克导弹（德国和立陶宛的 EuroSpike，波兰 Mesko 许可），配串联战斗部和攻顶对主战坦克。光纤人在回路制导；地面或车辆 5.5 公里。"
+
+msgid "Recce Section"
+msgstr "侦察班"
+
+msgid "Recce Troop"
+msgstr "侦察排"
+
+msgid "SP AA Section"
+msgstr "自行防空班"
+
+msgid "SPG"
+msgstr "自行火炮"
+
+msgid "SPIKE-LR2 ATGM"
+msgstr "SPIKE-LR2 反坦克导弹"
+
+msgid "SPIKE-LR2 ATGM (tandem HEAT)"
+msgstr "SPIKE-LR2 反坦克导弹（串联破甲）"
+
+msgid "SPIKE_LR2"
+msgstr "SPIKE_LR2"
+
+msgid "Sabre"
+msgstr "Sabre"
+
+msgid "Support Weapons Section"
+msgstr "支援武器班"
+
+msgid "THERMAL-HEAVY"
+msgstr "热成像为主"
+
+msgid "Tandem HEAT Warhead"
+msgstr "串联破甲战斗部"
+
+msgid "Tank Section"
+msgstr "坦克班"
+
+msgid "Tank Troop"
+msgstr "坦克排"
+
+msgid "The Badger C1 IFV carries 6 soldiers and features a 30mm Bushmaster II autocannon with SPIKE-LR2 ATGMs. The baseline amphibious configuration has STANAG Level 4 frontal hull and Level 3 side protection; the unmanned ZSSW-30 turret has lighter protection. (Notional build)"
+msgstr "Badger C1 步兵战车可搭载 6 名士兵，装备一门 30 毫米 Bushmaster II 机关炮和 SPIKE-LR2 反坦克导弹。基础两栖构型的车体正面达到 STANAG 4 级防护、侧面为 3 级；无人 ZSSW-30 炮塔的防护较弱。（概念性配置）"
+
+msgid "The Canadian Army's ground surveillance radar capability on the LAV 6.0 is delivered through the Light Armoured Vehicle Reconnaissance Surveillance System (LRSS) project, which integrates a mast-mounted radar and electro-optical/infrared suite onto 66 modernized vehicles."
+msgstr "加拿大陆军在 LAV 6.0 上的地面监视雷达能力通过轻型装甲车侦察监视系统（LRSS）项目实现，该项目将桅杆式雷达和光电/红外套件集成到 66 辆现代化车辆上。"
+
+msgid "The PBAS drone's EFP warhead for attacks on thinner vehicle armor. Its cage-defeat behaviour gives it a better chance against cages than a basic shaped charge, but neither interception nor a failed penetration is ruled out. Look for a suitable aspect instead of treating it as a heavy anti-tank missile."
+msgstr "PBAS 无人机攻击较薄车辆装甲的 EFP 战斗部。其破格栅行为比基础聚能装药对格栅有更好机会，但拦截或穿深失败都不排除。寻找合适方位而非当作重型反坦克导弹。"
+
+msgid "The Switchblade 600's only warhead: a tandem shaped charge in the Javelin's class, fired down onto the roof. The leading charge clears reactive armor or a cope cage before the main jet. Wasted on infantry; keep it for armor."
+msgstr "Switchblade 600 的唯一战斗部：标枪级的串联聚能装药，向下射向车顶。前置装药在主射流前清除反应装甲或格栅装甲。对步兵浪费；留给装甲。"
+
+msgid "The turreted AMS 120mm Mortar mounted on the ACSV hull. A short set-up make it the fastest-answering fires a battle group has: smoke screens and HE on infantry and light vehicles close in front of the line."
+msgstr "炮塔式 AMS 120 毫米迫击炮安装在 ACSV 底盘上。较短的展开时间使其成为战斗群中反应最快的火力：能在战线前方近距离为步兵和轻型车辆布设烟幕并投射高爆弹。"
+
+msgid "Tripod-mounted automatic grenade launcher."
+msgstr "三脚架架设的自动榴弹发射器。"
+
+msgid "Trophy"
+msgstr "Trophy"
+
+msgid "U.S. AeroVironment Switchblade 600, the U.S. Army's LASSO loitering munition, also bought by Canada as Sabre. Tube-launched by a team behind the line: 15 kg, about 40 minutes and 40 km of flight, 110 km/h cruise. Day and thermal cameras; the operator can wave off a dive and pick another target."
+msgstr "美国 AeroVironment 公司的 Switchblade 600，即美国陆军的 LASSO 巡飞弹，加拿大也以 Sabre 之名采购。由战线后方的小组从发射筒发射：重 15 千克，飞行约 40 分钟、航程 40 公里，巡航速度 110 公里/小时。配备昼间与热成像摄像头；操作员可中止俯冲，改选其他目标。"
+
+msgid "U.S. M320 grenade launcher module on the M7; 350 m area target."
+msgstr "M7 上的美国 M320 榴弹发射器模块；面目标 350 米。"
+
+msgid "Unarmed reconnaissance quadrotor with thermal imaging. Provides observation while its battery and control link allow."
+msgstr "带热成像的无武装侦察四旋翼。在电池和控制链路允许时提供观察。"
+
+msgid "Wireless FPV Drone"
+msgstr "无线 FPV 无人机"
+
+msgid "XM813 Bushmaster 30mm (MCWS)"
+msgstr "XM813 Bushmaster 30毫米机炮（MCWS）"
+

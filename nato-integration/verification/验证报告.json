@@ -1,0 +1,110 @@
+{
+  "schema": "steel-wolverines-nato-integration-verification-v1",
+  "version": "0.1.0",
+  "base": "Cpt-Ryo/SteelWolverines-zh-CN v1.0.5",
+  "testEnvironment": "Independent copy: original PCK restored from backups, then Cpt-Ryo v1.0.5 patch_runtime.ps1 applied; temp locale/save; real game mods; not the live user PCK.",
+  "checks": {
+    "basePck": {
+      "size": 845944988,
+      "sha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056"
+    },
+    "patchedPck": {
+      "size": 845944988,
+      "sha256": "31cc4bf469c3213266bd878b415c0e059ccab672a5d37f8e4049f2f8411e0f1a"
+    },
+    "baseZhPo": {
+      "size": 1655023,
+      "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e"
+    },
+    "patchedZhPo": {
+      "size": 1668600,
+      "sha256": "4b169e6a7a1e6100d020241e6ba7ddd896d209b151345b4f455a1c8d2fee9594"
+    },
+    "storyKeysAdded": 22,
+    "msgidCountBase": 11650,
+    "msgidCountPatched": 11672,
+    "saveMigration": {
+      "leopardsMoved": 2,
+      "supportUnlockedBefore": 4,
+      "supportUnlockedAfter": 19
+    },
+    "uninstall": {
+      "pckRestored": true,
+      "zhPoRestored": true,
+      "modLocaleAndTitleRestored": true,
+      "saveNotRewound": true
+    }
+  },
+  "notCovered": [
+    "Full campaign playthrough",
+    "In-game visual read-through of all 22 story entries",
+    "All save branches",
+    "Other base versions"
+  ],
+  "files": {
+    "MERGE_NOTES.md": {
+      "size": 3509,
+      "sha256": "03cf37608c1558339e10af9042d8b336ce03c5723da0b8e95ef300e3677df595"
+    },
+    "PR说明.md": {
+      "size": 3108,
+      "sha256": "dd260f2521aa16dd67bffabd000c024b554f03d52b52aec34f7ca44723900661"
+    },
+    "README.md": {
+      "size": 8457,
+      "sha256": "326f379ec14d8b8900ab1e3abeb9a1a43b73971df46b241aa3ba4176c1a97f74"
+    },
+    "install.cmd": {
+      "size": 109,
+      "sha256": "ed95f35b416cd5867d4b96e4f2717db9a078de71166a4ec8098f3b1c1917d764"
+    },
+    "install.ps1": {
+      "size": 12793,
+      "sha256": "fccd1ad6e5275b94f9b61cc5f3255a8adddb7a9ae8989415ea4bb576e9d63af5"
+    },
+    "migrate_save.ps1": {
+      "size": 4588,
+      "sha256": "891d5fa8075c86ad18782e9da85a09740ff8fa55104845edb57f6610fe438452"
+    },
+    "uninstall.cmd": {
+      "size": 111,
+      "sha256": "deee178e629296af3a0ce85530831cfe37e271e552e34c0d46572ba2c0e83986"
+    },
+    "uninstall.ps1": {
+      "size": 6512,
+      "sha256": "e43f17c238f86d018170f7aa17c524832ef6b8c85147bbcd45c41fc881926585"
+    },
+    "payload/campaign.json": {
+      "size": 58911,
+      "sha256": "e8c207b6a66de3d8cdc13d7ec90d896b24c4675b5668d12fd8aeefd5b70aeeea"
+    },
+    "payload/campaign_manager.gdc": {
+      "size": 147970,
+      "sha256": "c342f4b73316660dc0ddf65b7cd4f4238badece6d60145873a900024fb2938de"
+    },
+    "payload/canada2_zh.po": {
+      "size": 33171,
+      "sha256": "c0720315bcb3267a92d98d6b5904c7656a0fb185941e09e5416f38914194eb39"
+    },
+    "payload/generated_campaign.gdc": {
+      "size": 38818,
+      "sha256": "68a779faaa9d0ccbf2ac7effaf2024006da3bca7f7e9ae9be8a5671725d7262f"
+    },
+    "payload/latvia_zh.po": {
+      "size": 14977,
+      "sha256": "bdee02f8387aacd771f202b446fceb4af0d94f07714cd34692b39dbe43dbc073"
+    },
+    "payload/manifest.json": {
+      "size": 3025,
+      "sha256": "31f45e9b84ad55fb23c34b83d8fff9fea63f5d484e6a57aac74234de93eddd09"
+    },
+    "payload/story_zh.po": {
+      "size": 13733,
+      "sha256": "5d2f870bfafa0871dd67cb7fd865da33d57a78d962c9123c5022eb44fee833a6"
+    },
+    "payload/story_zh_additions.json": {
+      "size": 13360,
+      "sha256": "cc041fe2e3acffdce3207cf9a664ecea78f099c24050adb9d106329332d26548"
+    }
+  }
+}

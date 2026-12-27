@@ -1,0 +1,78 @@
+{
+  "schema": "steel-wolverines-nato-integration-v1",
+  "version": "0.1.0",
+  "name": "NATO / Canada / Latvia campaign integration (add-on for Cpt-Ryo v1.0.5)",
+  "targetGameBuild": "0.8.6.2",
+  "base": {
+    "repo": "Cpt-Ryo/SteelWolverines-zh-CN",
+    "release": "v1.0.5",
+    "pckSize": 845944988,
+    "pckSha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056",
+    "dirOffset": 845290736,
+    "fileBase": 112,
+    "localeZhSha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
+    "localeZhSize": 1655023
+  },
+  "patched": {
+    "pckSize": 845944988,
+    "pckSha256": "31cc4bf469c3213266bd878b415c0e059ccab672a5d37f8e4049f2f8411e0f1a"
+  },
+  "entries": [
+    {
+      "path": "src/data/campaign.json",
+      "size": 58911,
+      "originalMd5": "4e6b40f32ec5183127f77d057da7fab6",
+      "patchedMd5": "5821722dcdc465c80a5421e8b3e559a6",
+      "file": "payload/campaign.json"
+    },
+    {
+      "path": "src/core/campaign_manager.gdc",
+      "size": 147970,
+      "originalMd5": "9286a720338cdbe94c4683c9515ea892",
+      "patchedMd5": "834aa7be56fb9304265cd69a0908f5d1",
+      "file": "payload/campaign_manager.gdc"
+    },
+    {
+      "path": "src/core/generated_campaign.gdc",
+      "size": 38818,
+      "originalMd5": "fb8047b4774e5fed3452775e2fc0c7ff",
+      "patchedMd5": "5b727679d7ba801e5fc696814c89537e",
+      "file": "payload/generated_campaign.gdc"
+    }
+  ],
+  "story": {
+    "file": "payload/story_zh.po",
+    "count": 22,
+    "description": "Delta only: 22 new keys for the NATO/Canada/Latvia campaign extension; Cpt-Ryo v1.0.5 zh.po is not replaced."
+  },
+  "mods": [
+    {
+      "id": "3864107161",
+      "po": "payload/canada2_zh.po",
+      "title": "加拿大 2030+ v2.0",
+      "backupTitle": "mod.json.before_zh"
+    },
+    {
+      "id": "3864130008",
+      "po": "payload/latvia_zh.po",
+      "title": "拉脱维亚 2030+ v2.0",
+      "backupTitle": "mod.json.before_zh"
+    }
+  ],
+  "saveMigration": {
+    "enabled": true,
+    "script": "migrate_save.ps1",
+    "description": "Move Canadian Leopards from additional_slots to platoon_tanks and add 15 allied support IDs to artillery_unlocked."
+  },
+  "installer": {
+    "install": "install.cmd",
+    "uninstall": "uninstall.cmd",
+    "requiresBase": "Cpt-Ryo v1.0.5 installed (PCK hash and zh.po hash checked)"
+  },
+  "notes": [
+    "Base v1.0.5 must be installed first. This add-on does not contain the base translation, fonts, or runtime scripts.",
+    "It replaces three original PCK entries in place (same size): campaign data, campaign_manager.gdc, generated_campaign.gdc. The Cpt-Ryo appended runtime directory is untouched.",
+    "It appends 22 new zh.po keys to the user locale and adds Canada/Latvia mod localization, mod titles, support/tank fixes, and optional save migration.",
+    "Uninstall restores the three PCK entries and the base zh.po/mod locale; it does not rewind campaign progress or save modifications."
+  ]
+}
