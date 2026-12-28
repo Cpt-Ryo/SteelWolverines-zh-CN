@@ -1,5 +1,5 @@
 # Steel Wolverines zh-CN localization: append-only runtime display patch for build 0.8.6.2.
-# Installs 16 compiled scripts into an authenticated original PCK v3 by appending aligned data
+# Installs 17 compiled scripts into an authenticated original PCK v3 by appending aligned data
 # and a new directory table, then directing the header to the new directory. Original data and
 # the original directory stay intact. The EXE, saves, settings, and game data are never edited.
 param(
@@ -16,7 +16,7 @@ if ([string]::IsNullOrWhiteSpace($LocaleDir)) {
 $manifestPath = Join-Path $PSScriptRoot 'payload\manifest.json'
 if (-not (Test-Path -LiteralPath $manifestPath -PathType Leaf)) { Write-Warning 'The patch manifest is missing. No PCK was changed.'; exit 1 }
 $manifest = [IO.File]::ReadAllText($manifestPath, [Text.Encoding]::UTF8) | ConvertFrom-Json
-if ($manifest.schema -ne 'steel-wolverines-append-patch-v1' -or @($manifest.scripts).Count -ne 16) { Write-Warning 'The patch manifest is not supported. No PCK was changed.'; exit 1 }
+if ($manifest.schema -ne 'steel-wolverines-append-patch-v1' -or @($manifest.scripts).Count -ne 17) { Write-Warning 'The patch manifest is not supported. No PCK was changed.'; exit 1 }
 $expectedOriginal = [string]$manifest.original.sha256
 $expectedPatched = [string]$manifest.patched.sha256
 $expectedOriginalSize = [long]$manifest.original.size
@@ -26,14 +26,17 @@ $expectedNewDir = [long]$manifest.patched.dirOffset
 $expectedFileBase = [long]$manifest.original.fileBase
 # Complete-repack builds v1.0.2/v1.0.1 can be replaced only after their original backup is verified.
 $previousFullHashes = @('0112a394981e0ae00d25f2819ff7a8152779fe442a742a5a35c6aa5f03807573','1b94090626da5e4de53d8fae4a905c731f8e69baec1abd35a95b87a4d4a047dc')
-# v1.0.4 and v1.0.3 append targets, superseded by this release. A full SHA-256 match authenticates an upgrade rollback.
+# v1.0.5, v1.0.4 and v1.0.3 append targets, superseded by this release. A full SHA-256 match authenticates an upgrade rollback.
+$previousV105PatchedHash = '98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056'
+$previousV105PatchedSize = [long]845944988
+$previousV105NewDir = [long]845290736
 $previousV104PatchedHash = '1a8400ea11e6a82a9f2b83f3b988330cb5bfe95bd8d1e9e64eaf4525e0d00bbe'
 $previousV104PatchedSize = [long]845944972
 $previousV104NewDir = [long]845290720
 $previousV103PatchedHash = 'a0d689a11c3f1bd99a9c6ae0186a0e22e3fc22e6c8dfc43f4a15618e31b305c7'
 $previousV103PatchedSize = [long]845896812
 $previousV103NewDir = [long]845242560
-$previousAppendedHashes = @($previousV104PatchedHash, $previousV103PatchedHash)
+$previousAppendedHashes = @($previousV105PatchedHash, $previousV104PatchedHash, $previousV103PatchedHash)
 $backupDir = Join-Path $LocaleDir 'compat-backup'
 $journalPath = Join-Path $backupDir 'runtime-append.journal.json'
 $fullBackup = Join-Path $backupDir 'SteelWolverines.pck.original.bak'
@@ -77,7 +80,7 @@ function Write-Journal($Obj) {
 function Read-Journal { return ([IO.File]::ReadAllText($journalPath,[Text.Encoding]::UTF8) | ConvertFrom-Json) }
 function Remove-Journal { if (Test-Path -LiteralPath $journalPath) { Remove-Item -LiteralPath $journalPath -Force } }
 function New-Journal([byte[]]$OriginalHeader,[string]$PatchMode,[string]$TempFile) {
-    return [ordered]@{ schema='steel-wolverines-append-journal-v1'; state='Preparing'; mode=$PatchMode; tempPath=$TempFile; version='1.0.5'; originalSize=$expectedOriginalSize; originalSha256=$expectedOriginal; patchedSize=$expectedPatchedSize; patchedSha256=$expectedPatched; originalDirOffset=$expectedOldDir; newDirOffset=$expectedNewDir; fileBase=$expectedFileBase; originalHeaderHex=(To-Hex $OriginalHeader) }
+    return [ordered]@{ schema='steel-wolverines-append-journal-v1'; state='Preparing'; mode=$PatchMode; tempPath=$TempFile; version='1.0.6'; originalSize=$expectedOriginalSize; originalSha256=$expectedOriginal; patchedSize=$expectedPatchedSize; patchedSha256=$expectedPatched; originalDirOffset=$expectedOldDir; newDirOffset=$expectedNewDir; fileBase=$expectedFileBase; originalHeaderHex=(To-Hex $OriginalHeader) }
 }
 function Check-Journal($J) {
     if ($J.schema -ne 'steel-wolverines-append-journal-v1' -or $J.originalSha256 -ne $expectedOriginal -or [long]$J.originalSize -ne $expectedOriginalSize -or $J.patchedSha256 -ne $expectedPatched -or [long]$J.newDirOffset -ne $expectedNewDir) { throw 'Undo journal does not match this patch manifest.' }
@@ -137,7 +140,8 @@ function Restore-AppendedByManifest([string]$Target) {
 function Restore-LegacyAppend([string]$Target) {
     # Upgrade only from an exact, hash-authenticated prior appended target. Restore the original header and length.
     $installedHash = Get-Sha256 $Target; $label=''; $priorSize=[long]0; $priorNewDir=[long]0
-    if ($installedHash -eq $previousV104PatchedHash) { $label='v1.0.4'; $priorSize=$previousV104PatchedSize; $priorNewDir=$previousV104NewDir }
+    if ($installedHash -eq $previousV105PatchedHash) { $label='v1.0.5'; $priorSize=$previousV105PatchedSize; $priorNewDir=$previousV105NewDir }
+    elseif ($installedHash -eq $previousV104PatchedHash) { $label='v1.0.4'; $priorSize=$previousV104PatchedSize; $priorNewDir=$previousV104NewDir }
     elseif ($installedHash -eq $previousV103PatchedHash) { $label='v1.0.3'; $priorSize=$previousV103PatchedSize; $priorNewDir=$previousV103NewDir }
     else { throw 'Installed PCK does not match a supported prior append target.' }
     $stream=$null
@@ -148,7 +152,7 @@ function Restore-LegacyAppend([string]$Target) {
         if ([BitConverter]::ToUInt64($h,32) -ne [uint64]$priorNewDir -or [Text.Encoding]::ASCII.GetString($h,0,4) -ne 'GDPC') { throw ('PCK is not at the verified ' + $label + ' appended directory offset; refusing upgrade rollback.') }
         $old=[BitConverter]::GetBytes([uint64]$expectedOldDir); [void]$stream.Seek(32,[IO.SeekOrigin]::Begin); $stream.Write($old,0,8); $stream.Flush($true); $stream.SetLength($expectedOriginalSize); $stream.Flush($true)
     } finally { if ($stream) { $stream.Dispose() } }
-    if ((Get-Sha256 $Target) -ne $expectedOriginal) { throw ('Could not reproduce the original PCK hash while preparing the v1.0.5 upgrade from ' + $label + '.') }
+    if ((Get-Sha256 $Target) -ne $expectedOriginal) { throw ('Could not reproduce the original PCK hash while preparing the v1.0.6 upgrade from ' + $label + '.') }
 }
 
 function Invoke-AppendPCK([string]$Path) {
@@ -194,7 +198,7 @@ if (-not (Test-Path -LiteralPath $target -PathType Leaf)) { Write-Warning 'Steel
 if ($LanguageOnly) { Show-Note 'Language-only mode: the runtime PCK, backup, and undo journal were not changed.'; exit 0 }
 
 if ($Mode -eq 'Status') {
-    $hash = Get-Sha256 $target; $label = 'unknown/other'; if ($hash -eq $expectedOriginal) { $label='original 0.8.6.2' } elseif ($hash -eq $expectedPatched) { $label='v1.0.5 append-only patch' } elseif ($hash -eq $previousV104PatchedHash) { $label='v1.0.4 append-only patch (upgrade available)' } elseif ($hash -eq $previousV103PatchedHash) { $label='v1.0.3 append-only patch (upgrade available)' } elseif ($previousFullHashes -contains $hash) { $label='older full-repack localization' }
+    $hash = Get-Sha256 $target; $label = 'unknown/other'; if ($hash -eq $expectedOriginal) { $label='original 0.8.6.2' } elseif ($hash -eq $expectedPatched) { $label='v1.0.6 append-only patch' } elseif ($hash -eq $previousV105PatchedHash) { $label='v1.0.5 append-only patch (upgrade available)' } elseif ($hash -eq $previousV104PatchedHash) { $label='v1.0.4 append-only patch (upgrade available)' } elseif ($hash -eq $previousV103PatchedHash) { $label='v1.0.3 append-only patch (upgrade available)' } elseif ($previousFullHashes -contains $hash) { $label='older full-repack localization' }
     Show-Note ('PCK: ' + $target); Show-Note ('Size: ' + (Get-Item -LiteralPath $target).Length); Show-Note ('SHA256: ' + $hash); Show-Note ('State: ' + $label); Show-Note ('Undo journal present: ' + (Test-Path -LiteralPath $journalPath -PathType Leaf)); if (Test-Path -LiteralPath $journalPath -PathType Leaf) { try { $jx=Read-Journal; Show-Note ('Journal mode/state: ' + $jx.mode + ' / ' + $jx.state) } catch { Show-Note 'Journal is unreadable.' } }; if (Test-Path -LiteralPath $fullBackup -PathType Leaf) { Show-Note ('Full original backup present: ' + ((Get-Sha256 $fullBackup) -eq $expectedOriginal)) }; exit 0
 }
 
@@ -232,8 +236,8 @@ try {
     $hash=Get-Sha256 $target
     if ($previousAppendedHashes -contains $hash) {
         if (@(Get-GameProcesses).Count -gt 0) { Write-Warning 'Close SteelWolverines before upgrading its PCK. Language files were already installed; PCK was not changed.'; exit 2 }
-        $oldLabel = if ($hash -eq $previousV104PatchedHash) { 'v1.0.4' } else { 'v1.0.3' }
-        Write-Output ('Detected the verified ' + $oldLabel + ' append-only patch; restoring the original before installing v1.0.5.')
+        $oldLabel = if ($hash -eq $previousV105PatchedHash) { 'v1.0.5' } elseif ($hash -eq $previousV104PatchedHash) { 'v1.0.4' } else { 'v1.0.3' }
+        Write-Output ('Detected the verified ' + $oldLabel + ' append-only patch; restoring the original before installing v1.0.6.')
         Restore-LegacyAppend $target; Remove-Journal; $hash=Get-Sha256 $target
         if ($hash -ne $expectedOriginal) { throw ('Upgrade rollback of ' + $oldLabel + ' did not reproduce the original PCK.') }
     }

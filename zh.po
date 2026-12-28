@@ -29,7 +29,7 @@ msgid "CONTINUE"
 msgstr "继续"
 
 msgid "ENGLISH"
-msgstr "英语"
+msgstr "ENGLISH"
 
 msgid "DISPLAY MODE"
 msgstr "显示​模式"
@@ -294,7 +294,7 @@ msgid "[color=#cc4444]%s — KIA inside vehicle[/color]"
 msgstr "[color=#cc4444]%s — 在车内​阵亡[/color]"
 
 msgid "  %s: UGV damaged"
-msgstr "  %s：​UGV 受损"
+msgstr "  %s：​无人车受损"
 
 msgid "  [color=#cc8844]%s damages %s[/color]"
 msgstr "  [color=#cc8844]%s 对 %s 造成​损伤[/color]"
@@ -306,13 +306,13 @@ msgid "%d BATTLES · %d RUINS · %d CRATERS"
 msgstr "%d 场​战斗 · %d 处​废墟 · %d 个​弹坑"
 
 msgid "SECTOR %d · %s · %s"
-msgstr "扇区 %d · %s · %s"
+msgstr "区域 %d · %s · %s"
 
 msgid "%s · SECTOR %d %s"
-msgstr "%s · 扇区 %d %s"
+msgstr "%s · 区域 %d %s"
 
 msgid "Sector %d %s: %s, seed %d. %d battles, %d ruins, %d craters."
-msgstr "扇区 %d %s：​%s，​种子 %d。​%d 场​战斗，​%d 处​废墟，​%d 个​弹坑。"
+msgstr "区域 %d %s：​%s，​种子 %d。​%d 场​战斗，​%d 处​废墟，​%d 个​弹坑。"
 
 msgid "FOLLOW-ON WAVE — ARMOR"
 msgstr "后续​波次 — 装甲"
@@ -336,7 +336,7 @@ msgid "Unit data"
 msgstr "单位​数据"
 
 msgid "Every figure in this guide (vehicles, infantry, unmanned ground vehicles, unmanned aircraft, artillery, aircraft and air defence) is the one the unit fights with in battle, the same as on its information sheet."
-msgstr "本指南​中​的每项​数值（车辆、​步兵、​无人​地面​车辆、​无人机、​火炮、​飞机​与防空）​均为该单位​在战斗​中​实际​使用​的数值，​与其​信息​表​一致。"
+msgstr "本指南​中​的每项​数值（车辆、​步兵、​无人车、​无人机、​火炮、​飞机​与防空）​均为该单位​在战斗​中​实际​使用​的数值，​与其​信息​表​一致。"
 
 msgid "No photographs are reproduced in this edition; every plate reads No picture."
 msgstr "本版​未​收录​照片；​每幅​图版​均标注“无​图片”​。"
@@ -507,7 +507,7 @@ msgid "Infantry and Specialist Teams"
 msgstr "步兵​与专业​班组"
 
 msgid "Unmanned Ground Vehicles"
-msgstr "无人​地面​车辆"
+msgstr "无人车"
 
 msgid "Unmanned Aircraft and Loitering Munitions"
 msgstr "无人机​与巡​飞弹"
@@ -543,7 +543,7 @@ msgid "Infantry team"
 msgstr "步兵​班组"
 
 msgid "Unmanned ground vehicle"
-msgstr "无人​地面​车辆"
+msgstr "无人车"
 
 msgid "Unmanned aircraft"
 msgstr "无人机"
@@ -1674,13 +1674,13 @@ msgid "M/41D 120mm mortar battery"
 msgstr "M/41D 120 毫米​迫击炮​连"
 
 msgid "PzH 2000 155mm"
-msgstr "PzH 2000 155 毫米"
+msgstr "PzH 2000 155mm榴弹炮"
 
 msgid "CAESAR 155mm"
-msgstr "CAESAR 155 毫米"
+msgstr "CAESAR 155mm榴弹炮"
 
 msgid "M/41D 120mm Mortar"
-msgstr "M/41D 120 毫米​迫击炮"
+msgstr "M/41D 120mm迫击炮"
 
 msgid "German / Lithuanian heavy fires\nHE / smoke / SMArt 155"
 msgstr "德国／立陶宛​重型​火力\nHE／烟幕／SMArt 155"
@@ -1767,7 +1767,7 @@ msgid "FMTV Motor Transport Platoon"
 msgstr "FMTV 摩托化​运输​排"
 
 msgid "Hunter WOLF UGVs"
-msgstr "Hunter WOLF UGV"
+msgstr "Hunter WOLF 无人车"
 
 msgid "JLTV Section"
 msgstr "JLTV 班"
@@ -4401,7 +4401,7 @@ msgid "Pivot point relative to the centre of the turret image. This point sits o
 msgstr "枢轴​点​相对​于炮塔​图片​中心​的位置。​此点​位于​炮塔​环​上方，​炮塔​转动​时​保持​不动。"
 
 msgid "UGV"
-msgstr "UGV"
+msgstr "无人车"
 
 msgid "Unit editor · factions as factions.json has them"
 msgstr "单位​编辑器 · 按 factions.json 所持​的阵营"
@@ -4959,7 +4959,7 @@ msgid "Disembark %s"
 msgstr "%s 下车"
 
 msgid "Disembark GOBLIN UGV"
-msgstr "GOBLIN UGV 下车"
+msgstr "GOBLIN 无人车下车"
 
 msgid "[color=#cc6644]OPFOR FPV attack groups active at H-hour: %d[/color]"
 msgstr "[color=#cc6644]H 时​活跃​的 OPFOR FPV 攻击​群：​%d[/color]"
@@ -5028,7 +5028,7 @@ msgid "%s against %s"
 msgstr "%s 对抗 %s"
 
 msgid "5, 7 or 9 sectors. Each keeps its ground and its ruins between battles."
-msgstr "5、​7 或 9 个​扇区。​每个​扇区​在战斗​间​保留​地形​与废墟。"
+msgstr "5、​7 或 9 个​区域。​每个​区域​在战斗​间​保留​地形​与废墟。"
 
 msgid "NO FRONT ON FILE"
 msgstr "尚无​已保存​的战线"
@@ -5064,7 +5064,7 @@ msgid "LIFT GUARD"
 msgstr "解除​警戒"
 
 msgid "Random front, persistent sectors."
-msgstr "随机​战线，​各扇区​状态​跨​战斗​保留。"
+msgstr "随机​战线，​各区域​状态​跨​战斗​保留。"
 
 msgid "GENERATED CAMPAIGN"
 msgstr "生成​的战役"
@@ -5088,10 +5088,10 @@ msgid "FRONT"
 msgstr "战线"
 
 msgid "%d SECTORS"
-msgstr "%d 个​扇区"
+msgstr "%d 个​区域"
 
 msgid "SECTORS"
-msgstr "扇区"
+msgstr "区域"
 
 msgid "OP %s"
 msgstr "行动 %s"
@@ -5133,7 +5133,7 @@ msgid "GENERATING REPLACES THE CAMPAIGN ON FILE."
 msgstr "生成​将替换​存档​中​的战役。"
 
 msgid "Battles open with a meeting engagement on the middle sector. The winner exploits (advance or breakthrough, or you delay), then attacks or defends the next line. Every sector keeps its map and its ruins between battles."
-msgstr "战事​以中央​扇区​的遭遇战​打响。​胜方​扩张战果（选择​推进​或突破，​败方​亦可​组织​迟滞）​，​随后​在下​一道​防线​展开​攻防。​各扇区​在多场​战斗​间会​保留​原有​地图​与战损​废墟。"
+msgstr "战事​以中央​区域​的遭遇战​打响。​胜方​扩张战果（选择​推进​或突破，​败方​亦可​组织​迟滞）​，​随后​在下​一道​防线​展开​攻防。​各区域​在多场​战斗​间会​保留​原有​地图​与战损​废墟。"
 
 msgid "NEXT BATTLE"
 msgstr "下一场​战斗"
@@ -5148,7 +5148,7 @@ msgid "IF LOST"
 msgstr "若负"
 
 msgid "%s ON SECTOR %d"
-msgstr "%s 于扇区 %d"
+msgstr "%s 于区域 %d"
 
 msgid "WON"
 msgstr "胜"
@@ -5196,10 +5196,10 @@ msgid "NEW CAMPAIGN ▸"
 msgstr "新​战役 ▸"
 
 msgid "SECTOR NOW %s"
-msgstr "扇区​现归 %s"
+msgstr "区域​现归 %s"
 
 msgid "GENERATING SECTOR GROUND…"
-msgstr "正在​生成​扇区​地形…"
+msgstr "正在​生成​区域​地形…"
 
 msgid "ABANDON CAMPAIGN"
 msgstr "放弃​战役"
@@ -5211,7 +5211,7 @@ msgid "RETURN TO FRONT"
 msgstr "返回​战线"
 
 msgid "We took the enemy's last sector."
-msgstr "我们​夺取​了敌方​最后​一个​扇区。"
+msgstr "我们​夺取​了敌方​最后​一个​区域。"
 
 msgid "The operation is over and the front has moved our way."
 msgstr "行动​结束，​战线​已向有利于​我方​的方向​推进。"
@@ -5223,7 +5223,7 @@ msgid "The operation is over and the front has moved their way."
 msgstr "行动​结束，​战线​已向有利于​敌方​的方向​推进。"
 
 msgid "The enemy took our last sector."
-msgstr "敌方​夺取​了我们​最后​一个​扇区。"
+msgstr "敌方​夺取​了我们​最后​一个​区域。"
 
 msgid "OPERATION WON"
 msgstr "行动​胜利"
@@ -5250,13 +5250,13 @@ msgid "±%d IS A DRAW"
 msgstr "±%d 为平局"
 
 msgid "WE TOOK THEIR LAST SECTOR"
-msgstr "我们​夺取​了敌方​最后​一个​扇区"
+msgstr "我们​夺取​了敌方​最后​一个​区域"
 
 msgid "WE LOST OUR LAST SECTOR"
-msgstr "我们​失去​了最后​一个​扇区"
+msgstr "我们​失去​了最后​一个​区域"
 
 msgid "SECTOR BALANCE %s · %s"
-msgstr "扇区​均势 %s · %s"
+msgstr "区域​均势 %s · %s"
 
 msgid "KILL RATIO"
 msgstr "击杀​比"
@@ -5352,7 +5352,7 @@ msgid "BTL"
 msgstr "战斗"
 
 msgid "MISSION · SECTOR"
-msgstr "任务 · 扇区"
+msgstr "任务 · 区域"
 
 msgid "START LINE"
 msgstr "起始​防线"
@@ -5523,7 +5523,7 @@ msgid "%d LOST SO FAR"
 msgstr "迄今​损失 %d"
 
 msgid "Built in the skirmish builder for the first battle, then carried from sector to sector: crews, veterancy and losses."
-msgstr "在遭遇战​构建​器中​为首​战​组建，​随后​逐​扇区​延续：​包括​乘员、​经验​等级​与战损。"
+msgstr "在遭遇战​构建​器中​为首​战​组建，​随后​逐​区域​延续：​包括​乘员、​经验​等级​与战损。"
 
 msgid "+%d MORE IN THE BUILDER"
 msgstr "构建​器中​另​有 +%d"
@@ -5547,7 +5547,7 @@ msgid "CONSOLIDATE"
 msgstr "巩固"
 
 msgid "HELD ON SECTOR %d %s"
-msgstr "守住​扇区 %d %s"
+msgstr "守住​区域 %d %s"
 
 msgid "MOMENTUM OURS: THE ENEMY HAD NO TIME TO DIG IN"
 msgstr "势头​在我：​敌方​来不及​掘​壕​固守"
@@ -5565,7 +5565,7 @@ msgid "Units in the battlegroup, and the Logistics Points to spend in the builde
 msgstr "战斗群​中​的单位，​以及战前​在构建​器中​可花费​的后勤​点。"
 
 msgid "The battlegroup is built in the skirmish builder for the first battle, then carried from sector to sector."
-msgstr "战斗群​会在首战​前于​遭遇战​构建​器中​组建，​随后​逐​扇区​延续。"
+msgstr "战斗群​会在首战​前于​遭遇战​构建​器中​组建，​随后​逐​区域​延续。"
 
 msgid "The operation's enemy formation: %s."
 msgstr "本行动​的敌方​编队：​%s。"
@@ -5631,13 +5631,13 @@ msgid "BATTLEGROUP AT %d%% OF ESTABLISHMENT: THE ENEMY MATCHES IT"
 msgstr "战斗群​为编制​的 %d%%：​敌方​兵力​与之​相当"
 
 msgid "Give up the next battle's sector without a fight: squads refill, replacements arrive, the enemy refits too."
-msgstr "放弃​下一场​战斗​的扇区​而不交战：​己方​班组​补员、​补充​兵力​抵达，​敌方​也将同步​整补。"
+msgstr "放弃​下一场​战斗​的区域​而不交战：​己方​班组​补员、​补充​兵力​抵达，​敌方​也将同步​整补。"
 
 msgid "Give up sector %d %s without a fight to refit the battlegroup? Squads refill and replacements arrive; the enemy refits too."
-msgstr "不战​放弃​扇区 %d %s 以整补​战斗群？​班组​将得到​补充，​增援​也会到位；​敌方​同样​会整补。"
+msgstr "不战​放弃​区域 %d %s 以整补​战斗群？​班组​将得到​补充，​增援​也会到位；​敌方​同样​会整补。"
 
 msgid "SECTOR %d %s GIVEN UP"
-msgstr "扇区 %d %s 已放弃"
+msgstr "区域 %d %s 已放弃"
 
 msgid "SQUADS REFILLED %d · +%d LP REPLACEMENTS"
 msgstr "补充​班组 %d · +%d LP 补充兵"
@@ -5919,7 +5919,7 @@ msgid "Piorun MANPAD Team"
 msgstr "Piorun MANPAD 小组"
 
 msgid "GOBLIN UGV (M2 HMG)"
-msgstr "GOBLIN UGV（M2 重机枪）"
+msgstr "GOBLIN 无人车（M2 重机枪）"
 
 msgid "CLASSIFIED FIELD ORDER"
 msgstr "机密​野战​命令"
@@ -7263,19 +7263,19 @@ msgid "Enemy forces have seized a town. Clear and hold the urban area."
 msgstr "敌军​已夺取​一座​城镇。​肃清​并守住​城区。"
 
 msgid "Small sector, 2 km x 2 km (40 x 40 hexes)"
-msgstr "小型​扇区，​2 公里 x 2 公里（40 x 40 六角​格）"
+msgstr "小型​区域，​2 公里 x 2 公里（40 x 40 六角​格）"
 
 msgid "Medium sector, 3 km x 3 km (60 x 60 hexes)"
-msgstr "中型​扇区，​3 公里 x 3 公里（60 x 60 六角​格）"
+msgstr "中型​区域，​3 公里 x 3 公里（60 x 60 六角​格）"
 
 msgid "Large sector, 4 km x 4 km (80 x 80 hexes)"
-msgstr "大型​扇区，​4 公里 x 4 公里（80 x 80 六角​格）"
+msgstr "大型​区域，​4 公里 x 4 公里（80 x 80 六角​格）"
 
 msgid "Medium town sector, 3 km x 3 km (60 x 60 hexes)"
-msgstr "中型​城镇​扇区，​3 公里 x 3 公里（60 x 60 六角​格）"
+msgstr "中型​城镇​区域，​3 公里 x 3 公里（60 x 60 六角​格）"
 
 msgid "Unknown sector"
-msgstr "未知​扇区"
+msgstr "未知​区域"
 
 msgid "Platoon action (%d tanks, %d attachments)"
 msgstr "排级​行动（%d 辆​坦克，​%d 个​配属​单位）"
@@ -7677,10 +7677,10 @@ msgid "Storm conditions. Heavy rain and low visibility are expected."
 msgstr "暴风雨​天气。​预计​有​大雨​且能见度​低。"
 
 msgid "compact local sector"
-msgstr "局部​作战​地域"
+msgstr "局部​作战​区域"
 
 msgid "extended company sector"
-msgstr "扩大​的连级​作战​地域"
+msgstr "扩大​的连级​作战​区域"
 
 msgid "built-up town sector"
 msgstr "城镇​建成区"
@@ -7965,16 +7965,16 @@ msgid "FINALIZED FROM PURCHASES"
 msgstr "按购买​结果​确定"
 
 msgid "SECTOR"
-msgstr "扇区"
+msgstr "区域"
 
 msgid "SECTOR — CONFIRMED"
-msgstr "扇区 — 已确认"
+msgstr "区域 — 已确认"
 
 msgid "PROCEDURAL TERRAIN OR REAL GROUND"
 msgstr "程序​生成​地形​或真实​地形"
 
 msgid "SELECT SECTOR"
-msgstr "选择​扇区"
+msgstr "选择​区域"
 
 msgid "PROCEDURAL TERRAIN"
 msgstr "程序​生成​地形"
@@ -8823,13 +8823,13 @@ msgid "Every slot of this kind is occupied."
 msgstr "此类​所有​槽​位均​已占用。"
 
 msgid "This sector's tank cap is full — bench another tank first."
-msgstr "此扇区​坦克​上限​已满 — 请​先​搁置​另​一辆​坦克。"
+msgstr "此区域​坦克​上限​已满 — 请​先​搁置​另​一辆​坦克。"
 
 msgid "This sector's cap is full — bench another unit first."
-msgstr "此扇区​上限​已满 — 请​先​搁置​另​一​单位。"
+msgstr "此区域​上限​已满 — 请​先​搁置​另​一​单位。"
 
 msgid "This sector's attachment cap is full — bench another first."
-msgstr "此扇区​配属​上限​已满 — 请​先​搁置​另​一​配属。"
+msgstr "此区域​配属​上限​已满 — 请​先​搁置​另​一​配属。"
 
 msgid "UNDO ALL CHANGES THIS TURN"
 msgstr "撤销​本回合​所有​更改"
@@ -8955,7 +8955,7 @@ msgid "FITS · %d/%d SEATS"
 msgstr "适配 · %d/%d 载员位"
 
 msgid "FITS · UGV BAY"
-msgstr "适配 · UGV 舱"
+msgstr "适配 · 无人车舱位"
 
 msgid "SEATS TAKEN"
 msgstr "载员位​已满"
@@ -8970,10 +8970,10 @@ msgid "NO SEATS"
 msgstr "无载员位"
 
 msgid "NO UGV BAY"
-msgstr "无 UGV 舱"
+msgstr "未设无人车舱位"
 
 msgid "UGV TOO BIG"
-msgstr "UGV 过大"
+msgstr "无人车过大"
 
 msgid "%d MEN · %d SEATS"
 msgstr "%d 名​士兵 · %d 载员位"
@@ -8988,7 +8988,7 @@ msgid "%d MEN · DROP ON A CARRIER TO BOARD"
 msgstr "%d 名​士兵 · 拖至​运载车​上​登车"
 
 msgid "DROP ON A CARRIER WITH A UGV BAY TO LOAD"
-msgstr "拖至​带 UGV 舱​的运载车​上​装载"
+msgstr "拖至​设有无人车舱位​的运载车​上​装载"
 
 msgid "%s FORMATIONS"
 msgstr "%s 编队"
@@ -9072,7 +9072,7 @@ msgid "A new map of the same size from a new seed."
 msgstr "使用​新​种子​生成​同尺寸​地图。"
 
 msgid "%s SECTOR"
-msgstr "%s 扇区"
+msgstr "%s 区域"
 
 msgid "%d OBJECTIVES · %s"
 msgstr "%d 个​目标 · %s"
@@ -9486,10 +9486,10 @@ msgid "ENEMY ROBOTS: %s, driven by its drone operators"
 msgstr "敌方​机器人：​%s，​由其无人机​操作员​控制"
 
 msgid "%d %s UGVs"
-msgstr "%d 辆 %s UGV"
+msgstr "%d 辆 %s 无人车"
 
 msgid "%d %s UGV"
-msgstr "%d 辆 %s UGV"
+msgstr "%d 辆 %s 无人车"
 
 msgid "%s; its drone operators also drive %s"
 msgstr "%s；​其无人机​操作员​还驾驶 %s"
@@ -9516,7 +9516,7 @@ msgid "Next level: the enemy's quality, and three fifths of its positions marked
 msgstr "下​一​等级：​显示​敌方​部队​质量，​并在部署​时于​地图​上​标记​其五分​之三​的位置（误差 1 六角​格内）​。"
 
 msgid "No confirmed report on this sector yet — %s."
-msgstr "此扇区​尚无​确认​报告 — %s。"
+msgstr "此区域​尚无​确认​报告 — %s。"
 
 msgid "OPERATION BRIEF"
 msgstr "行动​简报"
@@ -9711,7 +9711,7 @@ msgid "Light / weather"
 msgstr "光照 / 天气"
 
 msgid "Sector"
-msgstr "扇区"
+msgstr "区域"
 
 msgid "Friendly forces"
 msgstr "友军"
@@ -9969,13 +9969,13 @@ msgid "NEXT MOVE MAY BREAK THE LINK"
 msgstr "下​一​移动​可能​断开​链路"
 
 msgid "The battle limit was reached with our side ahead in sectors."
-msgstr "达到​战斗​回合​上限​时，​我方​在扇区​控制​上​领先。"
+msgstr "达到​战斗​回合​上限​时，​我方​在区域​控制​上​领先。"
 
 msgid "The battle limit was reached without a decisive lead in sectors."
-msgstr "达到​战斗​回合​上限​时，​双方​在扇区​控制​上​未分​胜负。"
+msgstr "达到​战斗​回合​上限​时，​双方​在区域​控制​上​未分​胜负。"
 
 msgid "The battle limit was reached with the enemy ahead in sectors."
-msgstr "达到​战斗​回合​上限​时，​敌方​在扇区​控制​上​领先。"
+msgstr "达到​战斗​回合​上限​时，​敌方​在区域​控制​上​领先。"
 
 msgid "A BALANCE WITHIN ±%d IS A DRAW"
 msgstr "均势​值​在 ±%d 以内​判​为平局"
@@ -10101,7 +10101,7 @@ msgid "Auto selects conditions for this mission"
 msgstr "自动​为此​任务​选择​条件"
 
 msgid "The operation has a limit of %d battles. If the limit is reached, control of the sectors decides the outcome."
-msgstr "本次​行动​最多​进行 %d 场​战斗。​若达到​上限，​将由扇区​控制权​决定​胜负。"
+msgstr "本次​行动​最多​进行 %d 场​战斗。​若达到​上限，​将由区域​控制权​决定​胜负。"
 
 msgid "Replace the saved operation %s with a new campaign? This cannot be undone."
 msgstr "用​新​战役​替换​已保存​的行动 %s？​此操作​无法​撤销。"
@@ -10110,7 +10110,7 @@ msgid "Delete the saved generated campaign? This cannot be undone."
 msgstr "删除​已保存​的生成​战役？​此操作​无法​撤销。"
 
 msgid "Give up the next sector without a fight. Both sides replenish their forces."
-msgstr "不战​放弃​下​一个​扇区。​双方​均会​补充​部队。"
+msgstr "不战​放弃​下​一个​区域。​双方​均会​补充​部队。"
 
 msgid "Logistics Points available for replacements before the next battle."
 msgstr "下​一​战前​可用于​补充​的后勤​点。"
@@ -10119,10 +10119,10 @@ msgid "FORCES AND ANNEXES"
 msgstr "部队​与附件"
 
 msgid "Sector intelligence is unconfirmed — %s."
-msgstr "扇区​情报​尚未​确认 — %s。"
+msgstr "区域​情报​尚未​确认 — %s。"
 
 msgid "Time of day: %s. Weather: %s. Sector size: %s (%s)."
-msgstr "时段：​%s。​天气：​%s。​扇区​尺寸：​%s（%s）​。"
+msgstr "时段：​%s。​天气：​%s。​区域​尺寸：​%s（%s）​。"
 
 msgid "Create maps, scenarios, factions and units."
 msgstr "创建​地图、​想定、​阵营​与单位。"
@@ -10569,7 +10569,7 @@ msgid "%s — S3 OPERATIONS"
 msgstr "%s——S3作战处"
 
 msgid "%s / %s · sector %s"
-msgstr "%s / %s · 扇区 %s"
+msgstr "%s / %s · 区域 %s"
 
 msgid "+%d LP · +%d rank XP"
 msgstr "+%d LP · +%d 军衔​经验"
@@ -11058,7 +11058,7 @@ msgid "JLTV RWS\n+ LLF Javelin Team"
 msgstr "JLTV RWS\n+ LLF Javelin 小组"
 
 msgid "442.32 4x4 truck\n+ GOBLIN UGV (M2 HMG)"
-msgstr "442.32 4x4 卡车\n+ GOBLIN UGV（M2 重机枪）"
+msgstr "442.32 4x4 卡车\n+ GOBLIN 无人车（M2 重机枪）"
 
 msgid "KTO Rosomak-L\n+ Mech. Squad"
 msgstr "KTO Rosomak-L\n+ 机械化​班组"
@@ -11097,7 +11097,7 @@ msgid "Recon vehicle · Mk19 40 mm · no dismount seats"
 msgstr "侦察车 · Mk19 40 mm · 无下​车载​员位"
 
 msgid "Single UGV\nM2 12.7mm remote station"
-msgstr "单辆 UGV\nM2 12.7mm 遥控​武器​站"
+msgstr "单辆无人车\nM2 12.7mm 遥控​武器​站"
 
 msgid "T-80BVM hard-kill APS\n270-degree ATGM/HEAT protection"
 msgstr "T-80BVM 硬​杀伤 APS\n270 度 ATGM/HEAT 防护"
@@ -11199,16 +11199,16 @@ msgid "SPIKE-LR team carrier\n8 missiles · team resupply"
 msgstr "SPIKE-LR 小组​运载车\n8 枚​导弹 · 小组​补给"
 
 msgid "Single UGV\nMG turret"
-msgstr "单辆 UGV\n机枪​炮塔"
+msgstr "单辆无人车\n机枪​炮塔"
 
 msgid "Single UGV\nMG · SPIKE-LR ATGM"
-msgstr "单辆 UGV\n机枪 · SPIKE-LR ATGM"
+msgstr "单辆无人车\n机枪 · SPIKE-LR ATGM"
 
 msgid "Single UGV\nKord 12.7mm heavy machine gun"
-msgstr "单辆 UGV\nKord 12.7mm 重机枪"
+msgstr "单辆无人车\nKord 12.7mm 重机枪"
 
 msgid "Single UGV\n4x RPO-A Shmel thermobaric"
-msgstr "单辆 UGV\n4 具 RPO-A Shmel 温压弹"
+msgstr "单辆无人车\n4 具 RPO-A Shmel 温压弹"
 
 msgid "LLF Recon upgrade\n3x Shpak FPV drones"
 msgstr "LLF 侦察​升级\n3 架 Shpak FPV 无人机"
@@ -11271,7 +11271,7 @@ msgid "Drone Operator Team (Wireless)"
 msgstr "无人机​操作​小组（无线）"
 
 msgid "GOBLIN UGVs"
-msgstr "GOBLIN UGV"
+msgstr "GOBLIN 无人车"
 
 msgid "Truck + GOBLIN"
 msgstr "卡车 + GOBLIN"
@@ -11628,10 +11628,10 @@ msgid "[color=#88ccff]%s commands the battlegroup[/color]"
 msgstr "[color=#88ccff]%s 指挥​战斗群[/color]"
 
 msgid "A UGV needs a drone operator team to drive it. Requisition a drone operator team first."
-msgstr "UGV 需要​无人机​操作​小组​操纵，​请​先​征用​一个​无人机​操作​小组。"
+msgstr "无人车需要​由无人机​操作​小组​操控。​请​先​征用​一支​无人机​操作​小组。"
 
 msgid "Your UGVs have no drone operator team. Add a drone operator team or remove the UGVs."
-msgstr "你​的 UGV 没有​无人机​操作​小组。​请​添加​无人机​操作​小组​或移除 UGV。"
+msgstr "你​的无人车尚未配属​无人机​操作​小组。​请​添加一支​无人机​操作​小组，​也可以移除无人车。"
 
 msgid "Needs drone operator team"
 msgstr "需要​无人机​操作​小组"
@@ -12601,7 +12601,7 @@ msgid "No mission data available."
 msgstr "无​可用​任务​数据。"
 
 msgid "No marked objectives in this sector — the mission is decided by the task above."
-msgstr "此扇区​无​标记​目标 — 胜负​由上述​任务​决定。"
+msgstr "此区域​无​标记​目标 — 胜负​由上述​任务​决定。"
 
 msgid "MISSION · %s"
 msgstr "任务 · %s"
@@ -13063,7 +13063,7 @@ msgid "[color=#cc4444]BWP-1 DESTROYED[/color]"
 msgstr "[color=#cc4444]BWP-1 被摧毁[/color]"
 
 msgid "[color=#cc4444]GOBLIN UGV DESTROYED[/color]"
-msgstr "[color=#cc4444]GOBLIN UGV 被毁[/color]"
+msgstr "[color=#cc4444]GOBLIN 无人车被毁[/color]"
 
 msgid "[color=#cc4444]KTO Rosomak DESTROYED[/color]"
 msgstr "[color=#cc4444]KTO Rosomak 被摧毁[/color]"
@@ -13072,7 +13072,7 @@ msgid "[color=#cc4444]KTO Rosomak-L DESTROYED[/color]"
 msgstr "[color=#cc4444]KTO Rosomak-L 被摧毁[/color]"
 
 msgid "[color=#cc8844]Escalation: OPFOR fire direction center plots the active sector[/color]"
-msgstr "[color=#cc8844]局势​升级：​OPFOR 火力​指挥​中心​标绘​活跃​扇区[/color]"
+msgstr "[color=#cc8844]局势​升级：​OPFOR 火力​指挥​中心​标绘​活跃​区域[/color]"
 
 msgid "[color=#cc8844]OPFOR ISR drone activity detected in the area[/color]"
 msgstr "[color=#cc8844]探测​到该区域​有 OPFOR ISR 无人机​活动[/color]"
@@ -13090,16 +13090,16 @@ msgid "[color=#cc8844]OPFOR increases assault tempo after no contact[/color]"
 msgstr "[color=#cc8844]因未接​敌，​OPFOR 加快​突击​节奏[/color]"
 
 msgid "[color=#cc8844]UGV: Data link LOST — cannot fire[/color]"
-msgstr "[color=#cc8844]UGV：​数据链​丢失 — 无法​开火[/color]"
+msgstr "[color=#cc8844]无人车：​数据链​丢失 — 无法​开火[/color]"
 
 msgid "[color=#cc8844]UGV: Data link LOST — cannot move[/color]"
-msgstr "[color=#cc8844]UGV：​数据链​丢失 — 无法​移动[/color]"
+msgstr "[color=#cc8844]无人车：​数据链​丢失 — 无法​移动[/color]"
 
 msgid "[color=#cc8844]UGV: Not enough AP to turn turret[/color]"
-msgstr "[color=#cc8844]UGV：​AP 不足以​转动​炮塔[/color]"
+msgstr "[color=#cc8844]无人车：​AP 不足以​转动​炮塔[/color]"
 
 msgid "[color=#cc8844]UGV: Target is only on the shared sensor net[/color]"
-msgstr "[color=#cc8844]UGV：​目标​仅位于​共享​传感器​网上[/color]"
+msgstr "[color=#cc8844]无人车：​目标​仅位于​共享​传感器​网上[/color]"
 
 msgid "[color=#dd9944]Contact — playing out the engagement.[/color]"
 msgstr "[color=#dd9944]接敌 — 正在​展开​交战。​[/color]"
@@ -13708,7 +13708,7 @@ msgid "Selected weapon"
 msgstr "所​选​武器"
 
 msgid "UGV weapon"
-msgstr "UGV 武器"
+msgstr "无人车武器"
 
 msgid "weapon"
 msgstr "武器"
@@ -13759,10 +13759,10 @@ msgid "Turn Turret (free)"
 msgstr "转动​炮塔（无​消耗）"
 
 msgid "Move UGV (%d MP, %d left)"
-msgstr "移动 UGV（%d MP，​剩余 %d）"
+msgstr "移动无人车（%d MP，​剩余 %d）"
 
 msgid "Move UGV (blocked)"
-msgstr "移动 UGV（受阻）"
+msgstr "移动无人车（受阻）"
 
 msgid "Select Target (%d on hex)"
 msgstr "选择​目标（六角​格上 %d 个）"
@@ -14503,7 +14503,7 @@ msgid "[color=#6699cc]%s sustained %s — %d bursts[/color]"
 msgstr "[color=#6699cc]%s 持续​射击 %s — %d 连发[/color]"
 
 msgid "[color=#6699cc]%s deployed - UGV operational[/color]"
-msgstr "[color=#6699cc]%s 已部署 - UGV 已可投入​行动[/color]"
+msgstr "[color=#6699cc]%s 已部署 - 无人车已可投入作战[/color]"
 
 msgid "[color=#6699cc]ISR Drone support online - TAB cycles to UAV control[/color]"
 msgstr "[color=#6699cc]ISR 无人机​支援​已上线 - TAB 切换​至 UAV 控制[/color]"
@@ -14524,10 +14524,10 @@ msgid "[color=#6699cc]Data Link visualization: %s[/color]"
 msgstr "[color=#6699cc]数据链​可视化：​%s[/color]"
 
 msgid "[color=#6699cc]GOBLIN UGV disembarked from %s[/color]"
-msgstr "[color=#6699cc]GOBLIN UGV 已从 %s 卸下[/color]"
+msgstr "[color=#6699cc]GOBLIN 无人车已从 %s 卸下[/color]"
 
 msgid "[color=#6699cc]GOBLIN UGV embarked on %s[/color]"
-msgstr "[color=#6699cc]GOBLIN UGV 已装载​至 %s[/color]"
+msgstr "[color=#6699cc]GOBLIN 无人车已装载​至 %s[/color]"
 
 msgid "[color=#6699cc]VIRSS auto-smoke: %s[/color]"
 msgstr "[color=#6699cc]VIRSS 自动​烟幕：​%s[/color]"
@@ -14632,7 +14632,7 @@ msgid "[color=#88ccff]Wingman [%d] %s — ready for action[/color]"
 msgstr "[color=#88ccff]僚车 [%d] %s — 准备就绪[/color]"
 
 msgid "[color=#88ddaa]  → UGV embarked in %s[/color]"
-msgstr "[color=#88ddaa]  → UGV 已装载​至 %s[/color]"
+msgstr "[color=#88ddaa]  → 无人车已装载​至 %s[/color]"
 
 msgid "[color=#88ddaa]  → infantry embarked in %s[/color]"
 msgstr "[color=#88ddaa]  → 步兵​登上 %s[/color]"
@@ -14755,7 +14755,7 @@ msgid "  %s bounces off %s (%dmm vs %dmm)"
 msgstr "  %s 被 %s 弹开（%dmm 对 %dmm）"
 
 msgid "  %s damages UGV systems"
-msgstr "  %s 损伤 UGV 系统"
+msgstr "  %s 损伤无人车系统"
 
 msgid "  %s hit but no casualties"
 msgstr "  %s 命中​但​无​伤亡"
@@ -14788,7 +14788,7 @@ msgid "  [color=#33aa33]%s PENETRATES %s (%dmm vs %dmm)![/color]"
 msgstr "  [color=#33aa33]%s 击穿 %s（%dmm 对 %dmm）​！​[/color]"
 
 msgid "  [color=#33aa33]%s destroys UGV unit, %d remaining[/color]"
-msgstr "  [color=#33aa33]%s 摧毁 UGV 单位，​剩余 %d[/color]"
+msgstr "  [color=#33aa33]%s 摧毁无人车单位，​剩余 %d[/color]"
 
 msgid "  [color=#33aa33]%s destroys air target![/color]"
 msgstr "  [color=#33aa33]%s 摧毁​空中​目标！​[/color]"
@@ -14824,7 +14824,7 @@ msgid "  [color=#cc4444]%s - %d casualt%s![/color]"
 msgstr "  [color=#cc4444]%s - %d 人​伤亡%s！​[/color]"
 
 msgid "  [color=#cc4444]%s destroys UGV unit (%d remaining)[/color]"
-msgstr "  [color=#cc4444]%s 摧毁 UGV 单位（剩余 %d）​[/color]"
+msgstr "  [color=#cc4444]%s 摧毁无人车单位（剩余 %d）​[/color]"
 
 msgid "  [color=#cc4444]%s — %d casualt%s![/color]"
 msgstr "  [color=#cc4444]%s — %d 人​伤亡%s！​[/color]"
@@ -14881,7 +14881,7 @@ msgid "VPL-10 FPV Drone"
 msgstr "VPL-10 FPV 无人机"
 
 msgid "UGV destination exceeds remaining movement budget (%d MP)"
-msgstr "UGV 目的地​超出​剩余​移动力（%d MP）"
+msgstr "无人车目的地​超出​剩余​移动力（%d MP）"
 
 msgid "[%s] APS intercepted %s!"
 msgstr "[%s] APS 拦截 %s！"
@@ -14917,10 +14917,10 @@ msgid "[color=#6699cc]%s: Smoke degrades %s guidance (%.0f%% screen, %.0f%% hit 
 msgstr "[color=#6699cc]%s：​烟幕​削弱 %s 制导（%.0f%% 遮蔽，​%.0f%% 命中​概率）​。​[/color]"
 
 msgid "[color=#6699cc]UGV fires %s at %s![/color]%s"
-msgstr "[color=#6699cc]UGV 发射 %s 打击 %s！​[/color]%s"
+msgstr "[color=#6699cc]无人车发射 %s 打击 %s！​[/color]%s"
 
 msgid "[color=#6699cc]UGV moves to %s[/color]"
-msgstr "[color=#6699cc]UGV 移动​到 %s[/color]"
+msgstr "[color=#6699cc]无人车移动​到 %s[/color]"
 
 msgid "[color=#6699cc]VIRSS: Laser detected from %s — smoke auto-deployed![/color]"
 msgstr "[color=#6699cc]VIRSS：​探测​到来自 %s 的激光 — 烟幕​自动​展开！​[/color]"
@@ -14971,10 +14971,10 @@ msgid "[color=#cc4444]COMMAND TANK KNOCKED OUT — %s[/color]"
 msgstr "[color=#cc4444]指挥​坦克​被击毁 — %s[/color]"
 
 msgid "[color=#cc6644]%s fires %s at UGV — %d unit(s) hit![/color]"
-msgstr "[color=#cc6644]%s 向 UGV 发射 %s — 命中 %d 个​单位！​[/color]"
+msgstr "[color=#cc6644]%s 向无人车发射 %s — 命中 %d 个​单位！​[/color]"
 
 msgid "[color=#cc6644]%s fires %s at UGV — hit but no kill[/color]"
-msgstr "[color=#cc6644]%s 向 UGV 发射 %s — 命中​但​未​摧毁[/color]"
+msgstr "[color=#cc6644]%s 向无人车发射 %s — 命中​但​未​摧毁[/color]"
 
 msgid "[color=#cc6644]Enemy FPV hits %s - %d casualties[/color]"
 msgstr "[color=#cc6644]敌方 FPV 命中 %s - %d 人​伤亡[/color]"
@@ -15016,10 +15016,10 @@ msgid "[color=#cc8844]Enemy FPV misses %s[/color]"
 msgstr "[color=#cc8844]敌方 FPV 未​命中 %s[/color]"
 
 msgid "[color=#cc8844]UGV: AT launcher reloading (%d turn%s remaining)[/color]"
-msgstr "[color=#cc8844]UGV：​AT 发射器​装填​中（剩余 %d 回合%s）​[/color]"
+msgstr "[color=#cc8844]无人车：​AT 发射器​装填​中（剩余 %d 回合%s）​[/color]"
 
 msgid "[color=#cc8844]UGV: Not enough AP to fire (%d AP needed)[/color]"
-msgstr "[color=#cc8844]UGV：​AP 不足以​开火（需要 %d AP）​[/color]"
+msgstr "[color=#cc8844]无人车：​AP 不足以​开火（需要 %d AP）​[/color]"
 
 msgid "[color=#dd9944]▶ %s acting...[/color]"
 msgstr "[color=#dd9944]▶ %s 行动​中...[/color]"
@@ -15658,7 +15658,7 @@ msgid "[color=#cc8844]%s crosses rubble and %s (%d%% risk)[/color]"
 msgstr "[color=#cc8844]%s 越过​废墟​时%s（%d%% 风险）​[/color]"
 
 msgid "[color=#cc8844]Carried UGV survives destruction of %s and emergency-dismounts[/color]"
-msgstr "[color=#cc8844]搭载​的 UGV 在 %s 被摧毁​后​幸存​并紧急​脱离[/color]"
+msgstr "[color=#cc8844]搭载​的无人车在 %s 被摧毁​后​幸存​并紧急​脱离[/color]"
 
 msgid "[color=#ffcc66]%s: blowout panels vented %s at %s; %d round%s lost, smoke visible[/color]"
 msgstr "[color=#ffcc66]%s：​泄​压板​喷出 %s，​喷口​位于 %s；​损失 %d 发​弹药%s，​可见​烟雾[/color]"
@@ -15775,10 +15775,10 @@ msgid "%s\nreal %d×%d"
 msgstr "%s\n实际 %d×%d"
 
 msgid "  [color=#3a8840]%s - UGV unit destroyed, %d remaining[/color]"
-msgstr "  [color=#3a8840]%s - UGV 单位​被摧毁，​剩余 %d[/color]"
+msgstr "  [color=#3a8840]%s - 无人车单位​被摧毁，​剩余 %d[/color]"
 
 msgid "  %s - UGV damaged"
-msgstr "  %s - UGV 受损"
+msgstr "  %s - 无人车受损"
 
 msgid "  [color=#3a8840]%s - air target destroyed[/color]"
 msgstr "  [color=#3a8840]%s - 空中​目标​被摧毁[/color]"
@@ -16531,7 +16531,7 @@ msgid "Change sides"
 msgstr "切换​阵营"
 
 msgid "Open the sector library."
-msgstr "打开​扇区​库。"
+msgstr "打开​区域​库。"
 
 msgid "Armor rack · attachment slots in the Battlegroup Creator."
 msgstr "装甲​栏 · 战斗群​创建​器中​的配属​槽​位。"
@@ -16882,7 +16882,7 @@ msgid "  [color=#3a8840]%s: drone destroyed, %d remaining[/color]"
 msgstr "  [color=#3a8840]%s：​无人机​被摧毁，​剩余 %d[/color]"
 
 msgid "  [color=#3a8840]%s: UGV unit destroyed, %d remaining[/color]"
-msgstr "  [color=#3a8840]%s：​UGV 单位​被摧毁，​剩余 %d[/color]"
+msgstr "  [color=#3a8840]%s：​无人车单位​被摧毁，​剩余 %d[/color]"
 
 msgid "  %s: no casualties (infantry in cover)"
 msgstr "  %s：​无​伤亡（步兵​在掩蔽​中）"
@@ -16891,7 +16891,7 @@ msgid "%s fires %s - no effect"
 msgstr "%s 发射 %s - 无​效果"
 
 msgid "[color=#cc8844]UGV: Target out of range or no weapon available[/color]"
-msgstr "[color=#cc8844]UGV：​目标​超出​射程​或无​可用​武器[/color]"
+msgstr "[color=#cc8844]无人车：​目标​超出​射程​或无​可用​武器[/color]"
 
 msgid "No target"
 msgstr "无​目标"
@@ -16900,7 +16900,7 @@ msgid "No viable targets found"
 msgstr "未找到​可行​目标"
 
 msgid "[color=#cc8844]UGV: no direct shot — %s[/color]"
-msgstr "[color=#cc8844]UGV：​无直​瞄​射击 — %s[/color]"
+msgstr "[color=#cc8844]无人车：​无直​瞄​射击 — %s[/color]"
 
 msgid "NLOS Launch %s via %s (%d AP)"
 msgstr "NLOS 发射 %s，​经由 %s（%d AP）"
@@ -17038,10 +17038,10 @@ msgid "[color=#88ddaa]%s fires %s - %s damaged[/color]"
 msgstr "[color=#88ddaa]%s 发射 %s - %s 受损[/color]"
 
 msgid "[color=#88ddaa]%s fires %s - UGV unit destroyed![/color]"
-msgstr "[color=#88ddaa]%s 发射 %s - UGV 单位​被摧毁！​[/color]"
+msgstr "[color=#88ddaa]%s 发射 %s - 无人车单位​被摧毁！​[/color]"
 
 msgid "[color=#88ddaa]%s fires %s - UGV damaged[/color]"
-msgstr "[color=#88ddaa]%s 发射 %s - UGV 受损[/color]"
+msgstr "[color=#88ddaa]%s 发射 %s - 无人车受损[/color]"
 
 msgid "[color=#88ddaa]%s resupplied %s: +%d %s (%d left)[/color]"
 msgstr "[color=#88ddaa]%s 补给 %s：​+%d %s（剩余 %d）​[/color]"
@@ -17062,7 +17062,7 @@ msgid "Supplier"
 msgstr "补给​者"
 
 msgid "[color=#cc6644]%s fires %s at UGV — %d unit(s) destroyed![/color]"
-msgstr "[color=#cc6644]%s 向 UGV 发射 %s — %d 个​单位​被摧毁！​[/color]"
+msgstr "[color=#cc6644]%s 向无人车发射 %s — %d 个​单位​被摧毁！​[/color]"
 
 msgid "  %s suppressed"
 msgstr "  %s 被压制"
@@ -17071,7 +17071,7 @@ msgid "[color=#cc6644]%s destroyed[/color]"
 msgstr "[color=#cc6644]%s 被摧毁[/color]"
 
 msgid "[color=#cc4444]Carried UGV destroyed with %s[/color]"
-msgstr "[color=#cc4444]搭载​的 UGV 随 %s 被摧毁[/color]"
+msgstr "[color=#cc4444]搭载​的无人车随 %s 被摧毁[/color]"
 
 msgid "[color=#cc6644]%s caught in building collapse - %d casualties[/color]"
 msgstr "[color=#cc6644]%s 困于​建筑​倒塌 - %d 人​伤亡[/color]"
@@ -18448,7 +18448,7 @@ msgid "dismounted on foot"
 msgstr "徒步​下车"
 
 msgid "Light / weather: %s / %s. Sector: %s — %s."
-msgstr "光照 / 天气：​%s / %s。​扇区：​%s — %s。"
+msgstr "光照 / 天气：​%s / %s。​区域：​%s — %s。"
 
 msgid "ENEMY FORCES"
 msgstr "敌方​部队"
@@ -19318,7 +19318,7 @@ msgid "STUBBLE"
 msgstr "茬​地"
 
 msgid "Saved to user://maps. It appears in SKIRMISH under SECTOR, alongside the shipped maps."
-msgstr "保存​至 user://maps。​它​将出现​在遭遇战​的扇区​下，​与自带​地图​并列。"
+msgstr "保存​至 user://maps。​它​将出现​在遭遇战​的区域​下，​与自带​地图​并列。"
 
 msgid "TOOLS"
 msgstr "工具"
@@ -20881,10 +20881,10 @@ msgid "ZUR-23-2SP twin 23mm 2A14"
 msgstr "ZUR-23-2SP 双联 23毫米 2A14"
 
 msgid "M119A3 105mm Howitzer"
-msgstr "M119A3 105毫米​榴弹炮"
+msgstr "M119A3 105mm榴弹炮"
 
 msgid "M777A2 155mm Howitzer"
-msgstr "M777A2 155毫米​榴弹炮"
+msgstr "M777A2 155mm榴弹炮"
 
 msgid "T-72B (early)"
 msgstr "T-72B（早期）"
@@ -21871,10 +21871,10 @@ msgid "%s · turn %d · %s"
 msgstr "%s · 第 %d 回合 · %s"
 
 msgid "Sector %d"
-msgstr "扇区 %d"
+msgstr "区域 %d"
 
 msgid "Sector %d · %s"
-msgstr "扇区 %d · %s"
+msgstr "区域 %d · %s"
 
 msgid "DRONE-HEAVY"
 msgstr "无人机​密集"
@@ -21946,7 +21946,7 @@ msgid "EXTRACTED"
 msgstr "已撤离"
 
 msgid "IN SECTOR"
-msgstr "位于​扇​区内"
+msgstr "位于​区​域内"
 
 msgid "ARRIVED"
 msgstr "已到达"
@@ -22282,10 +22282,10 @@ msgid "base"
 msgstr "基础"
 
 msgid "OPFOR occupies a prepared defensive belt around the designated objectives in %s. Its immediate purpose is to hold the sector and deny NATO freedom of manoeuvre along the local road net."
-msgstr "OPFOR 在 %s 的指定​目标​周围​占据​预设​防御​地带。​其直接​目的​是​守住​该扇区，​并阻止​北约​沿​地方​道路网​自由​机动。"
+msgstr "OPFOR 在 %s 的指定​目标​周围​占据​预设​防御​地带。​其直接​目的​是​守住​该区域，​并阻止​北约​沿​地方​道路网​自由​机动。"
 
 msgid "The %s task force attacks through %s at H-hour to seize all designated objectives within the allotted tactical window, in order to rupture OPFOR's local defence and secure the sector for follow-on forces."
-msgstr "%s 特遣队​于 H 时​经 %s 发起​进攻，​在分配​的战术​窗口​内​夺取​所有​指定​目标，​以突破 OPFOR 局部​防御​并为后续​部队​稳固​该扇区。"
+msgstr "%s 特遣队​于 H 时​经 %s 发起​进攻，​在分配​的战术​窗口​内​夺取​所有​指定​目标，​以突破 OPFOR 局部​防御​并为后续​部队​稳固​该区域。"
 
 msgid "PURPOSE: break the enemy's local defensive system. KEY TASKS: establish contact without fixing the whole force; mass combat power against one position at a time; maintain flank security; preserve a coherent force for the final objective. END STATE: every designated objective is under NATO control and the task force remains capable of defeating local counteraction."
 msgstr "目的：​打破​敌方​局部​防御​体系。​关键​任务：​建立​接触​而不使全部​兵力​受​牵制；​每次​集中​作战​力量​打击​一个​阵地；​保持​侧翼​安全；​为最终目标​保全​完整​兵力。​最终​状态：​所有​指定​目标​均由北约​控制，​特遣队​仍具备​击退​局部​反击​的能力。"
@@ -23485,7 +23485,7 @@ msgid "2-man Lithuanian Stinger MANPADS team from the Air Defence Battalion: gun
 msgstr "防空​营 2 人​立陶宛 Stinger MANPADS 小组：​炮手​与组长​配 FIM-92 及热​成像​瞄准镜、​G36 步枪。​提供​红外​近程​防空，​可打击​约 4.8 公里​内​的无人机、​巡​飞弹​和直升机。​其导引头​几乎​无法​锁定​电动 FPV 四​旋翼，​因此该小组​将此类​目标​留给​步枪​和枪炮​应对。"
 
 msgid "2-man Lithuanian Land Forces drone operator team with three wireless RSI Europe Shpak FPV drones with LTMilTech warheads. The operator picks the warhead at launch: HEAT, EFP or fragmentation. One drone is flown at a time; the team also drives an attached UGV."
-msgstr "2 人​立陶宛​陆军​无人机​操作员​小组，​配​三架​装有 LTMilTech 战斗部​的无线 RSI Europe Shpak FPV 无人机。​操作员​在发射​时​选择​战斗部：​HEAT、​EFP 或破片。​一次​仅可操纵​一架；​该小组​同时​驾驶​配属​的 UGV。"
+msgstr "2 人​立陶宛​陆军​无人机​操作员​小组，​配​三架​装有 LTMilTech 战斗部​的无线 RSI Europe Shpak FPV 无人机。​操作员​在发射​时​选择​战斗部：​HEAT、​EFP 或破片。​一次​仅可操纵​一架；​该小组​同时​驾驶​配属​的无人车。"
 
 msgid "Six-man Puma rifle team (Schützentrupp) of a Panzergrenadier squad, whose three crew stay with the vehicle: squad leader and riflemen with G95A1 rifles, one with an HK269 grenade launcher, an MG5 gunner and a Panzerfaust 3 gunner (PzF 3-IT600, about 600 m). Fits the six seats of a Puma."
 msgstr "装甲​掷弹​兵​班组​的 6 人 Puma 步枪​组（Schützentrupp）​，​3 名​车组​乘员​留车：​班长​与步枪​手持 G95A1 步枪（其中​一人配 HK269 榴弹​发射器）​，​配​一名 MG5 机枪手​和一名 Panzerfaust 3 炮手（PzF 3-IT600，​射程​约 600 米）​。​适配 Puma 的六个​载员位。"
@@ -23731,10 +23731,10 @@ msgid "Russian Kurier tracked unmanned ground vehicle with a pack of four RPO-A 
 msgstr "俄罗斯 Kurier 履带式​无人​地面​车，​配备​四联​装 RPO-A Shmel 温压​火箭​发射管，​可通过车体​摄像​瞄准镜​逐发​射击，​射程​约 600 米：​是​对付​碉堡​与建筑物​内​步兵​的利器，​但​对装甲​几乎​无害。​由必须​在地图​上​的无人机​操作员​小组（徒步​或乘载车）​通过无线电​遥控。"
 
 msgid "American HDT Hunter WOLF 6x6 hybrid UGV with an M2HB remote weapon station. A what-if: the WOLF was trialled for the Army's S-MET carrier, which went to the unarmed MUTT, so no armed WOLF is in U.S. service. Driven by a drone operator team, on foot or riding in a carrier."
-msgstr "美国 HDT Hunter WOLF 6x6 混合​动力 UGV，​配备 M2HB 遥控​武器​站。​这是​一个​设想​型号：​WOLF 曾参加​陆军 S-MET 载车​试验，​但​最终​胜出​的是​无​武装 MUTT，​因此美军​并未​列装​武装​版 WOLF。​由无人机​操作员​小组​操控（徒步​或乘载车）​。"
+msgstr "美国 HDT Hunter WOLF 6x6 混合​动力无人车，​配备 M2HB 遥控​武器​站。​这是​一个​设想​型号：​WOLF 曾参加​陆军 S-MET 载车​试验，​但​最终​胜出​的是​无​武装 MUTT，​因此美军​并未​列装​武装​版 WOLF。​由无人机​操作员​小组​操控（徒步​或乘载车）​。"
 
 msgid "Estonian Milrem THeMIS tracked hybrid UGV with an FN deFNder Medium station and FN MAG 7.62mm. Armed THeMIS serve with the Dutch battlegroup in Lithuania. Driven by a German or Lithuanian drone operator team, on foot or riding in a carrier."
-msgstr "爱沙尼亚 Milrem THeMIS 履带式​混合​动力 UGV，​配备 FN deFNder Medium 遥控​武器​站​和 FN MAG 7.62 毫米​机枪。​武装​版 THeMIS 服役​于驻​立陶宛​的荷兰​战斗群。​由德国​或立陶宛​无人机​操作员​小组​操控（徒步​或乘载车）​。"
+msgstr "爱沙尼亚 Milrem THeMIS 履带式​混合​动力无人车，​配备 FN deFNder Medium 遥控​武器​站​和 FN MAG 7.62 毫米​机枪。​武装​版 THeMIS 服役​于驻​立陶宛​的荷兰​战斗群。​由德国​或立陶宛​无人机​操作员​小组​操控（徒步​或乘载车）​。"
 
 msgid "Early 125mm HEAT round for the 2A46 smoothbore. ~420mm RHA penetration. Largely obsolete against modern composite armor, but retained by second-line and export operators."
 msgstr "2A46 滑膛炮​的早期 125 毫米 HEAT 弹。​RHA 穿​深约 420 毫米。​面对​现代​复合​装甲​基本​过时，​但​仍被二线​部队​及出口​用户​保留。"
@@ -24244,7 +24244,7 @@ msgid "GAZ Tigr light armored vehicle fitted with a roof-mounted Kord 12.7mm hea
 msgstr "GAZ Tigr 轻型​装甲车，​配备​车顶 Kord 12.7 毫米​重机枪。​属于​机动​侦察​和车队​护卫​平台，​载员​能力​有限。"
 
 msgid "BPR-operated Ural-4320 cargo truck pressed into troop transport service. It carries a full fireteam, squad-sized detachment, or one UGV but offers almost no protection."
-msgstr "BPR 征用​为运兵车​的 Ural-4320 载重​卡车。​可搭载​一个​完整​火力​组、​班组​级​分遣队​或一台 UGV，​但​几乎​没有​任何​防护。"
+msgstr "BPR 征用​为运兵车​的 Ural-4320 载重​卡车。​可搭载​一个​完整​火力​组、​班组​级​分遣队​或一台无人车，​但​几乎​没有​任何​防护。"
 
 msgid "Ural-4320 6x6 cargo truck used as a troop and logistics carrier. Fast enough on roads, but unarmored and vulnerable to mines, artillery fragments, and small arms."
 msgstr "Ural-4320 6×6 货运卡车，​用作​兵员​和后勤​输送车。​公路​速度​尚可，​但​无​装甲，​易受​地雷、​炮兵​破片​和轻武器​打击。"
@@ -24706,7 +24706,7 @@ msgid "Marks the squad as an enemy in its definition. In battle, the side that d
 msgstr "在定义​中将​该班组​标记​为敌方。​战斗​中​由部署​它​的一方​决定​其所属​阵营。"
 
 msgid "Marks a drone operator team. Only such a team can launch FPV drones and drive a robot (UGV); the enemy AI keeps it back as a support team. Default is off."
-msgstr "标记​为无人机​操作员​班组。​仅此类​班组​可发射 FPV 无人机​和操控​机器人（UGV）​；​敌方 AI 会将其作为支援​班组​留在​后方。​默认​关闭。"
+msgstr "标记​为无人机​操作员​班组。​仅此类​班组​可发射 FPV 无人机​和操控​无人车​；​敌方 AI 会将其作为支援​班组​留在​后方。​默认​关闭。"
 
 msgid "Marks an air-defence team with shoulder-launched missiles (MANPADS). It fires only at drones, helicopters and jets, never at ground targets, shows an AA tab on the map and is kept back as a support team. Default is off."
 msgstr "标记​为配备​肩射​导弹（MANPADS）​的防空​班组。​仅对无人机、​直升机​和喷气机​射击，​不攻击​地面​目标；​在地图​上​显示 AA 标签，​并作为支援​班组​留在​后方。​默认​关闭。"
@@ -25513,7 +25513,7 @@ msgid "What kind of robot bay it has. cargo: a truck bed, takes any robot; compa
 msgstr "机器人​舱​的类型。​cargo：​卡车​货斗，​可容纳​任何​机器人；​compartment：​部队​舱，​只可容纳​尺寸​足够​小​的机器人。​若没有​机器人​舱，​请​留空。​一辆​运载车​只能​装载​一台​机器人​或一个​班组，​绝不能​两者​同时​装载。"
 
 msgid "Room for a robot: any number above 0 lets it carry one robot, with the bay kind set by the UGV bay. 0 or left out: no robot."
-msgstr "机器人​搭载​空间：​任何​大于 0 的数值​表示​可搭载​一个​机器人，​舱位​类型​由 UGV bay 设定。​0 或省略​表示​无法​搭载。"
+msgstr "机器人​搭载​空间：​任何​大于 0 的数值​表示​可搭载​一个​机器人，​舱位​类型​由无人车舱位设定。​0 或省略​表示​无法​搭载。"
 
 msgid "Weapons fitted to this vehicle. Put the main gun first, then add any secondary weapons. Each weapon can have its own ammunition types, accuracy and reload time. Leave the list empty for an unarmed vehicle."
 msgstr "安装​在此车辆​上​的武器。​先列​主炮，​然后​添加​任意​副​武器。​每件​武器​都可以​有​自己​的弹药​类型、​精度​和装填​时间。​没有​武器​的车辆​请​将列表​留空。"
@@ -26371,10 +26371,10 @@ msgid "No Retreat"
 msgstr "绝不​后退"
 
 msgid "OBJ ALPHA"
-msgstr "目标​阿尔法"
+msgstr "目标ALPHA"
 
 msgid "OBJ BRAVO"
-msgstr "目标​布拉沃"
+msgstr "目标BRAVO"
 
 msgid "Race for the S61"
 msgstr "争夺 S61"
@@ -26587,7 +26587,7 @@ msgid "[RANGE] Umpire: the Borsuk's radio is repaired."
 msgstr "[靶场] 裁判：​Borsuk 的电台​已修复。"
 
 msgid "End the turn and wait for the UGV to reconnect."
-msgstr "结束​回合，​等待 UGV 重新​连接。"
+msgstr "结束​回合，​等待无人车重新​连接。"
 
 msgid "Open FIRE SUPPORT and click the Pilica+ symbol."
 msgstr "打开​火力​支援​并点击 Pilica+ 图标。"
@@ -26722,7 +26722,7 @@ msgid "Select a different round with the number keys or the ammunition selector.
 msgstr "用​数字键​或弹药​选择器​选择​另​一种​弹药。"
 
 msgid "Drive the UGV north up the track to within five hexes of the target ahead."
-msgstr "驾驶 UGV 沿靶​道​向北，​驶至​距​前方​目标​五个​六角​格​以内。"
+msgstr "驾驶无人车沿靶​道​向北，​驶至​距​前方​目标​五个​六角​格​以内。"
 
 msgid "[RANGE] Loitering munition exercise. One Warmate issued to the rifle squad."
 msgstr "[靶场] 巡​飞弹​练习。​已向步枪​班组​配发​一枚 Warmate。"
@@ -26737,7 +26737,7 @@ msgid "Move the Warmate until the BMP-2 is inside its attack ring, then select t
 msgstr "移动 Warmate 直至 BMP-2 进入​其攻击​环内，​然后​选择​攻击。"
 
 msgid "Send the UGV first, keep the control link short, and risk the UGV rather than a crew."
-msgstr "先​派 UGV 探路，​保持​控制​链路​简短，​宁可​让 UGV 涉险，​也不要​让乘员​冒险。"
+msgstr "先​派无人车探路，​保持​控制​链路​简短，​宁可​让无人车涉险，​也不要​让乘员​冒险。"
 
 msgid "[RANGE] The shotguns did not fire at that FPV. Another one is up — end the turn again."
 msgstr "[靶场] 霰弹枪​没有​向那架 FPV 开火。​又一架​升空​了——再次​结束​回合。"
@@ -26845,7 +26845,7 @@ msgid "This lesson covers the reconnaissance drone, the FPV team and loitering m
 msgstr "本课​涵盖​侦察​无人机、​FPV 小组​与巡​飞弹。​你​还将了解​游戏​如何​将无人机​的目视​情报​共享​给整个​战斗群。"
 
 msgid "This lesson introduces the GOBLIN unmanned ground vehicle (UGV). You will unload it, drive it from the operator's position and see what happens when the control link is lost."
-msgstr "本课​介绍 GOBLIN 无人​地面​车辆（UGV）​。​你​将卸下​它，​从操作​位​驾驶​它，​并观察​控制​链路​断开​时会​发生​什么。"
+msgstr "本课​介绍 GOBLIN 无人车。​你​将卸下​它，​从操作​位​驾驶​它，​并观察​控制​链路​断开​时会​发生​什么。"
 
 msgid "Use [color=#f2c73f]W A S D[/color], the arrow keys or [color=#f2c73f]hold the middle mouse button and drag[/color] to move the camera. You can do this during either side's turn."
 msgstr "用 [color=#f2c73f]WASD[/color]、​方向键​或 [color=#f2c73f]按住​鼠标​中​键拖动[/color] 移动镜头。​在任意​一方​的回合​均可操作。"
@@ -26935,7 +26935,7 @@ msgid "Distance has a cost, though not where you might expect. Engage the 750 m 
 msgstr "距离​是​有​代价​的，​但​未必​出现​在你​以为​的地方。​攻击 750 米​目标​并与 300 米​射击​对比：​APFSDS 穿深​下降​了，​命中​概率​却​没有​变。​1 公里​内​火控​能让火炮​在任意​距离​保持​相同​命中率；​超过 1 公里​后，​每 100 米​都会损失​精度，​未​进行​激光测距​的射击​损失​更大。"
 
 msgid "You command more than just the tank: the IFV, infantry squads, unmanned ground vehicles and air assets. [color=#f2c73f]TAB[/color] steps to the next unit still [b]awaiting orders[/b] this turn — one that has not yet moved, fired or spent anything. Once every unit has had its orders, TAB goes round them all, and the END TURN key glows green: nobody is left waiting."
-msgstr "你​指挥​的不止​坦克：​还有 IFV、​步兵​班组、​无人​地面​车辆​和空中​资产。​[color=#f2c73f]TAB[/color] 会切换​到本回合​仍 [b]等待​命令[/b] 的下​一个​单位——尚未​移动、​射击​或消耗​任何​点数​的单位。​所有​单位​都接到​命令​后，​TAB 会循环​遍历​它们，​结束​回合​键​亮绿：​没有​单位​仍在等待。"
+msgstr "你​指挥​的不止​坦克：​还有 IFV、​步兵​班组、​无人车​和空中​资产。​[color=#f2c73f]TAB[/color] 会切换​到本回合​仍 [b]等待​命令[/b] 的下​一个​单位——尚未​移动、​射击​或消耗​任何​点数​的单位。​所有​单位​都接到​命令​后，​TAB 会循环​遍历​它们，​结束​回合​键​亮绿：​没有​单位​仍在等待。"
 
 msgid "Buildings have floors, and a squad can use them. Right click a building hex to choose the floor: higher up the squad sees farther and fires from a better position. Changing floor in the hex the squad stands in costs [b]1 MP[/b] (and, like a step, its share of AP), however many floors it climbs or descends; walking in from outside onto a chosen floor costs only the hex."
 msgstr "建筑物​分​楼层，​班组​可进入​驻守。​右键​点击​建筑​六角​格​选择​楼层：​越高​视野​越​远，​射击​阵位​也越​有利。​在班组​当前​六角​格内​换层​消耗 [b]1 MP[/b]（并如同​一步​移动​一样​占用​相应 AP）​，​无论上下​几层；​从室外​走入​选定​楼层​仅消耗​进入​该六角​格​的点数。"
@@ -26968,7 +26968,7 @@ msgid "With no unit selected, [color=#f2c73f]left-click any hex without your own
 msgstr "未​选中​单位​时，​[color=#f2c73f]左键​点击​地图​上​任何​没有​己方​单位​的六角​格[/color]，​即可​快速​查看​从那里​能看到​什么：​你​点击​的六角​格会​带圈​并标点，​看不到​的地面​会略微​压暗（在战争​迷雾​下，​它​能看到​的地面​也会清除​迷雾）​。\n\n这只是​查看​地面：​不选中​任何​单位，​不暴露​敌人，​也不下达​命令。​点击​友方​单位​仍会​选中​它。"
 
 msgid "The machine-gun GOBLIN rides its own truck on the eastern track. Click the truck to select it, then right click its hex and choose [color=#f2c73f]Disembark GOBLIN UGV[/color].\n\nUnloading costs movement just as it does for a rifle squad: the UGV keeps half its movement allowance, whether the truck has stood still this turn or has already driven. Control passes to the GOBLIN as soon as it is on the ground; the truck stays where you left it."
-msgstr "机枪​型 GOBLIN 搭乘​专属​卡车​停​在东​靶道。​点击​选中​卡车，​右键​点击​其六角​格​并选择 [color=#f2c73f]GOBLIN UGV 下车[/color]。\n\n卸下​与步枪​班组​下车​一样​消耗​移动力：​无论卡车​本回合​是否​移动​过，​UGV 都会保留​一半​移动​额度。​落地​后​控制权​立即​移交​给 GOBLIN；​卡车​留在​原地。"
+msgstr "机枪​型 GOBLIN 搭乘​专属​卡车​停​在东​靶道。​点击​选中​卡车，​右键​点击​其六角​格​并选择 [color=#f2c73f]GOBLIN 无人车下车[/color]。\n\n卸下​与步枪​班组​下车​一样​消耗​移动力：​无论卡车​本回合​是否​移动​过，​无人车都会保留​一半​移动​额度。​落地​后​控制权​立即​移交​给 GOBLIN；​卡车​留在​原地。"
 
 msgid "End one turn to bring the pair to its BP. The range shortens the call to one turn; normal battles take longer. The pair's card in FIRE SUPPORT then shows its remaining time on station, ammunition and orders. Each pair can take [b]one order per turn[/b]. Its fuel limits how long it can remain, so have a target ready before it arrives.\n\nOn the range a called pair is already on its way, so the call can be neither moved nor cancelled before it arrives."
 msgstr "结束​一​回合，​让双机​编队​飞抵​其 BP。​靶场​将召唤​时间​缩短​为一​回合；​实战​中​耗时​更久。​随后，​火力​支援​中该​双机​编队​的卡片​会显示​剩余​在阵位​时间、​弹药​和命令。​每个​双机​编队 [b]每回合​只能​接受​一道​命令[/b]。​燃料​限制​了它​的停留时间，​所以​最好​在它​到达​前​准备​好​目标。\n\n在靶场​上，​被召唤​的双机​编队​已在途中，​因此到达​前​无法​变更​或取消​本次​召唤。"
@@ -27106,7 +27106,7 @@ msgid "A move can also end with the hull pointed where you want it, so you arriv
 msgstr "移动​也可以​在结束​时​让车体​朝向​指定​方向，​抵达​时​便​已正对威胁，​无需​事后​转向。\n\n左键​点击​六角​格​规划​移动。​然后 [b]第二次​点击​高亮​目的地​并按住​不放[/b]，​将指针 [b]拖[/b] 至坦克​应朝向​的 [b]相邻​六角​格[/b]：​虚影会​随之​转向，​[color=#f2c73f]箭头[/color] 会标示​最终​朝向。​朝向​吸附​到六角​格​的六个​边，​指针​离开​目的地​中心​前​不会​转动。​超出​免费​额度​的转向​会加​到本次​命令​的消耗​中。​松开​按钮​即可​确认​并驶出。\n\n若只是​单纯​再次​点击​目的地，​则会保持​坦克​抵达​时​的航向。"
 
 msgid "The GOBLIN came off the ramp with half its movement left. Drive it now if its move range reaches the task; if not, end the turn — [color=#f2c73f]Space[/color] — and it will start the next one with a full movement allowance.\n\nWhat makes a UGV a UGV is the [b]control link[/b]. It is driven by radio from a [b]drone operator team[/b] — the same team that flies FPV drones — and from nothing else. The team can drive it on foot or while riding in a carrier (then from the carrier's hex). No operator team on the map, no UGV.\n\nYour operator team waits on foot just behind the truck. The farther the UGV drives from it, and the more woods, buildings or high ground lie between them, the weaker the link; the status panel shows it fading."
-msgstr "GOBLIN 沿​跳板​下来​时​保留​了一半​移动力。​如果移动​范围​够得着​任务​目标，​现在​即可​驾驶；​若不够，​按 [color=#f2c73f]Space[/color] 结束​回合，​下​一​回合​它​将拥有​完整​移动​额度。\n\nUGV 的核心​在于 [b]控制​链路[/b]。​它​完全​依靠 [b]无人机​操作​组[/b]（与操纵 FPV 无人机​相同​的班组）​通过无线电​遥控。​该操作​组可​徒步​或在运载车​内（以运载车​六角​格​为准）​实施​控制。​地图​上​若无​操作​组，​UGV 便​无法​运作。\n\n你​的操作​组正​徒步​待​在卡车​正后方。​UGV 驶离​越​远、​中间​阻隔​的树林、​建筑​或高地​越​多，​链路​就越弱；​状态​面板​会显示​信号​衰减。"
+msgstr "GOBLIN 沿​跳板​下来​时​保留​了一半​移动力。​如果移动​范围​够得着​任务​目标，​现在​即可​驾驶；​若不够，​按 [color=#f2c73f]Space[/color] 结束​回合，​下​一​回合​它​将拥有​完整​移动​额度。\n\n无人车的核心​在于 [b]控制​链路[/b]。​它​完全​依靠 [b]无人机​操作​组[/b]（与操纵 FPV 无人机​相同​的班组）​通过无线电​遥控。​该操作​组可​徒步​或在运载车​内（以运载车​六角​格​为准）​实施​控制。​地图​上​若无​操作​组，​无人车便​无法​运作。\n\n你​的操作​组正​徒步​待​在卡车​正后方。​无人车驶离​越​远、​中间​阻隔​的树林、​建筑​或高地​越​多，​链路​就越弱；​状态​面板​会显示​信号​衰减。"
 
 msgid "Click the highlighted [b]ENGAGE[/b] button, then the marked tank. Check the missile preview: only JAGM is offered, as guns and rockets cannot fire from a standoff position, and the hit chance is lowered by a [b]handed-over target (LOAL)[/b] line. LOAL means lock-on after launch: the missile is fired blind and finds the target in flight. That is the price of a launch from cover.\n\nThe attack opens on the AH-64E's [b]radar page[/b]: a sector out from the pair with range arcs, the handed-over target drawn in outline (the label [b]RFHO[/b] at the top left means a target passed on by another unit), a box marked [b]NTS[/b] round the next target to be shot, and the missile running out to it. Close the page to continue. A miss still completes the exercise."
 msgstr "点击​高亮​的 [b]交战[/b] 按钮，​再点击​标记​的坦克。​查看​导弹​预览：​此时​只提供 JAGM，​因为​机炮​和火箭弹​无法​从防区​外​阵位​射击，​且命中​概率​会因 [b]移交​目标（LOAL）​[/b] 一项​而降低。​LOAL 指​发射​后​锁定：​导弹​先盲​射出去，​再在飞行​途中​搜寻​目标。​这就是从​掩蔽​处​发射​的代价。\n\n攻击​会在 AH-64E 的 [b]雷达​页[/b] 上​展开：​画面​显示​从双机​编队​向外​延伸​的扇区​与距离​弧，​移交​目标​以轮廓线​绘制（左上角​标签 [b]RFHO[/b] 表示​由其他​单位​移交​的目标）​，​下​一个​攻击​目标​周围​会有​标有 [b]NTS[/b] 的方框，​导弹​则沿​轨迹​飞​向目标。​关闭​该页面​即可​继续；​即使未​命中，​本次​练习​也算​完成。"
@@ -27235,7 +27235,7 @@ msgid "Next steps"
 msgstr "后续​步骤"
 
 msgid "Sector map"
-msgstr "防区​地图"
+msgstr "区域​地图"
 
 msgid "Swap sides"
 msgstr "交换​双方"
@@ -27268,7 +27268,7 @@ msgid "Requisition"
 msgstr "征用"
 
 msgid "Sector keys"
-msgstr "防区​按键"
+msgstr "区域​按键"
 
 msgid "Status line"
 msgstr "状态​行"
@@ -27307,7 +27307,7 @@ msgid "Operations map"
 msgstr "行动​地图"
 
 msgid "Sector balance"
-msgstr "扇区​均势"
+msgstr "区域​均势"
 
 msgid "Skirmish setup"
 msgstr "遭遇战​设置"
@@ -27439,22 +27439,22 @@ msgid "CONT shows unit silhouettes. NATO shows tactical map symbols. Your choice
 msgstr "CONT 显示​单位​轮廓。​NATO 显示​战术​地图符号。​你​的选择​也适用​于战斗。"
 
 msgid "Use ◂ SECT and SECT ▸ to move along the front. NEXT BATTLE jumps to the sector where you will fight next."
-msgstr "用 ◂ SECT 和 SECT ▸ 沿​前线​移动。​NEXT BATTLE 跳转​到你​下一场​战斗​的防区。"
+msgstr "用 ◂ SECT 和 SECT ▸ 沿​前线​移动。​NEXT BATTLE 跳转​到你​下一场​战斗​的区域。"
 
 msgid "The display shows the side you are editing, its spending and budget, and the number of tanks and attachments."
 msgstr "显示​你​正在​编辑​的一方、​其支出​和预算，​以及坦克​和配属​单位​的数量。"
 
 msgid "The left side shows the operation name, day and battle number. The right side shows how many sectors you control."
-msgstr "左侧​显示​行动​名称、​天数​和战斗​编号。​右侧​显示​你​控制​多少​防区。"
+msgstr "左侧​显示​行动​名称、​天数​和战斗​编号。​右侧​显示​你​控制​多少​区域。"
 
 msgid "The preview shows the selected sector, including ruins and craters left by earlier battles. Its name appears below the map."
-msgstr "预览​显示​所​选​防区，​包括​先前​战斗​留下​的废墟​和弹坑。​其名称​显示​在地图​下方。"
+msgstr "预览​显示​所​选​区域，​包括​先前​战斗​留下​的废墟​和弹坑。​其名称​显示​在地图​下方。"
 
 msgid "Use DAY or NVG to switch the backlight. Adjust brightness with BRT − and BRT +. The setting applies to every console screen."
 msgstr "用 DAY 或 NVG 切换​背光。​用 BRT − 和 BRT + 调整​亮度。​该设置​适用​于每个​控制台​屏幕。"
 
 msgid "Each row shows the result of a battle and who held each sector afterwards. The outline marks the sector where the battle took place."
-msgstr "每行​显示​一场​战斗​的结果​及之后​谁​占据​各防区。​轮廓​标记​战斗​发生​的防区。"
+msgstr "每行​显示​一场​战斗​的结果​及之后​谁​占据​各区域。​轮廓​标记​战斗​发生​的区域。"
 
 msgid "Press MENU to return to the main menu. Your campaign remains saved. Use the back arrow at the bottom to return to the previous page."
 msgstr "按 MENU 返回​主​菜单。​你​的战役​进度​仍会​保留​在存档​中。​用​底部​的返回​箭头​回到​上​一页。"
@@ -27475,7 +27475,7 @@ msgid "The left side shows the mission, force size and budget. The right side sh
 msgstr "左侧​显示​任务、​兵力​规模​和预算。​右侧​显示​敌我​预算​比、​时间​和天气。"
 
 msgid "Your rear is on the left and the enemy's is on the right. Each sector's colour shows who controls it. Click a sector to see its map below."
-msgstr "你​的后方​在左，​敌方​在右。​每个​防区​的颜色​显示​谁​控制​它。​点击​防区​在下方​查看​其地图。"
+msgstr "你​的后方​在左，​敌方​在右。​每个​区域​的颜色​显示​谁​控制​它。​点击​区域​在下方​查看​其地图。"
 
 msgid "UNDO ALL reverses purchases, sales and changes made here since the last battle. You can review the confirmation before anything is reverted."
 msgstr "UNDO ALL 撤销​上次​战斗​以来​在此做出​的购买、​出售​和更改。​任何​回退​前​你​可查看​确认。"
@@ -27484,7 +27484,7 @@ msgid "Read the order for the selected mission to check the situation, your obje
 msgstr "阅读​所​选​任务​的命令​以检查​态势、​你​的目标、​你​的部队​和可用​支援。​你​可以​从此​页面​部署。"
 
 msgid "A longer front gives you more sectors and a higher battle limit. The limit is one more than the number of sectors, and refit turns count toward it."
-msgstr "更长​的前线​给你​更多​防区​和更高​的战斗​上限。​上限​比防区​数多​一，​整补​回合​计入​其中。"
+msgstr "更长​的前线​给你​更多​区域​和更高​的战斗​上限。​上限​比区域​数多​一，​整补​回合​计入​其中。"
 
 msgid "The chart shows how victories, casualties, lost command tanks and units, the loss ratio and the operation result contribute to your command assessment."
 msgstr "该图​显示​胜利、​伤亡、​损失​的指挥​坦克​和单位、​损失​比和行动​结果​如何​计入​你​的指挥​评估。"
@@ -27514,10 +27514,10 @@ msgid "The chart breaks down the staff's assessment. Victories add points, while
 msgstr "该图​细分​参谋​评估。​胜利​加​分，​而伤亡​和损失​单位​扣分。​敌方​损失​与你​方​损失​之​比可升高​或降低​分数。"
 
 msgid "The preview shows objectives, your deployment zone and any known enemy information. The label above identifies the sector and map number. The legend below explains the map markers."
-msgstr "预览​显示​目标、​你​的部署​区​和任何​已知​敌方​信息。​上方​标签​标识​防区​和地图​编号。​下方​图例​解释​地图​标记。"
+msgstr "预览​显示​目标、​你​的部署​区​和任何​已知​敌方​信息。​上方​标签​标识​区域​和地图​编号。​下方​图例​解释​地图​标记。"
 
 msgid "The balance is the number of sectors you hold minus the number the enemy holds. At the battle limit, a lead of at least two sectors wins. A difference of zero or one sector is a draw."
-msgstr "均势​是​你​占据​的扇区​数​减去​敌方​占据​的扇区​数。​在战斗​上限​时，​领先​至少​两个​扇区​获胜。​相差​零​或一个​扇区​为平局。"
+msgstr "均势​是​你​占据​的区域​数​减去​敌方​占据​的区域​数。​在战斗​上限​时，​领先​至少​两个​区域​获胜。​相差​零​或一个​区域​为平局。"
 
 msgid "Press BRIEF or click a mission marker to open its briefing. It shows the task, known enemy forces, reinforcements, your own forces and a terrain preview. Press BRIEF again to close it."
 msgstr "按 BRIEF 或点击​任务​标记​打开​其简报。​它​显示​任务、​已知​敌方​部队、​增援、​你方​部队​和地形​预览。​再按 BRIEF 关闭。"
@@ -27538,7 +27538,7 @@ msgid "The overview shows the opposing formation, its recorded losses, the last 
 msgstr "概览​显示​敌方​编队、​其记录​的损失、​上次​结果​和下一场​战斗。​它​还显示​你​的单位​及其​经验。​悬停​在指示器​和单位​卡片​上​查看​详情。"
 
 msgid "Taking the enemy's last sector ends the operation in a decisive victory. Losing your last sector is a decisive defeat. If the battle limit is reached first, control of the sectors determines the result."
-msgstr "夺取​敌方​最后​一个​防区​以决定性​胜利​结束​行动。​失去​你​的最后​一个​防区​是​决定性​失败。​若先​达到​战斗​上限，​防区​控制​决定​结果。"
+msgstr "夺取​敌方​最后​一个​区域​以决定性​胜利​结束​行动。​失去​你​的最后​一个​区域​是​决定性​失败。​若先​达到​战斗​上限，​区域​控制​决定​结果。"
 
 msgid "Select a mission marker to see what the battle involves. Available missions can be played next. Completed missions show their result. Move the cursor across the map to read its coordinates on the status display."
 msgstr "选择​任务​标记​查看​战斗​涉及​什么。​可用​任务​可接下来​进行。​已完成​任务​显示​其结果。​在地图​上​移动​光标​以在状态​显示​上​读取​其坐标。"
@@ -27709,7 +27709,7 @@ msgid "Strike Range"
 msgstr "打击​射程"
 
 msgid "Ugv Capacity"
-msgstr "UGV 容量"
+msgstr "无人车搭载容量"
 
 msgid "Action Points"
 msgstr "行动​点"
@@ -28399,7 +28399,7 @@ msgid "ARMOR (GAME EQUIV.)"
 msgstr "装甲（游戏​等效）"
 
 msgid "  GOBLIN UGV (M2 HMG)"
-msgstr "  GOBLIN UGV（M2 重机枪）"
+msgstr "  GOBLIN 无人车（M2 重机枪）"
 
 msgid "AP: %d/%d   MP: %d/%d"
 msgstr "AP：​%d/%d   MP：​%d/%d"
@@ -28555,7 +28555,7 @@ msgid "SIDE TURRET"
 msgstr "炮塔​侧面"
 
 msgid "UGV preview"
-msgstr "UGV 预览"
+msgstr "无人车预览"
 
 msgid "BACK / PAUSE"
 msgstr "返回 / 暂停"
@@ -29142,7 +29142,7 @@ msgid "Select {GENERATE ▸} to create and save the operation. This replaces any
 msgstr "选择 {GENERATE ▸} 创建​并保存​行动。​这会​替换​之前​保存​的任何​生成​战役。"
 
 msgid "Use {REROLL FRONT} or the REROLL key to generate a different front with a new operation name, sectors and maps."
-msgstr "使用 {REROLL FRONT} 或 REROLL 键​生成​不同​的前线，​含新​的行动​名称、​防区​与地图。"
+msgstr "使用 {REROLL FRONT} 或 REROLL 键​生成​不同​的前线，​含新​的行动​名称、​区域​与地图。"
 
 msgid "Select {BUILD TASK ORG ▸} to move on to your force and keep these settings. Press MENU to return to the main menu."
 msgstr "选择 {BUILD TASK ORG ▸} 进入​你​的部队​并保留​这些​设置。​按 MENU 返回​主​菜单。"
@@ -29223,13 +29223,13 @@ msgid "Choose a battle type in {THE MISSION}. The briefing below explains what y
 msgstr "在 {THE MISSION} 中​选择​战斗​类型。​下方​简报​说明​你​需要​做​什么、​谁​控制目标、​哪​一方​从进攻​或预筑​阵地​开始。​标题​给出​回合​上限。"
 
 msgid "Set up an operation across 5, 7 or 9 sectors. You lead the same battlegroup throughout the campaign, so losses and crew experience carry over between battles. When the settings are ready, select {GENERATE ▸}."
-msgstr "设置​横跨 5、​7 或 9 个​防区​的行动。​整个​战役​中​你​指挥​同一​战斗群，​因此损失​与乘员​经验​在战斗​间​延续。​设置​就绪​后​选择 {GENERATE ▸}。"
+msgstr "设置​横跨 5、​7 或 9 个​区域​的行动。​整个​战役​中​你​指挥​同一​战斗群，​因此损失​与乘员​经验​在战斗​间​延续。​设置​就绪​后​选择 {GENERATE ▸}。"
 
 msgid "After a defeat, use {RETRY WITH SAME ORDERS} to start the same mission with your current force and the orders you already signed. The in-game date and time stay the same, but the enemy starts in new positions."
 msgstr "战败​后，​使用 {RETRY WITH SAME ORDERS} 以当前​部队​与已签署​命令​开始​同一​任务。​游戏​内​日期​与时间​不变，​但​敌方​从新​阵地​开始。"
 
 msgid "After a defeat, choose {REFIT} to give up the next sector without fighting. Your squads regain personnel and you receive replacements, while the enemy also recovers. The refit uses one slot on the operation track."
-msgstr "战败​后，​选择 {REFIT} 不战​而放弃​下​一个​防区。​你​的班组​恢复​人员​并获得​补充，​敌方​也恢复。​整补​占用​行动​轨道​上​的一个​槽​位。"
+msgstr "战败​后，​选择 {REFIT} 不战​而放弃​下​一个​区域。​你​的班组​恢复​人员​并获得​补充，​敌方​也恢复。​整补​占用​行动​轨道​上​的一个​槽​位。"
 
 msgid "Select {BUILD TASK ORG ▸} to assemble your battlegroup before the first battle. In later battles, {LEAD BATTLEGROUP ▸} takes your surviving units forward and gives you a chance to spend available LP on replacements."
 msgstr "选择 {BUILD TASK ORG ▸} 在首场​战斗​前​组建​战斗群。​后续​战斗​中，​{LEAD BATTLEGROUP ▸} 带领​幸存​单位​前进，​并让你​有​机会​用​可用 LP 购买​补充。"
@@ -29256,7 +29256,7 @@ msgid "Hover over an icon to see its action. {INFO} opens the unit card, {UNLOAD
 msgstr "悬停​图标​查看​其行动。​{INFO} 打开​单位​卡，​{UNLOAD} 让其班组​下车，​{BENCH} 使单位​缺席​下一场​战斗，​{DEPLOY} 将其放回​阵容。​维修​中​的单位​显示​还需多少​场​任务​才能​归队。"
 
 msgid "The {OPERATION} track has one space per battle, including time spent on refit. Taking the enemy's last sector or losing your own ends the operation immediately. If the track fills first, the side ahead by two or more sectors wins. A smaller difference is a draw."
-msgstr "{OPERATION} 轨道​每场​战斗​占​一格，​含​整补​所用​时间。​夺取​敌方​最后​一个​防区​或失去​己方​防区​立即​结束​行动。​若轨道​先​填满，​领先​两个​或以上​防区​的一方​获胜。​差距​较小则​为平局。"
+msgstr "{OPERATION} 轨道​每场​战斗​占​一格，​含​整补​所用​时间。​夺取​敌方​最后​一个​区域​或失去​己方​区域​立即​结束​行动。​若轨道​先​填满，​领先​两个​或以上​区域​的一方​获胜。​差距​较小则​为平局。"
 
 msgid "Advantage changes the enemy's starting budget, readiness and rate of recovery. {OURS} gives it 80% of your starting budget, lower readiness and slower recovery. {EVEN} starts both sides on equal terms. {THEIRS} gives the enemy 125%, higher readiness and faster recovery."
 msgstr "优势​改变​敌方​起始​预算、​战备​与恢复​速度。​{OURS} 给敌方​你​起始​预算​的 80%、​较​低​战备​与较慢​恢复。​{EVEN} 双方​平等​开始。​{THEIRS} 给敌方 125%、​较​高​战备​与较​快​恢复。"
@@ -29325,7 +29325,7 @@ msgid "BMPT SECTION"
 msgstr "BMPT 班"
 
 msgid "FMTV 5-ton 6x6 truck\n1 squad or 1 UGV"
-msgstr "FMTV 5 吨 6x6 卡车\n1 个​班组​或 1 辆 UGV"
+msgstr "FMTV 5 吨 6x6 卡车\n1 个​班组​或 1 辆无人车"
 
 msgid "ally sensor · facing away"
 msgstr "友方​传感器 · 背向​目标"
@@ -29388,19 +29388,19 @@ msgid "Armoured fighting vehicle · 2 × 30 mm · 4 Ataka-T · 2 AG-17D"
 msgstr "装甲​战斗​车辆 · 2 × 30 毫米 · 4 枚 Ataka-T · 2 门 AG-17D"
 
 msgid "High-mobility 4x4 truck · 1 squad or 1 UGV"
-msgstr "高​机动 4x4 卡车 · 1 个​班组​或 1 辆 UGV"
+msgstr "高​机动 4x4 卡车 · 1 个​班组​或 1 辆无人车"
 
 msgid "Tactical truck · 1 squad or 1 UGV"
-msgstr "战术​卡车 · 1 个​班组​或 1 辆 UGV"
+msgstr "战术​卡车 · 1 个​班组​或 1 辆无人车"
 
 msgid "Tracked gun-missile air defence · 2x twin 30mm · 8 SAM"
 msgstr "履带式​弹炮​合一​防空​系统 · 2 座​双联 30 毫米​炮 · 8 枚 SAM"
 
 msgid "Unarmored BPR transport · 1 squad or 1 UGV"
-msgstr "无​装甲 BPR 运输车 · 1 个​班组​或 1 辆 UGV"
+msgstr "无​装甲 BPR 运输车 · 1 个​班组​或 1 辆无人车"
 
 msgid "Unarmored motor transport · 1 squad or 1 UGV"
-msgstr "无​装甲​汽车​运输车 · 1 个​班组​或 1 辆 UGV"
+msgstr "无​装甲​汽车​运输车 · 1 个​班组​或 1 辆无人车"
 
 msgid "Unidentified AFV"
 msgstr "未​识别​装甲​战斗​车辆"
@@ -29894,7 +29894,7 @@ msgid "[color=#ff5a5a]CONNECTION LOST.[/color] The exercise has disabled the GOB
 msgstr "[color=#ff5a5a]连接​断开。​[/color]练习​已禁用 GOBLIN 的控制​链路。​查看​天线​上方​的红色​标识​以及状态​面板​上​的 [b]数据链​被毁[/b]。​该车​无法​移动​或开火。\n\n结束​回合​即可​在靶场​恢复​链路。​在实战​中，​被摧毁​的链路​不会​恢复。"
 
 msgid "That is the point of UGVs. Let the UGV make first contact; if you lose it, you lose hardware, not a crew.\n\nScout with it. [color=#ff6b5b]Do not fight with it unless you have to.[/color]"
-msgstr "这正是 UGV 的价值​所在。​让 UGV 率先​接敌；​即便损失​它，​损失​的也只是​装备，​而非​乘员。\n\n用​它​侦察。​[color=#ff6b5b]除非万不得已，​不要​让它​投入​战斗。​[/color]"
+msgstr "这正是无人车的价值​所在。​让无人车率先​接敌；​即便损失​它，​损失​的也只是​装备，​而非​乘员。\n\n用​它​侦察。​[color=#ff6b5b]除非万不得已，​不要​让它​投入​战斗。​[/color]"
 
 msgid "Open [b]FIRE SUPPORT[/b] in the upper-right corner to find your aircraft. Each icon stands for a pair. The CAS, SEAD or A/A badge shows its role.\n\nFor this exercise, use the [b]F-16C Jastrząb[/b] pair with GBU-12 bombs. The tank marked on the map is your practice target."
 msgstr "打开​右上角​的 [b]火力​支援[/b]，​即可​找到​你​的战机。​每个​图标​代表​一个​双机​编队。​CAS、​SEAD 或 A/A 徽标​表示​其任务​角色。\n\n本次​练习​请​使用​挂载 GBU-12 炸弹​的 [b]F-16C Jastrząb[/b] 双机​编队。​地图​上​标记​的坦克​就是​你​的练习​目标。"
@@ -30470,10 +30470,10 @@ msgid "GUNNERY"
 msgstr "射击"
 
 msgid "Single UGV\nFN MAG 7.62mm remote station"
-msgstr "单辆 UGV\nFN MAG 7.62mm 遥控​武器​站"
+msgstr "单辆无人车\nFN MAG 7.62mm 遥控​武器​站"
 
 msgid "Single UGV\nM2HB 12.7mm remote station"
-msgstr "单辆 UGV\nM2HB 12.7mm 遥控​武器​站"
+msgstr "单辆无人车\nM2HB 12.7mm 遥控​武器​站"
 
 msgid "An empty list assigns the weapon to the turret. Each hull mount has a position on the vehicle image, a firing arc and an assigned crew member. The mount becomes inactive if that crew member is incapacitated. Targets outside all arcs are unavailable."
 msgstr "列表​留空​时，​武器​将分配​给炮塔。​每个​车体​挂载​点​在车辆​图像​上​都有​一个​位置、​一个​射界​和一名​指定​的乘员。​若该​乘员​丧失能力，​该挂载​点​便​会停用。​位于​所有​射界​之外​的目标​不可​用。"
@@ -30521,7 +30521,7 @@ msgid "BRM-1K Model 2022: a deep modernization of the BMP-1-based command-reconn
 msgstr "BRM-1K 2022 型：​基于 BMP-1 的指挥​侦察车​深度​现代化。​老旧​的双人 73 毫米​炮塔​和 PSNR-5K 雷达​已被无人​炮塔​取代，​炮塔​上​装有​一门​稳定​的 30 毫米 2A72 机炮​和并列 PKTM，​由乘员​在车体​内​操作。​它​还增加​了紧凑​的 1L111M-1 地面监视​雷达、​现代​导航​设备​和 R-168 电台。​其五人​乘员​使用​带​激光测距仪​的 TKN-4GA-01 昼夜​瞄准镜。​两栖；​无下​车载​员位。"
 
 msgid "German Unimog 5-tonne tactical truck. One driver operates the unarmored vehicle; its troop body seats one full squad or carries one UGV."
-msgstr "德国​乌​尼莫​克 5 吨​战术​卡车。​一名​驾驶员​操作​这辆​无​装甲车辆；​其载员​车厢​可乘坐​一个​满编​班组，​或搭载​一台 UGV。"
+msgstr "德国​乌​尼莫​克 5 吨​战术​卡车。​一名​驾驶员​操作​这辆​无​装甲车辆；​其载员​车厢​可乘坐​一个​满编​班组，​或搭载​一台无人车。"
 
 msgid "KTO Rosomak-L is the lengthened, amphibious Rosomak MLU chassis fitted with the unmanned ZSSW-30 turret, a 30mm Bushmaster II and SPIKE-LR2 ATGMs. It carries 8 soldiers."
 msgstr "KTO Rosomak-L 采用​加长​的两栖 Rosomak MLU 底盘，​装有​无人 ZSSW-30 炮塔、​一门 30 毫米 Bushmaster II 机炮​和 SPIKE-LR2 ATGM。​可搭载 8 名​士兵。"
@@ -30530,13 +30530,13 @@ msgid "Mixed belt for the 2A38M twin cannon: 3UOF8 high-explosive incendiary and
 msgstr "2A38M 双管​机炮​的混合​弹链：​3UOF8 高爆​燃烧弹​与 3UOR6 破片​曳光弹，​按四比​一​混装。​该弹​链为​对付​飞机​和无人机​而设计，​对步兵​和无​装甲车辆​同样​有效。"
 
 msgid "Oshkosh M1083A1P2 MTV (Medium Tactical Vehicle), the standard 6x6 five-ton cargo truck of the U.S. Army's Family of Medium Tactical Vehicles (FMTV). A Caterpillar C7 diesel gives it 94 km/h on the road and a 10,000 lb (4,536 kg) payload across country. One driver operates it from the three-seat cab; with the troop seat kit on its drop-side bed it seats one full squad, or it carries one UGV. Unarmored: small arms, fragments and mines go through the cab and the bed alike."
-msgstr "Oshkosh M1083A1P2 MTV（中型​战术​车）​，​美国陆军​中型​战术​车族（FMTV）​的标准 6×6 五吨​货运卡车。​Caterpillar C7 柴油发动机​使其公路​速度​达 94 公里/小时，​越野​载荷​为 10,000 磅（4,536 公斤）​。​一名​驾驶员​在三座​驾驶室​内​操作；​在可侧翻​的货厢​上加​装载​员​座椅​套件​后，​可乘坐​一个​满编​班组，​或搭载​一台 UGV。​无​装甲：​轻武器、​破片​和地雷​均能同样​轻易​地穿透​驾驶室​和货厢。"
+msgstr "Oshkosh M1083A1P2 MTV（中型​战术​车）​，​美国陆军​中型​战术​车族（FMTV）​的标准 6×6 五吨​货运卡车。​Caterpillar C7 柴油发动机​使其公路​速度​达 94 公里/小时，​越野​载荷​为 10,000 磅（4,536 公斤）​。​一名​驾驶员​在三座​驾驶室​内​操作；​在可侧翻​的货厢​上加​装载​员​座椅​套件​后，​可乘坐​一个​满编​班组，​或搭载​一台无人车。​无​装甲：​轻武器、​破片​和地雷​均能同样​轻易​地穿透​驾驶室​和货厢。"
 
 msgid "Polish Jelcz 442.32 high-mobility 4x4 medium truck. Its 4,000 kg cross-country payload and cargo body can carry supplies, one infantry squad, or a UGV; its troop benches seat one full squad. The cargo body remains soft-skinned and vulnerable to mines, fragments, and small arms."
-msgstr "波兰 Jelcz 442.32 高​机动 4×4 中型​卡车。​其 4,000 公斤​越野​载荷​和货厢​可运送​补给、​一个​步兵​班组​或一台 UGV；​载员​长凳​可乘坐​一个​满编​班组。​货厢​仍为​软皮​结构，​易受​地雷、​破片​和轻武器​伤害。"
+msgstr "波兰 Jelcz 442.32 高​机动 4×4 中型​卡车。​其 4,000 公斤​越野​载荷​和货厢​可运送​补给、​一个​步兵​班组​或一台无人车；​载员​长凳​可乘坐​一个​满编​班组。​货厢​仍为​软皮​结构，​易受​地雷、​破片​和轻武器​伤害。"
 
 msgid "Rheinmetall MAN HX-family UTF 5t (ungeschütztes Transportfahrzeug, unprotected transport vehicle), the Bundeswehr's standard 5-tonne tactical truck. One driver operates the unarmored vehicle; its tarpaulin cargo body seats one full squad or carries one UGV."
-msgstr "Rheinmetall MAN HX 系列 UTF 5t（ungeschütztes Transportfahrzeug，​无​防护​运输车）​，​联邦​国防军​标准 5 吨​战术​卡车。​一名​驾驶员​操作​这辆​无​装甲车辆；​其篷布​货厢​可乘坐​一个​满编​班组，​或搭载​一台 UGV。"
+msgstr "Rheinmetall MAN HX 系列 UTF 5t（ungeschütztes Transportfahrzeug，​无​防护​运输车）​，​联邦​国防军​标准 5 吨​战术​卡车。​一名​驾驶员​操作​这辆​无​装甲车辆；​其篷布​货厢​可乘坐​一个​满编​班组，​或搭载​一台无人车。"
 
 msgid "The 9M120 Ataka is a radio-command SACLOS anti-tank missile with a tandem HEAT warhead and a range of about 6 km. The Ka-52 carries the Ataka. The BMPT variant is called the Ataka-T."
 msgstr "9M120 Ataka 是​一种​无线电​指令​制导 SACLOS 反坦克​导弹，​配备​串联 HEAT 战斗部，​射程​约 6 公里。​Ka-52 可挂载 Ataka。​BMPT 使用​的改型​称为 Ataka-T。"
@@ -30694,7 +30694,7 @@ msgid "[a]Move south to the Sesupe crossings. Hold the river line, delay the Rus
 msgstr "[a]向南​机动​至塞​苏佩​渡口。​守住​河​防线，​迟滞​俄军​推进[/a]，​并保留​足够​战斗力，​使苏瓦​乌基​走廊​保持​畅通，​直至​北约​完成​动员。"
 
 msgid "The breakout at Kalvarija got the battlegroup's command group out. Since then the Russian offensive has stalled, NATO reserves have moved up, and the initiative has passed to us. The enemy now holds only a salient around Sejny: the last stretch of occupied Polish soil in this sector."
-msgstr "卡尔​瓦里亚​的突围​使战斗群​指挥组​成功​撤出。​此后​俄军​攻势​陷入​停滞，​北约​预备队​已经​前移，​主动权​已转入​我方​手中。​敌方​如今​仅在塞伊​内​周围​占据​一个​突出​部：​这是​本防区​内​最后​一段​被占领​的波兰​领土。"
+msgstr "卡尔​瓦里亚​的突围​使战斗群​指挥组​成功​撤出。​此后​俄军​攻势​陷入​停滞，​北约​预备队​已经​前移，​主动权​已转入​我方​手中。​敌方​如今​仅在塞伊​内​周围​占据​一个​突出​部：​这是​本区域​内​最后​一段​被占领​的波兰​领土。"
 
 msgid "Battlegroup \"%s\" spearheads %s on the Sejny axis. Nobody is sending you reinforcements in this phase. You fight with the units you have bought, and the requisition list holds only what it held before plus what your won operations have added. If your tank has a newer variant, you can order it now."
 msgstr "战斗群「%s」​在塞伊​内​轴线​上​担任 %s 的先锋。​本阶段​没有​任何​增援​派​给你。​你​只能​用​手头​已购买​的部队​作战，​征用​清单​也仅包含​此前​已有​以及已赢得​行动​所​新增​的项目。​如果你​的坦克​有​更新​型号，​现在​就可以​订购。"
@@ -35521,19 +35521,19 @@ msgstr "FlyEye 侦察​无人机"
 
 #. runtime-l10n unit-display-name
 msgid "Kurier UGV (MG)"
-msgstr "Kurier UGV（机枪）"
+msgstr "Kurier 无人车（机枪）"
 
 #. runtime-l10n unit-display-name
 msgid "Kurier UGV (RPO-A)"
-msgstr "Kurier 无人​战车（RPO-A）"
+msgstr "Kurier 无人车（RPO-A）"
 
 #. runtime-l10n unit-display-name
 msgid "Hunter WOLF UGV (M2HB)"
-msgstr "Hunter WOLF 无人​战车（M2HB）"
+msgstr "Hunter WOLF 无人车（M2HB）"
 
 #. runtime-l10n unit-display-name
 msgid "THeMIS UGV (MAG)"
-msgstr "THeMIS 无人​战车（MAG）"
+msgstr "THeMIS 无人车（MAG）"
 
 #. runtime-l10n unit-display-name
 msgid "F-16C Jastrząb"
@@ -35613,31 +35613,31 @@ msgstr "IRIS-T SLM 防空​导弹系统"
 
 #. runtime-l10n unit-display-name
 msgid "RAK 120mm Mortar"
-msgstr "RAK 120毫米​迫击炮"
+msgstr "RAK 120mm迫击炮"
 
 #. runtime-l10n unit-display-name
 msgid "AHS Krab 155mm"
-msgstr "AHS Krab 155毫米​自行​榴弹炮"
+msgstr "AHS Krab 155mm榴弹炮"
 
 #. runtime-l10n unit-display-name
 msgid "K9 Thunder 155mm"
-msgstr "K9 Thunder 155 毫米​自行​榴弹炮"
+msgstr "K9 Thunder 155mm榴弹炮"
 
 #. runtime-l10n unit-display-name
 msgid "2S31 Vena 120mm"
-msgstr "2S31 Vena 120毫米​自行​迫榴炮"
+msgstr "2S31 Vena 120mm迫榴炮"
 
 #. runtime-l10n unit-display-name
 msgid "2S19 Msta-S 152mm"
-msgstr "2S19 Msta-S 152毫米​自行​榴弹炮"
+msgstr "2S19 Msta-S 152mm榴弹炮"
 
 #. runtime-l10n unit-display-name
 msgid "2S35 Koalitsiya-SV"
-msgstr "2S35 Koalitsiya-SV 152毫米​自行​榴弹炮"
+msgstr "2S35 Koalitsiya-SV 152mm榴弹炮"
 
 #. runtime-l10n unit-display-name
 msgid "M109A7 Paladin 155mm"
-msgstr "M109A7 Paladin 155 毫米​自行​榴弹炮"
+msgstr "M109A7 Paladin 155mm榴弹炮"
 
 #. runtime-l10n unit-display-name
 msgid "Tank Platoon"
@@ -35921,7 +35921,7 @@ msgstr "Kornet ATGM 班"
 
 #. runtime-l10n unit-display-name
 msgid "Kurier UGV Section"
-msgstr "Kurier UGV 班"
+msgstr "Kurier 无人车班"
 
 #. runtime-l10n unit-display-name
 msgid "Russian SHORAD Section"
@@ -35949,195 +35949,195 @@ msgstr "侦察​班"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ANVIL"
-msgstr "目标​铁砧"
+msgstr "目标ANVIL"
 
 #. runtime-l10n objective-codename
 msgid "OBJ HAMMER"
-msgstr "目标​铁锤"
+msgstr "目标HAMMER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ SABER"
-msgstr "目标​军刀"
+msgstr "目标SABER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ TALON"
-msgstr "目标​利爪"
+msgstr "目标TALON"
 
 #. runtime-l10n objective-codename
 msgid "OBJ LION"
-msgstr "目标​雄狮"
+msgstr "目标LION"
 
 #. runtime-l10n objective-codename
 msgid "OBJ DAGGER"
-msgstr "目标​匕首"
+msgstr "目标DAGGER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ BASTION"
-msgstr "目标​堡垒"
+msgstr "目标BASTION"
 
 #. runtime-l10n objective-codename
 msgid "OBJ CITADEL"
-msgstr "目标​要塞"
+msgstr "目标CITADEL"
 
 #. runtime-l10n objective-codename
 msgid "OBJ SHIELD"
-msgstr "目标​盾牌"
+msgstr "目标SHIELD"
 
 #. runtime-l10n objective-codename
 msgid "OBJ GUARD"
-msgstr "目标​卫士"
+msgstr "目标GUARD"
 
 #. runtime-l10n objective-codename
 msgid "OBJ KEEP"
-msgstr "目标​主堡"
+msgstr "目标KEEP"
 
 #. runtime-l10n objective-codename
 msgid "OBJ BULWARK"
-msgstr "目标​壁垒"
+msgstr "目标BULWARK"
 
 #. runtime-l10n objective-codename
 msgid "OBJ EAGLE"
-msgstr "目标​雄鹰"
+msgstr "目标EAGLE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ FALCON"
-msgstr "目标​猎鹰"
+msgstr "目标FALCON"
 
 #. runtime-l10n objective-codename
 msgid "OBJ HAWK"
-msgstr "目标​苍鹰"
+msgstr "目标HAWK"
 
 #. runtime-l10n objective-codename
 msgid "OBJ RAVEN"
-msgstr "目标​渡鸦"
+msgstr "目标RAVEN"
 
 #. runtime-l10n objective-codename
 msgid "OBJ VIPER"
-msgstr "目标​蝰蛇"
+msgstr "目标VIPER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ COBRA"
-msgstr "目标​眼镜蛇"
+msgstr "目标COBRA"
 
 #. runtime-l10n objective-codename
 msgid "OBJ GATE"
-msgstr "目标​大门"
+msgstr "目标GATE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ BREACH"
-msgstr "目标​突破口"
+msgstr "目标BREACH"
 
 #. runtime-l10n objective-codename
 msgid "OBJ PASSAGE"
-msgstr "目标​通道"
+msgstr "目标PASSAGE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ THUNDER"
-msgstr "目标​雷霆"
+msgstr "目标THUNDER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ TORCH"
-msgstr "目标​火炬"
+msgstr "目标TORCH"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ARROW"
-msgstr "目标​利箭"
+msgstr "目标ARROW"
 
 #. runtime-l10n objective-codename
 msgid "OBJ COPPER"
-msgstr "目标​铜"
+msgstr "目标COPPER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ BRONZE"
-msgstr "目标​青铜"
+msgstr "目标BRONZE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ SILVER"
-msgstr "目标​白银"
+msgstr "目标SILVER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ IRON"
-msgstr "目标​铁"
+msgstr "目标IRON"
 
 #. runtime-l10n objective-codename
 msgid "OBJ STEEL"
-msgstr "目标​钢"
+msgstr "目标STEEL"
 
 #. runtime-l10n objective-codename
 msgid "OBJ GRANITE"
-msgstr "目标​花岗岩"
+msgstr "目标GRANITE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ATLAS"
-msgstr "目标​阿特拉斯"
+msgstr "目标ATLAS"
 
 #. runtime-l10n objective-codename
 msgid "OBJ TITAN"
-msgstr "目标​泰坦"
+msgstr "目标TITAN"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ORION"
-msgstr "目标​猎户座"
+msgstr "目标ORION"
 
 #. runtime-l10n objective-codename
 msgid "OBJ VEGA"
-msgstr "目标​织女星"
+msgstr "目标VEGA"
 
 #. runtime-l10n objective-codename
 msgid "OBJ NOMAD"
-msgstr "目标​游牧​者"
+msgstr "目标NOMAD"
 
 #. runtime-l10n objective-codename
 msgid "OBJ RANGER"
-msgstr "目标​游骑兵"
+msgstr "目标RANGER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ LINK"
-msgstr "目标​链接"
+msgstr "目标LINK"
 
 #. runtime-l10n objective-codename
 msgid "OBJ HAVEN"
-msgstr "目标​避风港"
+msgstr "目标HAVEN"
 
 #. runtime-l10n objective-codename
 msgid "OBJ LIFELINE"
-msgstr "目标​生命线"
+msgstr "目标LIFELINE"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ALLY"
-msgstr "目标​盟友"
+msgstr "目标ALLY"
 
 #. runtime-l10n objective-codename
 msgid "OBJ ANCHOR"
-msgstr "目标​锚点"
+msgstr "目标ANCHOR"
 
 #. runtime-l10n objective-codename
 msgid "OBJ RELIEF"
-msgstr "目标​驰援"
+msgstr "目标RELIEF"
 
 #. runtime-l10n objective-codename
 msgid "OBJ LANTERN"
-msgstr "目标​灯笼"
+msgstr "目标LANTERN"
 
 #. runtime-l10n objective-codename
 msgid "OBJ EMBER"
-msgstr "目标​余烬"
+msgstr "目标EMBER"
 
 #. runtime-l10n objective-codename
 msgid "OBJ HATCHET"
-msgstr "目标​手斧"
+msgstr "目标HATCHET"
 
 #. runtime-l10n objective-codename
 msgid "OBJ NIGHTJAR"
-msgstr "目标​夜鹰"
+msgstr "目标NIGHTJAR"
 
 #. runtime-l10n objective-codename
 msgid "OBJ SPARK"
-msgstr "目标​火花"
+msgstr "目标SPARK"
 
 #. runtime-l10n objective-codename
 msgid "OBJ KNOCKER"
-msgstr "目标​破门​者"
+msgstr "目标KNOCKER"
 
 #. runtime-l10n faction-short-name-de-lt
 msgid "DE / LT"
@@ -36164,10 +36164,10 @@ msgid "JOHN'S"
 msgstr "约翰"
 
 msgid "◂ SECT"
-msgstr "◂ 扇区"
+msgstr "◂ 区域"
 
 msgid "SECT ▸"
-msgstr "扇区 ▸"
+msgstr "区域 ▸"
 
 msgid "CONT"
 msgstr "等高线"

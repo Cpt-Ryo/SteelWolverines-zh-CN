@@ -1,7 +1,7 @@
 @echo off
 chcp 936 >nul
 setlocal EnableExtensions
-title Steel Wolverines 汉化补丁 v1.0.5 安装
+title Steel Wolverines 汉化补丁 v1.0.6 安装
 
 rem 注意：本脚本使用 GBK/CP936 编码和 CRLF 换行，请勿改为 UTF-8 或 LF。
 set "ROOT=%~dp0"
@@ -12,7 +12,7 @@ set "BAK=%LOC%\zh.po.bak"
 set "LANGUAGE_ONLY="
 if /I "%~1"=="--language-only" set "LANGUAGE_ONLY=1"
 
-echo 正在安装 Steel Wolverines 简体中文润色版 v1.0.5...
+echo 正在安装 Steel Wolverines 简体中文润色版 v1.0.6...
 if not exist "%SRC%" goto :err_src
 if not exist "%FONTS%\zh.otf" goto :err_font_src
 if not exist "%FONTS%\zh-bold.otf" goto :err_font_src
@@ -57,7 +57,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%ROOT%patch_vehicles.ps
 set "VEH_RC=%ERRORLEVEL%"
 :after_vehicles
 
-rem v1.0.5：升级已安装的追加式补丁；追加 16 个已编译的本地化显示脚本。
+rem v1.0.6：升级已安装的追加式补丁；追加 17 个已编译的本地化显示脚本。
 set "RUNTIME_RC=1"
 if not exist "%ROOT%patch_runtime.ps1" goto :missing_runtime
 if not exist "%ROOT%payload\manifest.json" goto :missing_runtime
@@ -86,7 +86,7 @@ exit /b 2
 if not "%VEH_RC%"=="0" goto :vehicle_failed
 echo.
 echo 安装完成！简体中文语言文件、附加显示修正与追加式运行时润色均已就位。
-echo 若游戏原本是 v1.0.1 或 v1.0.2 全量包，或已安装 v1.0.3、v1.0.4 追加补丁，本版会先校验并回到原版，再完成升级；原版备份保留不删。
+echo 若游戏原本是 v1.0.1 或 v1.0.2 全量包，或已安装 v1.0.3、v1.0.4、v1.0.5 追加补丁，本版会先校验并回到原版，再完成升级；原版备份保留不删。
 echo 游戏设置、存档、可执行文件均未修改。启动游戏后，请在 Options - Language 选择「简体中文」。
 pause
 exit /b 0

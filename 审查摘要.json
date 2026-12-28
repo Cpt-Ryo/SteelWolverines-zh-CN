@@ -1,451 +1,2291 @@
 {
   "schema": "steel-wolverines-translation-audit-summary-v1",
-  "release": "v1.0.5",
+  "generatedAt": "2026-12-28T16:28:49.319Z",
+  "release": "v1.0.6",
   "targetGameBuild": "0.8.6.2 Early Access",
-  "baselineV103": {
-    "path": "_work/build/layers/cua-polish-pre-v104.zh.po",
-    "bytes": 1653427,
-    "sha256": "a03cffdaecdc855fe85c6a7f74e6229ae9a0cfddc8454d51cd548f414c765123"
+  "baselineV105": {
+    "version": "v1.0.5",
+    "path": "_work/release-run-v105/SteelWolverines_汉化润色版_v1.0.5/zh.po",
+    "bytes": 1655023,
+    "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
+    "entries": 11650,
+    "headerIncluded": true
+  },
+  "output": {
+    "path": "_work/release-run-v106/SteelWolverines_汉化润色版_v1.0.6/zh.po",
+    "bytes": 1655047,
+    "sha256": "d49a4a11b16518dff4060389f0e8ccc620f4c692e3f4d77efec59b48ad292b7e",
+    "entries": 11650,
+    "headerIncluded": true
   },
   "terminologyPolicy": [
-    "Preserve platform/model designations and recognized military abbreviations such as T-72B3, BMPT, KAPS, KASP, JLTV, WOT, FRAGO, OBJ and PL. Do not \"translate\" a designation into a different designation.",
-    "BALANCE in force-comparison context is 实力对比; financial/logistics balances remain 余额.",
-    "ECHELON as a generated force-size selector or editor field is 编制级别; tactical echelon references remain 梯队.",
-    "Reroll controls of the generated front use 重新生成 in all three catalog entries; unrelated game mechanics were not mass-replaced.",
-    "Generated operation and sector codenames are semantic translations into concise, natural Chinese names; GREY HERON uses the standard bird name 苍鹭.",
-    "Missing entries are added explicitly; existing translations outside the listed changes are guarded byte-for-byte in the patch scripts."
+    "Translate according to in-game context; the same named concept must have one normal Chinese display name throughout the visible localization.",
+    "Use 无人车 consistently for UGV and for mixed 无人战车/UGV wording; the Chinese definition sentence in the GOBLIN tutorial is written naturally with 无人车. Internal debug source identifiers are not player-facing text.",
+    "Visible objective points use 目标 + the original uppercase code without semantic translation or an inserted space, e.g. 目标EAGLE, 目标BRAVO. Mission titles or descriptive proper names are not renamed by this rule.",
+    "Standardize the twelve bare artillery equipment display names to lowercase mm immediately after the caliber number and then the gun type: 榴弹炮, 迫击炮 or 迫榴炮. Keep model names, and do not rewrite artillery-company formation names or long prose with different grammatical needs.",
+    "In geographic, campaign-front and map-interface contexts, render sector as 区域 consistently. Keep 扇区 for a geometric/radar/thermal arc; existing 建成区 for a town built-up area and unrelated 防区外 standoff text are not geographic-sector labels.",
+    "Keep language self-names as displayed: the ENGLISH choice stays ENGLISH. Ordinary prose references to the English language are not this interface label.",
+    "Preserve recognized tactical abbreviations and platform/model designations such as AP, HEAT, IFV, MBT, UAV, ATGM, MANPADS, JLTV, RWS, Javelin, FRAGO, OBJ and PL where they are established designations. UGV is the explicitly requested exception and is rendered 无人车.",
+    "Only scoped entries are changed; all other translations and all numeric/gameplay data are left alone."
   ],
-  "v104": {
-    "schema": "steel-wolverines-cua-polish-revisions-v1",
-    "generatedAt": "2026-12-27T08:55:05.970Z",
-    "release": "v1.0.4",
-    "sourceReview": "v1.0.3 isolated real-EXE CUA recheck; evidence _work/diagnostics/cua-recheck-v103",
-    "baseline": {
-      "path": "_work/build/layers/cua-polish-pre-v104.zh.po",
-      "bytes": 1653427,
-      "sha256": "a03cffdaecdc855fe85c6a7f74e6229ae9a0cfddc8454d51cd548f414c765123"
+  "counts": {
+    "baselineBytes": 1655023,
+    "finalBytes": 1655047,
+    "baselineEntries": 11650,
+    "finalEntries": 11650,
+    "changedEntries": 227,
+    "tally": {
+      "G6": 1,
+      "G2": 88,
+      "G5": 76,
+      "G3": 12,
+      "G1": 50
     },
-    "output": {
-      "path": "_work/build/zh.po",
-      "bytes": 1653621,
-      "sha256": "052d4055c10685ca380a405f5c3c4fc874c5d155913d88c2e7b9af02c6fcf2d8",
-      "entries": 11613
-    },
-    "counts": {
-      "revisions": 21,
-      "acronymCorrections": 2,
-      "formLabels": 8
-    },
-    "terminologyNotes": [
-      "BALANCE at PO 2933 is force-strength comparison, not financial balance.",
-      "LP balance uses at PO 6151/7476/7478 and BALANCE FLOOR ADJUSTMENT at PO 234 remain financial/logistics contexts.",
-      "ECHELON at generated setup and editor package sizes uses 编制级别; echelons in tactical prose remain 梯队."
-    ],
-    "changes": [
-      {
-        "index": 2933,
-        "msgid": "BALANCE",
-        "before": "余额",
-        "after": "实力对比",
-        "reason": "context-wrong-financial-term",
-        "zwspAdded": 1
-      },
-      {
-        "index": 1688,
-        "msgid": "Random front, persistent sectors.",
-        "before": "随机战线，持久扇区。",
-        "after": "随机战线，各扇区状态跨战斗保留。",
-        "reason": "native-wording",
-        "zwspAdded": 6
-      },
-      {
-        "index": 1709,
-        "msgid": "REROLL FRONT",
-        "before": "重掷战线",
-        "after": "重新生成战线",
-        "reason": "native-wording",
-        "zwspAdded": 2
-      },
-      {
-        "index": 1677,
-        "msgid": "NO FRONT ON FILE",
-        "before": "无存档战线",
-        "after": "尚无已保存的战线",
-        "reason": "native-wording",
-        "zwspAdded": 2
-      },
-      {
-        "index": 1885,
-        "msgid": "Operation Baltic Vanguard from Phase 1.",
-        "before": "从阶段 1 开始的波罗的海先锋行动。",
-        "after": "波罗的海先锋行动，从阶段 1 开始。",
-        "reason": "syntax",
-        "zwspAdded": 3
-      },
-      {
-        "index": 2646,
-        "msgid": "ECHELON",
-        "before": "梯队",
-        "after": "编制级别",
-        "reason": "force-size-context",
-        "zwspAdded": 1
-      },
-      {
-        "index": 1134,
-        "msgid": "Echelon",
-        "before": "梯队",
-        "after": "编制级别",
-        "reason": "force-size-context-editor",
-        "zwspAdded": 1
-      },
-      {
-        "index": 1560,
-        "msgid": "%s LEAD / %s TACTICAL NET",
-        "before": "由%s领队，通过%s战术通信网联络。",
-        "after": "由%s率领，通过%s战术通信网联络。",
-        "reason": "military-register",
-        "zwspAdded": 3
-      },
-      {
-        "index": 1561,
-        "msgid": "Report objective seizure, loss of combat effectiveness, and sighting of enemy follow-on forces.",
-        "before": "报告夺取目标、战斗力损失以及敌方后续部队动向等情况。",
-        "after": "报告目标夺取、战斗力丧失及发现敌方后续部队的情况。",
-        "reason": "clarity",
-        "zwspAdded": 9
-      },
-      {
-        "index": 10103,
-        "msgid": "A small Polish Territorial Defence force investigates the reports. WOT assault and fire teams are supported by reconnaissance teams in JLTVs, while Lithuanian KASP teams provide additional infantry support in trucks.",
-        "before": "一小队波兰领土防卫军正在核实这些报告。WOT 突击小组与火力组由乘坐 JLTV 的侦察小组支援，立陶宛 KASP 小组则乘坐卡车提供额外步兵支援。",
-        "after": "一支小规模波兰领土防卫军分队正在核实这些报告。乘坐 JLTV 的侦察小组为 WOT 突击小组和火力组提供支援，立陶宛 KASP 小组则搭乘卡车，提供额外的步兵支援。",
-        "reason": "native-wording-grammar",
-        "zwspAdded": 24
-      },
-      {
-        "index": 10107,
-        "msgid": "Unconfirmed reports from local sources indicate the presence of a large, heavily armed group in a nearby town. Its strength, equipment, and affiliation remain unknown. A small Polish Territorial Defence Forces (WOT) patrol, supported by a KAPS reconnaissance vehicle, has been dispatched to investigate the reports and assess the potential threat.",
-        "before": "据当地消息源未经证实的报告，附近城镇出现了一支规模庞大、全副武装的团体。其兵力、装备和归属仍不清楚。已派出一支小型波兰领土防卫军（WOT）巡逻队，在 KASP 侦察车支援下调查这些报告并评估潜在威胁。",
-        "after": "有未经证实的当地消息称，附近城镇出现了一个规模庞大、全副武装的团体。该团体的兵力、装备和隶属关系仍不清楚。已派出波兰领土防卫军（WOT）的一支小型巡逻队，由一辆 KAPS 侦察车提供支援，调查相关报告并评估潜在威胁。",
-        "reason": "acronym-error-and-native-wording",
-        "zwspAdded": 35
-      },
-      {
-        "index": 8779,
-        "msgid": "Unconfirmed reports from local sources indicate the presence of a large, heavily armed group in a nearby town. Its exact strength, equipment, and affiliation remain unknown. A small Territorial Defence Forces (WOT) unit, supported by a KAPS, has been tasked with investigating the situation and identifying any potential threats.",
-        "before": "当地消息源的未经证实报告显示，附近城镇出现一支大规模重武装团体。其确切兵力、装备和归属尚不清楚。一支小型领土防卫军（WOT）分队在 KASP 支援下受命调查情况，识别任何潜在威胁。",
-        "after": "有未经证实的当地消息称，附近城镇出现了一个规模庞大、全副武装的团体。其确切兵力、装备和隶属关系仍不清楚。已指派领土防卫军（WOT）的一支小型分队，由一辆 KAPS 侦察车提供支援，负责调查情况并查明潜在威胁。",
-        "reason": "acronym-error-and-native-wording",
-        "zwspAdded": 34
-      },
-      {
-        "index": 1543,
-        "msgid": "FORM F-2A\n%s",
-        "before": "表格 F-2A\n%s",
-        "after": "F-2A 表格\n%s",
-        "reason": "form-designation",
-        "zwspAdded": 0
-      },
-      {
-        "index": 2764,
-        "msgid": "FORM P-1  /  PERSONNEL FILE",
-        "before": "表格 P-1  /  人员档案",
-        "after": "P-1 表格  /  人员档案",
-        "reason": "form-designation",
-        "zwspAdded": 1
-      },
-      {
-        "index": 3248,
-        "msgid": "FORM P-2  /  POSTING ORDER",
-        "before": "表格 P-2  /  调任命令",
-        "after": "P-2 表格  /  调任命令",
-        "reason": "form-designation",
-        "zwspAdded": 1
-      },
-      {
-        "index": 3249,
-        "msgid": "FORM P-3  /  NAME ENTRY",
-        "before": "表格 P-3  /  姓名录入",
-        "after": "P-3 表格  /  姓名录入",
-        "reason": "form-designation",
-        "zwspAdded": 1
-      },
-      {
-        "index": 3255,
-        "msgid": "FORM P-2 · %s",
-        "before": "表格 P-2 · %s",
-        "after": "P-2 表格 · %s",
-        "reason": "form-designation",
-        "zwspAdded": 0
-      },
-      {
-        "index": 3544,
-        "msgid": "FORM F-2A\nSHEET %d OF 2",
-        "before": "表格 F-2A\n第 %d / 2 页",
-        "after": "F-2A 表格\n第 %d 页，共 2 页",
-        "reason": "form-designation-native-page",
-        "zwspAdded": 1
-      },
-      {
-        "index": 6137,
-        "msgid": "FORM F-2A · SHEET %d OF 2",
-        "before": "表格 F-2A · 第 %d / 2 页",
-        "after": "F-2A 表格 · 第 %d 页，共 2 页",
-        "reason": "form-designation-native-page",
-        "zwspAdded": 1
-      },
-      {
-        "index": 6138,
-        "msgid": "FORM P-1 · %s",
-        "before": "表格 P-1 · %s",
-        "after": "P-1 表格 · %s",
-        "reason": "form-designation",
-        "zwspAdded": 0
-      },
-      {
-        "index": 3367,
-        "msgid": "The operation has a limit of %d battles. If the limit is reached, control of the sectors decides the outcome.",
-        "before": "此行动上限为 %d 场战斗。若达到上限，将由扇区控制权决定胜负。",
-        "after": "本次行动最多进行 %d 场战斗。若达到上限，将由扇区控制权决定胜负。",
-        "reason": "native-wording",
-        "zwspAdded": 10
-      }
-    ]
+    "badFormat": []
   },
-  "v105": {
-    "schema": "steel-wolverines-cua-front-terms-v1",
-    "generatedAt": "2026-12-27T09:16:07.489Z",
-    "release": "v1.0.5",
-    "sourceReview": "real installed v1.0.4 EXE CUA screenshot _work/diagnostics/cua-recheck-v103/v104-06-generated-setup.webp",
+  "v106": {
+    "schema": "steel-wolverines-v106-catalog-polish",
+    "generatedAt": "2026-12-28T15:11:53.720Z",
     "baseline": {
-      "path": "_work/build/layers/cua-front-pre-v105.zh.po",
-      "bytes": 1653621,
-      "sha256": "052d4055c10685ca380a405f5c3c4fc874c5d155913d88c2e7b9af02c6fcf2d8"
-    },
-    "output": {
-      "path": "_work/build/zh.po",
+      "path": "_work/release-run-v105/SteelWolverines_汉化润色版_v1.0.5/zh.po",
       "bytes": 1655023,
       "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
       "entries": 11650
     },
-    "counts": {
-      "revised": 3,
-      "added": 37,
-      "operationNames": 10,
-      "sectorNames": 20,
-      "sizeLabels": 3,
-      "consoleKeys": 4
+    "output": {
+      "path": "_work/build-v106/zh.po",
+      "bytes": 1655047,
+      "sha256": "d49a4a11b16518dff4060389f0e8ccc620f4c692e3f4d77efec59b48ad292b7e",
+      "entries": 11650
+    },
+    "changesByRequirement": {
+      "G2 无人车": 88,
+      "G3 炮兵短名": 12,
+      "G1 目标代号": 50,
+      "G6 ENGLISH": 1,
+      "G5 区域": 76
     },
     "changes": [
       {
-        "index": 1979,
-        "msgid": "REROLL",
-        "before": "重掷",
-        "after": "重新生成",
-        "reason": "native-generated-front-control"
+        "index": 98,
+        "msgid": "  %s: UGV damaged",
+        "before": "  %s：UGV 受损",
+        "after": "  %s：无人车受损",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
       },
       {
-        "index": 2664,
-        "msgid": "REROLL SEED",
-        "before": "重掷种子",
-        "after": "重新生成种子",
-        "reason": "native-generated-front-control"
+        "index": 589,
+        "msgid": "Hunter WOLF UGVs",
+        "before": "Hunter WOLF UGV",
+        "after": "Hunter WOLF 无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
       },
       {
-        "index": 9112,
-        "msgid": "Reroll the front",
-        "before": "重掷前线",
-        "after": "重新生成战线",
-        "reason": "native-generated-front-control"
-      }
-    ],
-    "additions": [
+        "index": 1467,
+        "msgid": "UGV",
+        "before": "UGV",
+        "after": "无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
       {
+        "index": 1653,
+        "msgid": "Disembark GOBLIN UGV",
+        "before": "GOBLIN UGV 下车",
+        "after": "GOBLIN 无人车下车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 1973,
+        "msgid": "GOBLIN UGV (M2 HMG)",
+        "before": "GOBLIN UGV（M2 重机枪）",
+        "after": "GOBLIN 无人车（M2 重机枪）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2985,
+        "msgid": "FITS · UGV BAY",
+        "before": "适配 · UGV 舱",
+        "after": "适配 · 无人车舱位",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2990,
+        "msgid": "NO UGV BAY",
+        "before": "无 UGV 舱",
+        "after": "未设无人车舱位",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2991,
+        "msgid": "UGV TOO BIG",
+        "before": "UGV 过大",
+        "after": "无人车过大",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2996,
+        "msgid": "DROP ON A CARRIER WITH A UGV BAY TO LOAD",
+        "before": "拖至带 UGV 舱的运载车上装载",
+        "after": "拖至设有无人车舱位的运载车上装载",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 4,
+        "zwAfter": 4
+      },
+      {
+        "index": 3162,
+        "msgid": "%d %s UGVs",
+        "before": "%d 辆 %s UGV",
+        "after": "%d 辆 %s 无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3163,
+        "msgid": "%d %s UGV",
+        "before": "%d 辆 %s UGV",
+        "after": "%d 辆 %s 无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3686,
+        "msgid": "442.32 4x4 truck\n+ GOBLIN UGV (M2 HMG)",
+        "before": "442.32 4x4 卡车\n+ GOBLIN UGV（M2 重机枪）",
+        "after": "442.32 4x4 卡车\n+ GOBLIN 无人车（M2 重机枪）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3699,
+        "msgid": "Single UGV\nM2 12.7mm remote station",
+        "before": "单辆 UGV\nM2 12.7mm 遥控武器站",
+        "after": "单辆无人车\nM2 12.7mm 遥控武器站",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 3733,
+        "msgid": "Single UGV\nMG turret",
+        "before": "单辆 UGV\n机枪炮塔",
+        "after": "单辆无人车\n机枪炮塔",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 3734,
+        "msgid": "Single UGV\nMG · SPIKE-LR ATGM",
+        "before": "单辆 UGV\n机枪 · SPIKE-LR ATGM",
+        "after": "单辆无人车\n机枪 · SPIKE-LR ATGM",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3735,
+        "msgid": "Single UGV\nKord 12.7mm heavy machine gun",
+        "before": "单辆 UGV\nKord 12.7mm 重机枪",
+        "after": "单辆无人车\nKord 12.7mm 重机枪",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3736,
+        "msgid": "Single UGV\n4x RPO-A Shmel thermobaric",
+        "before": "单辆 UGV\n4 具 RPO-A Shmel 温压弹",
+        "after": "单辆无人车\n4 具 RPO-A Shmel 温压弹",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3757,
+        "msgid": "GOBLIN UGVs",
+        "before": "GOBLIN UGV",
+        "after": "GOBLIN 无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3876,
+        "msgid": "A UGV needs a drone operator team to drive it. Requisition a drone operator team first.",
+        "before": "UGV 需要无人机操作小组操纵，请先征用一个无人机操作小组。",
+        "after": "无人车需要由无人机操作小组操控。请先征用一支无人机操作小组。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 11,
+        "zwAfter": 11
+      },
+      {
+        "index": 3877,
+        "msgid": "Your UGVs have no drone operator team. Add a drone operator team or remove the UGVs.",
+        "before": "你的 UGV 没有无人机操作小组。请添加无人机操作小组或移除 UGV。",
+        "after": "你的无人车尚未配属无人机操作小组。请添加一支无人机操作小组，也可以移除无人车。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 4354,
+        "msgid": "[color=#cc4444]GOBLIN UGV DESTROYED[/color]",
+        "before": "[color=#cc4444]GOBLIN UGV 被毁[/color]",
+        "after": "[color=#cc4444]GOBLIN 无人车被毁[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4363,
+        "msgid": "[color=#cc8844]UGV: Data link LOST — cannot fire[/color]",
+        "before": "[color=#cc8844]UGV：数据链丢失 — 无法开火[/color]",
+        "after": "[color=#cc8844]无人车：数据链丢失 — 无法开火[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 4364,
+        "msgid": "[color=#cc8844]UGV: Data link LOST — cannot move[/color]",
+        "before": "[color=#cc8844]UGV：数据链丢失 — 无法移动[/color]",
+        "after": "[color=#cc8844]无人车：数据链丢失 — 无法移动[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 4365,
+        "msgid": "[color=#cc8844]UGV: Not enough AP to turn turret[/color]",
+        "before": "[color=#cc8844]UGV：AP 不足以转动炮塔[/color]",
+        "after": "[color=#cc8844]无人车：AP 不足以转动炮塔[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 4366,
+        "msgid": "[color=#cc8844]UGV: Target is only on the shared sensor net[/color]",
+        "before": "[color=#cc8844]UGV：目标仅位于共享传感器网上[/color]",
+        "after": "[color=#cc8844]无人车：目标仅位于共享传感器网上[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 4569,
+        "msgid": "UGV weapon",
+        "before": "UGV 武器",
+        "after": "无人车武器",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4586,
+        "msgid": "Move UGV (%d MP, %d left)",
+        "before": "移动 UGV（%d MP，剩余 %d）",
+        "after": "移动无人车（%d MP，剩余 %d）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4587,
+        "msgid": "Move UGV (blocked)",
+        "before": "移动 UGV（受阻）",
+        "after": "移动无人车（受阻）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4834,
+        "msgid": "[color=#6699cc]%s deployed - UGV operational[/color]",
+        "before": "[color=#6699cc]%s 已部署 - UGV 已可投入行动[/color]",
+        "after": "[color=#6699cc]%s 已部署 - 无人车已可投入作战[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 4841,
+        "msgid": "[color=#6699cc]GOBLIN UGV disembarked from %s[/color]",
+        "before": "[color=#6699cc]GOBLIN UGV 已从 %s 卸下[/color]",
+        "after": "[color=#6699cc]GOBLIN 无人车已从 %s 卸下[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4842,
+        "msgid": "[color=#6699cc]GOBLIN UGV embarked on %s[/color]",
+        "before": "[color=#6699cc]GOBLIN UGV 已装载至 %s[/color]",
+        "after": "[color=#6699cc]GOBLIN 无人车已装载至 %s[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4877,
+        "msgid": "[color=#88ddaa]  → UGV embarked in %s[/color]",
+        "before": "[color=#88ddaa]  → UGV 已装载至 %s[/color]",
+        "after": "[color=#88ddaa]  → 无人车已装载至 %s[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4918,
+        "msgid": "  %s damages UGV systems",
+        "before": "  %s 损伤 UGV 系统",
+        "after": "  %s 损伤无人车系统",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4929,
+        "msgid": "  [color=#33aa33]%s destroys UGV unit, %d remaining[/color]",
+        "before": "  [color=#33aa33]%s 摧毁 UGV 单位，剩余 %d[/color]",
+        "after": "  [color=#33aa33]%s 摧毁无人车单位，剩余 %d[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4941,
+        "msgid": "  [color=#cc4444]%s destroys UGV unit (%d remaining)[/color]",
+        "before": "  [color=#cc4444]%s 摧毁 UGV 单位（剩余 %d）[/color]",
+        "after": "  [color=#cc4444]%s 摧毁无人车单位（剩余 %d）[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4960,
+        "msgid": "UGV destination exceeds remaining movement budget (%d MP)",
+        "before": "UGV 目的地超出剩余移动力（%d MP）",
+        "after": "无人车目的地超出剩余移动力（%d MP）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 4972,
+        "msgid": "[color=#6699cc]UGV fires %s at %s![/color]%s",
+        "before": "[color=#6699cc]UGV 发射 %s 打击 %s！[/color]%s",
+        "after": "[color=#6699cc]无人车发射 %s 打击 %s！[/color]%s",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4973,
+        "msgid": "[color=#6699cc]UGV moves to %s[/color]",
+        "before": "[color=#6699cc]UGV 移动到 %s[/color]",
+        "after": "[color=#6699cc]无人车移动到 %s[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 4990,
+        "msgid": "[color=#cc6644]%s fires %s at UGV — %d unit(s) hit![/color]",
+        "before": "[color=#cc6644]%s 向 UGV 发射 %s — 命中 %d 个单位！[/color]",
+        "after": "[color=#cc6644]%s 向无人车发射 %s — 命中 %d 个单位！[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 4991,
+        "msgid": "[color=#cc6644]%s fires %s at UGV — hit but no kill[/color]",
+        "before": "[color=#cc6644]%s 向 UGV 发射 %s — 命中但未摧毁[/color]",
+        "after": "[color=#cc6644]%s 向无人车发射 %s — 命中但未摧毁[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 5005,
+        "msgid": "[color=#cc8844]UGV: AT launcher reloading (%d turn%s remaining)[/color]",
+        "before": "[color=#cc8844]UGV：AT 发射器装填中（剩余 %d 回合%s）[/color]",
+        "after": "[color=#cc8844]无人车：AT 发射器装填中（剩余 %d 回合%s）[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 4,
+        "zwAfter": 4
+      },
+      {
+        "index": 5006,
+        "msgid": "[color=#cc8844]UGV: Not enough AP to fire (%d AP needed)[/color]",
+        "before": "[color=#cc8844]UGV：AP 不足以开火（需要 %d AP）[/color]",
+        "after": "[color=#cc8844]无人车：AP 不足以开火（需要 %d AP）[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 5219,
+        "msgid": "[color=#cc8844]Carried UGV survives destruction of %s and emergency-dismounts[/color]",
+        "before": "[color=#cc8844]搭载的 UGV 在 %s 被摧毁后幸存并紧急脱离[/color]",
+        "after": "[color=#cc8844]搭载的无人车在 %s 被摧毁后幸存并紧急脱离[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 5258,
+        "msgid": "  [color=#3a8840]%s - UGV unit destroyed, %d remaining[/color]",
+        "before": "  [color=#3a8840]%s - UGV 单位被摧毁，剩余 %d[/color]",
+        "after": "  [color=#3a8840]%s - 无人车单位被摧毁，剩余 %d[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 5259,
+        "msgid": "  %s - UGV damaged",
+        "before": "  %s - UGV 受损",
+        "after": "  %s - 无人车受损",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 5627,
+        "msgid": "  [color=#3a8840]%s: UGV unit destroyed, %d remaining[/color]",
+        "before": "  [color=#3a8840]%s：UGV 单位被摧毁，剩余 %d[/color]",
+        "after": "  [color=#3a8840]%s：无人车单位被摧毁，剩余 %d[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 5630,
+        "msgid": "[color=#cc8844]UGV: Target out of range or no weapon available[/color]",
+        "before": "[color=#cc8844]UGV：目标超出射程或无可用武器[/color]",
+        "after": "[color=#cc8844]无人车：目标超出射程或无可用武器[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 6,
+        "zwAfter": 6
+      },
+      {
+        "index": 5633,
+        "msgid": "[color=#cc8844]UGV: no direct shot — %s[/color]",
+        "before": "[color=#cc8844]UGV：无直瞄射击 — %s[/color]",
+        "after": "[color=#cc8844]无人车：无直瞄射击 — %s[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 5679,
+        "msgid": "[color=#88ddaa]%s fires %s - UGV unit destroyed![/color]",
+        "before": "[color=#88ddaa]%s 发射 %s - UGV 单位被摧毁！[/color]",
+        "after": "[color=#88ddaa]%s 发射 %s - 无人车单位被摧毁！[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 5680,
+        "msgid": "[color=#88ddaa]%s fires %s - UGV damaged[/color]",
+        "before": "[color=#88ddaa]%s 发射 %s - UGV 受损[/color]",
+        "after": "[color=#88ddaa]%s 发射 %s - 无人车受损[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 5687,
+        "msgid": "[color=#cc6644]%s fires %s at UGV — %d unit(s) destroyed![/color]",
+        "before": "[color=#cc6644]%s 向 UGV 发射 %s — %d 个单位被摧毁！[/color]",
+        "after": "[color=#cc6644]%s 向无人车发射 %s — %d 个单位被摧毁！[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 5690,
+        "msgid": "[color=#cc4444]Carried UGV destroyed with %s[/color]",
+        "before": "[color=#cc4444]搭载的 UGV 随 %s 被摧毁[/color]",
+        "after": "[color=#cc4444]搭载的无人车随 %s 被摧毁[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 7828,
+        "msgid": "2-man Lithuanian Land Forces drone operator team with three wireless RSI Europe Shpak FPV drones with LTMilTech warheads. The operator picks the warhead at launch: HEAT, EFP or fragmentation. One drone is flown at a time; the team also drives an attached UGV.",
+        "before": "2 人立陶宛陆军无人机操作员小组，配三架装有 LTMilTech 战斗部的无线 RSI Europe Shpak FPV 无人机。操作员在发射时选择战斗部：HEAT、EFP 或破片。一次仅可操纵一架；该小组同时驾驶配属的 UGV。",
+        "after": "2 人立陶宛陆军无人机操作员小组，配三架装有 LTMilTech 战斗部的无线 RSI Europe Shpak FPV 无人机。操作员在发射时选择战斗部：HEAT、EFP 或破片。一次仅可操纵一架；该小组同时驾驶配属的无人车。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 24,
+        "zwAfter": 24
+      },
+      {
+        "index": 7910,
+        "msgid": "American HDT Hunter WOLF 6x6 hybrid UGV with an M2HB remote weapon station. A what-if: the WOLF was trialled for the Army's S-MET carrier, which went to the unarmed MUTT, so no armed WOLF is in U.S. service. Driven by a drone operator team, on foot or riding in a carrier.",
+        "before": "美国 HDT Hunter WOLF 6x6 混合动力 UGV，配备 M2HB 遥控武器站。这是一个设想型号：WOLF 曾参加陆军 S-MET 载车试验，但最终胜出的是无武装 MUTT，因此美军并未列装武装版 WOLF。由无人机操作员小组操控（徒步或乘载车）。",
+        "after": "美国 HDT Hunter WOLF 6x6 混合动力无人车，配备 M2HB 遥控武器站。这是一个设想型号：WOLF 曾参加陆军 S-MET 载车试验，但最终胜出的是无武装 MUTT，因此美军并未列装武装版 WOLF。由无人机操作员小组操控（徒步或乘载车）。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 28,
+        "zwAfter": 28
+      },
+      {
+        "index": 7911,
+        "msgid": "Estonian Milrem THeMIS tracked hybrid UGV with an FN deFNder Medium station and FN MAG 7.62mm. Armed THeMIS serve with the Dutch battlegroup in Lithuania. Driven by a German or Lithuanian drone operator team, on foot or riding in a carrier.",
+        "before": "爱沙尼亚 Milrem THeMIS 履带式混合动力 UGV，配备 FN deFNder Medium 遥控武器站和 FN MAG 7.62 毫米机枪。武装版 THeMIS 服役于驻立陶宛的荷兰战斗群。由德国或立陶宛无人机操作员小组操控（徒步或乘载车）。",
+        "after": "爱沙尼亚 Milrem THeMIS 履带式混合动力无人车，配备 FN deFNder Medium 遥控武器站和 FN MAG 7.62 毫米机枪。武装版 THeMIS 服役于驻立陶宛的荷兰战斗群。由德国或立陶宛无人机操作员小组操控（徒步或乘载车）。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 21,
+        "zwAfter": 21
+      },
+      {
+        "index": 8081,
+        "msgid": "BPR-operated Ural-4320 cargo truck pressed into troop transport service. It carries a full fireteam, squad-sized detachment, or one UGV but offers almost no protection.",
+        "before": "BPR 征用为运兵车的 Ural-4320 载重卡车。可搭载一个完整火力组、班组级分遣队或一台 UGV，但几乎没有任何防护。",
+        "after": "BPR 征用为运兵车的 Ural-4320 载重卡车。可搭载一个完整火力组、班组级分遣队或一台无人车，但几乎没有任何防护。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 17,
+        "zwAfter": 17
+      },
+      {
+        "index": 8235,
+        "msgid": "Marks a drone operator team. Only such a team can launch FPV drones and drive a robot (UGV); the enemy AI keeps it back as a support team. Default is off.",
+        "before": "标记为无人机操作员班组。仅此类班组可发射 FPV 无人机和操控机器人（UGV）；敌方 AI 会将其作为支援班组留在后方。默认关闭。",
+        "after": "标记为无人机操作员班组。仅此类班组可发射 FPV 无人机和操控无人车；敌方 AI 会将其作为支援班组留在后方。默认关闭。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 15,
+        "zwAfter": 15
+      },
+      {
+        "index": 8504,
+        "msgid": "Room for a robot: any number above 0 lets it carry one robot, with the bay kind set by the UGV bay. 0 or left out: no robot.",
+        "before": "机器人搭载空间：任何大于 0 的数值表示可搭载一个机器人，舱位类型由 UGV bay 设定。0 或省略表示无法搭载。",
+        "after": "机器人搭载空间：任何大于 0 的数值表示可搭载一个机器人，舱位类型由无人车舱位设定。0 或省略表示无法搭载。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 15,
+        "zwAfter": 15
+      },
+      {
+        "index": 8862,
+        "msgid": "End the turn and wait for the UGV to reconnect.",
+        "before": "结束回合，等待 UGV 重新连接。",
+        "after": "结束回合，等待无人车重新连接。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 8907,
+        "msgid": "Drive the UGV north up the track to within five hexes of the target ahead.",
+        "before": "驾驶 UGV 沿靶道向北，驶至距前方目标五个六角格以内。",
+        "after": "驾驶无人车沿靶道向北，驶至距前方目标五个六角格以内。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 8912,
+        "msgid": "Send the UGV first, keep the control link short, and risk the UGV rather than a crew.",
+        "before": "先派 UGV 探路，保持控制链路简短，宁可让 UGV 涉险，也不要让乘员冒险。",
+        "after": "先派无人车探路，保持控制链路简短，宁可让无人车涉险，也不要让乘员冒险。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 8989,
+        "msgid": "The machine-gun GOBLIN rides its own truck on the eastern track. Click the truck to select it, then right click its hex and choose [color=#f2c73f]Disembark GOBLIN UGV[/color].\n\nUnloading costs movement just as it does for a rifle squad: the UGV keeps half its movement allowance, whether the truck has stood still this turn or has already driven. Control passes to the GOBLIN as soon as it is on the ground; the truck stays where you left it.",
+        "before": "机枪型 GOBLIN 搭乘专属卡车停在东靶道。点击选中卡车，右键点击其六角格并选择 [color=#f2c73f]GOBLIN UGV 下车[/color]。\n\n卸下与步枪班组下车一样消耗移动力：无论卡车本回合是否移动过，UGV 都会保留一半移动额度。落地后控制权立即移交给 GOBLIN；卡车留在原地。",
+        "after": "机枪型 GOBLIN 搭乘专属卡车停在东靶道。点击选中卡车，右键点击其六角格并选择 [color=#f2c73f]GOBLIN 无人车下车[/color]。\n\n卸下与步枪班组下车一样消耗移动力：无论卡车本回合是否移动过，无人车都会保留一半移动额度。落地后控制权立即移交给 GOBLIN；卡车留在原地。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 38,
+        "zwAfter": 38
+      },
+      {
+        "index": 9035,
+        "msgid": "The GOBLIN came off the ramp with half its movement left. Drive it now if its move range reaches the task; if not, end the turn — [color=#f2c73f]Space[/color] — and it will start the next one with a full movement allowance.\n\nWhat makes a UGV a UGV is the [b]control link[/b]. It is driven by radio from a [b]drone operator team[/b] — the same team that flies FPV drones — and from nothing else. The team can drive it on foot or while riding in a carrier (then from the carrier's hex). No operator team on the map, no UGV.\n\nYour operator team waits on foot just behind the truck. The farther the UGV drives from it, and the more woods, buildings or high ground lie between them, the weaker the link; the status panel shows it fading.",
+        "before": "GOBLIN 沿跳板下来时保留了一半移动力。如果移动范围够得着任务目标，现在即可驾驶；若不够，按 [color=#f2c73f]Space[/color] 结束回合，下一回合它将拥有完整移动额度。\n\nUGV 的核心在于 [b]控制链路[/b]。它完全依靠 [b]无人机操作组[/b]（与操纵 FPV 无人机相同的班组）通过无线电遥控。该操作组可徒步或在运载车内（以运载车六角格为准）实施控制。地图上若无操作组，UGV 便无法运作。\n\n你的操作组正徒步待在卡车正后方。UGV 驶离越远、中间阻隔的树林、建筑或高地越多，链路就越弱；状态面板会显示信号衰减。",
+        "after": "GOBLIN 沿跳板下来时保留了一半移动力。如果移动范围够得着任务目标，现在即可驾驶；若不够，按 [color=#f2c73f]Space[/color] 结束回合，下一回合它将拥有完整移动额度。\n\n无人车的核心在于 [b]控制链路[/b]。它完全依靠 [b]无人机操作组[/b]（与操纵 FPV 无人机相同的班组）通过无线电遥控。该操作组可徒步或在运载车内（以运载车六角格为准）实施控制。地图上若无操作组，无人车便无法运作。\n\n你的操作组正徒步待在卡车正后方。无人车驶离越远、中间阻隔的树林、建筑或高地越多，链路就越弱；状态面板会显示信号衰减。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 77,
+        "zwAfter": 77
+      },
+      {
+        "index": 9236,
+        "msgid": "Ugv Capacity",
+        "before": "UGV 容量",
+        "after": "无人车搭载容量",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 9466,
+        "msgid": "  GOBLIN UGV (M2 HMG)",
+        "before": "  GOBLIN UGV（M2 重机枪）",
+        "after": "  GOBLIN 无人车（M2 重机枪）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 9518,
+        "msgid": "UGV preview",
+        "before": "UGV 预览",
+        "after": "无人车预览",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 9774,
+        "msgid": "FMTV 5-ton 6x6 truck\n1 squad or 1 UGV",
+        "before": "FMTV 5 吨 6x6 卡车\n1 个班组或 1 辆 UGV",
+        "after": "FMTV 5 吨 6x6 卡车\n1 个班组或 1 辆无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 9795,
+        "msgid": "High-mobility 4x4 truck · 1 squad or 1 UGV",
+        "before": "高机动 4x4 卡车 · 1 个班组或 1 辆 UGV",
+        "after": "高机动 4x4 卡车 · 1 个班组或 1 辆无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 9796,
+        "msgid": "Tactical truck · 1 squad or 1 UGV",
+        "before": "战术卡车 · 1 个班组或 1 辆 UGV",
+        "after": "战术卡车 · 1 个班组或 1 辆无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 9798,
+        "msgid": "Unarmored BPR transport · 1 squad or 1 UGV",
+        "before": "无装甲 BPR 运输车 · 1 个班组或 1 辆 UGV",
+        "after": "无装甲 BPR 运输车 · 1 个班组或 1 辆无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 9799,
+        "msgid": "Unarmored motor transport · 1 squad or 1 UGV",
+        "before": "无装甲汽车运输车 · 1 个班组或 1 辆 UGV",
+        "after": "无装甲汽车运输车 · 1 个班组或 1 辆无人车",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 9963,
+        "msgid": "That is the point of UGVs. Let the UGV make first contact; if you lose it, you lose hardware, not a crew.\n\nScout with it. [color=#ff6b5b]Do not fight with it unless you have to.[/color]",
+        "before": "这正是 UGV 的价值所在。让 UGV 率先接敌；即便损失它，损失的也只是装备，而非乘员。\n\n用它侦察。[color=#ff6b5b]除非万不得已，不要让它投入战斗。[/color]",
+        "after": "这正是无人车的价值所在。让无人车率先接敌；即便损失它，损失的也只是装备，而非乘员。\n\n用它侦察。[color=#ff6b5b]除非万不得已，不要让它投入战斗。[/color]",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 18,
+        "zwAfter": 18
+      },
+      {
+        "index": 10155,
+        "msgid": "Single UGV\nFN MAG 7.62mm remote station",
+        "before": "单辆 UGV\nFN MAG 7.62mm 遥控武器站",
+        "after": "单辆无人车\nFN MAG 7.62mm 遥控武器站",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 10156,
+        "msgid": "Single UGV\nM2HB 12.7mm remote station",
+        "before": "单辆 UGV\nM2HB 12.7mm 遥控武器站",
+        "after": "单辆无人车\nM2HB 12.7mm 遥控武器站",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 10172,
+        "msgid": "German Unimog 5-tonne tactical truck. One driver operates the unarmored vehicle; its troop body seats one full squad or carries one UGV.",
+        "before": "德国乌尼莫克 5 吨战术卡车。一名驾驶员操作这辆无装甲车辆；其载员车厢可乘坐一个满编班组，或搭载一台 UGV。",
+        "after": "德国乌尼莫克 5 吨战术卡车。一名驾驶员操作这辆无装甲车辆；其载员车厢可乘坐一个满编班组，或搭载一台无人车。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 19,
+        "zwAfter": 19
+      },
+      {
+        "index": 10175,
+        "msgid": "Oshkosh M1083A1P2 MTV (Medium Tactical Vehicle), the standard 6x6 five-ton cargo truck of the U.S. Army's Family of Medium Tactical Vehicles (FMTV). A Caterpillar C7 diesel gives it 94 km/h on the road and a 10,000 lb (4,536 kg) payload across country. One driver operates it from the three-seat cab; with the troop seat kit on its drop-side bed it seats one full squad, or it carries one UGV. Unarmored: small arms, fragments and mines go through the cab and the bed alike.",
+        "before": "Oshkosh M1083A1P2 MTV（中型战术车），美国陆军中型战术车族（FMTV）的标准 6×6 五吨货运卡车。Caterpillar C7 柴油发动机使其公路速度达 94 公里/小时，越野载荷为 10,000 磅（4,536 公斤）。一名驾驶员在三座驾驶室内操作；在可侧翻的货厢上加装载员座椅套件后，可乘坐一个满编班组，或搭载一台 UGV。无装甲：轻武器、破片和地雷均能同样轻易地穿透驾驶室和货厢。",
+        "after": "Oshkosh M1083A1P2 MTV（中型战术车），美国陆军中型战术车族（FMTV）的标准 6×6 五吨货运卡车。Caterpillar C7 柴油发动机使其公路速度达 94 公里/小时，越野载荷为 10,000 磅（4,536 公斤）。一名驾驶员在三座驾驶室内操作；在可侧翻的货厢上加装载员座椅套件后，可乘坐一个满编班组，或搭载一台无人车。无装甲：轻武器、破片和地雷均能同样轻易地穿透驾驶室和货厢。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 47,
+        "zwAfter": 47
+      },
+      {
+        "index": 10176,
+        "msgid": "Polish Jelcz 442.32 high-mobility 4x4 medium truck. Its 4,000 kg cross-country payload and cargo body can carry supplies, one infantry squad, or a UGV; its troop benches seat one full squad. The cargo body remains soft-skinned and vulnerable to mines, fragments, and small arms.",
+        "before": "波兰 Jelcz 442.32 高机动 4×4 中型卡车。其 4,000 公斤越野载荷和货厢可运送补给、一个步兵班组或一台 UGV；载员长凳可乘坐一个满编班组。货厢仍为软皮结构，易受地雷、破片和轻武器伤害。",
+        "after": "波兰 Jelcz 442.32 高机动 4×4 中型卡车。其 4,000 公斤越野载荷和货厢可运送补给、一个步兵班组或一台无人车；载员长凳可乘坐一个满编班组。货厢仍为软皮结构，易受地雷、破片和轻武器伤害。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 27,
+        "zwAfter": 27
+      },
+      {
+        "index": 10177,
+        "msgid": "Rheinmetall MAN HX-family UTF 5t (ungeschütztes Transportfahrzeug, unprotected transport vehicle), the Bundeswehr's standard 5-tonne tactical truck. One driver operates the unarmored vehicle; its tarpaulin cargo body seats one full squad or carries one UGV.",
+        "before": "Rheinmetall MAN HX 系列 UTF 5t（ungeschütztes Transportfahrzeug，无防护运输车），联邦国防军标准 5 吨战术卡车。一名驾驶员操作这辆无装甲车辆；其篷布货厢可乘坐一个满编班组，或搭载一台 UGV。",
+        "after": "Rheinmetall MAN HX 系列 UTF 5t（ungeschütztes Transportfahrzeug，无防护运输车），联邦国防军标准 5 吨战术卡车。一名驾驶员操作这辆无装甲车辆；其篷布货厢可乘坐一个满编班组，或搭载一台无人车。",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 23,
+        "zwAfter": 23
+      },
+      {
+        "index": 11452,
+        "msgid": "Kurier UGV (MG)",
+        "before": "Kurier UGV（机枪）",
+        "after": "Kurier 无人车（机枪）",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 11552,
+        "msgid": "Kurier UGV Section",
+        "before": "Kurier UGV 班",
+        "after": "Kurier 无人车班",
+        "reason": "G2: UGV abbreviation -> 无人车",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 11453,
+        "msgid": "Kurier UGV (RPO-A)",
+        "before": "Kurier 无人战车（RPO-A）",
+        "after": "Kurier 无人车（RPO-A）",
+        "reason": "G2: 无人战车 -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11454,
+        "msgid": "Hunter WOLF UGV (M2HB)",
+        "before": "Hunter WOLF 无人战车（M2HB）",
+        "after": "Hunter WOLF 无人车（M2HB）",
+        "reason": "G2: 无人战车 -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11455,
+        "msgid": "THeMIS UGV (MAG)",
+        "before": "THeMIS 无人战车（MAG）",
+        "after": "THeMIS 无人车（MAG）",
+        "reason": "G2: 无人战车 -> 无人车",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 112,
+        "msgid": "Every figure in this guide (vehicles, infantry, unmanned ground vehicles, unmanned aircraft, artillery, aircraft and air defence) is the one the unit fights with in battle, the same as on its information sheet.",
+        "before": "本指南中的每项数值（车辆、步兵、无人地面车辆、无人机、火炮、飞机与防空）均为该单位在战斗中实际使用的数值，与其信息表一致。",
+        "after": "本指南中的每项数值（车辆、步兵、无人车、无人机、火炮、飞机与防空）均为该单位在战斗中实际使用的数值，与其信息表一致。",
+        "reason": "G2: displayed formal label/prose -> 无人车",
+        "zwBefore": 21,
+        "zwAfter": 19
+      },
+      {
+        "index": 169,
+        "msgid": "Unmanned Ground Vehicles",
+        "before": "无人地面车辆",
+        "after": "无人车",
+        "reason": "G2: displayed formal label/prose -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 181,
+        "msgid": "Unmanned ground vehicle",
+        "before": "无人地面车辆",
+        "after": "无人车",
+        "reason": "G2: displayed formal label/prose -> 无人车",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 8978,
+        "msgid": "You command more than just the tank: the IFV, infantry squads, unmanned ground vehicles and air assets. [color=#f2c73f]TAB[/color] steps to the next unit still [b]awaiting orders[/b] this turn — one that has not yet moved, fired or spent anything. Once every unit has had its orders, TAB goes round them all, and the END TURN key glows green: nobody is left waiting.",
+        "before": "你指挥的不止坦克：还有 IFV、步兵班组、无人地面车辆和空中资产。[color=#f2c73f]TAB[/color] 会切换到本回合仍 [b]等待命令[/b] 的下一个单位——尚未移动、射击或消耗任何点数的单位。所有单位都接到命令后，TAB 会循环遍历它们，结束回合键亮绿：没有单位仍在等待。",
+        "after": "你指挥的不止坦克：还有 IFV、步兵班组、无人车和空中资产。[color=#f2c73f]TAB[/color] 会切换到本回合仍 [b]等待命令[/b] 的下一个单位——尚未移动、射击或消耗任何点数的单位。所有单位都接到命令后，TAB 会循环遍历它们，结束回合键亮绿：没有单位仍在等待。",
+        "reason": "G2: displayed formal label/prose -> 无人车",
+        "zwBefore": 38,
+        "zwAfter": 36
+      },
+      {
+        "index": 8948,
+        "msgid": "This lesson introduces the GOBLIN unmanned ground vehicle (UGV). You will unload it, drive it from the operator's position and see what happens when the control link is lost.",
+        "before": "本课介绍 GOBLIN 无人地面车辆（UGV）。你将卸下它，从操作位驾驶它，并观察控制链路断开时会发生什么。",
+        "after": "本课介绍 GOBLIN 无人车。你将卸下它，从操作位驾驶它，并观察控制链路断开时会发生什么。",
+        "reason": "G2: natural tutorial definition",
+        "zwBefore": 18,
+        "zwAfter": 15
+      },
+      {
+        "index": 558,
+        "msgid": "PzH 2000 155mm",
+        "before": "PzH 2000 155 毫米",
+        "after": "PzH 2000 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 559,
+        "msgid": "CAESAR 155mm",
+        "before": "CAESAR 155 毫米",
+        "after": "CAESAR 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 560,
+        "msgid": "M/41D 120mm Mortar",
+        "before": "M/41D 120 毫米迫击炮",
+        "after": "M/41D 120mm迫击炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 6960,
+        "msgid": "M119A3 105mm Howitzer",
+        "before": "M119A3 105毫米榴弹炮",
+        "after": "M119A3 105mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 6961,
+        "msgid": "M777A2 155mm Howitzer",
+        "before": "M777A2 155毫米榴弹炮",
+        "after": "M777A2 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11475,
+        "msgid": "RAK 120mm Mortar",
+        "before": "RAK 120毫米迫击炮",
+        "after": "RAK 120mm迫击炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11476,
+        "msgid": "AHS Krab 155mm",
+        "before": "AHS Krab 155毫米自行榴弹炮",
+        "after": "AHS Krab 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11477,
+        "msgid": "K9 Thunder 155mm",
+        "before": "K9 Thunder 155 毫米自行榴弹炮",
+        "after": "K9 Thunder 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11478,
+        "msgid": "2S31 Vena 120mm",
+        "before": "2S31 Vena 120毫米自行迫榴炮",
+        "after": "2S31 Vena 120mm迫榴炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11479,
+        "msgid": "2S19 Msta-S 152mm",
+        "before": "2S19 Msta-S 152毫米自行榴弹炮",
+        "after": "2S19 Msta-S 152mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11480,
+        "msgid": "2S35 Koalitsiya-SV",
+        "before": "2S35 Koalitsiya-SV 152毫米自行榴弹炮",
+        "after": "2S35 Koalitsiya-SV 152mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11481,
+        "msgid": "M109A7 Paladin 155mm",
+        "before": "M109A7 Paladin 155 毫米自行榴弹炮",
+        "after": "M109A7 Paladin 155mm榴弹炮",
+        "reason": "G3: artillery name format",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 8790,
+        "msgid": "OBJ ALPHA",
+        "before": "目标阿尔法",
+        "after": "目标ALPHA",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 8791,
+        "msgid": "OBJ BRAVO",
+        "before": "目标布拉沃",
+        "after": "目标BRAVO",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11559,
+        "msgid": "OBJ ANVIL",
+        "before": "目标铁砧",
+        "after": "目标ANVIL",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11560,
+        "msgid": "OBJ HAMMER",
+        "before": "目标铁锤",
+        "after": "目标HAMMER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11561,
+        "msgid": "OBJ SABER",
+        "before": "目标军刀",
+        "after": "目标SABER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11562,
+        "msgid": "OBJ TALON",
+        "before": "目标利爪",
+        "after": "目标TALON",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11563,
+        "msgid": "OBJ LION",
+        "before": "目标雄狮",
+        "after": "目标LION",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11564,
+        "msgid": "OBJ DAGGER",
+        "before": "目标匕首",
+        "after": "目标DAGGER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11565,
+        "msgid": "OBJ BASTION",
+        "before": "目标堡垒",
+        "after": "目标BASTION",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11566,
+        "msgid": "OBJ CITADEL",
+        "before": "目标要塞",
+        "after": "目标CITADEL",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11567,
+        "msgid": "OBJ SHIELD",
+        "before": "目标盾牌",
+        "after": "目标SHIELD",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11568,
+        "msgid": "OBJ GUARD",
+        "before": "目标卫士",
+        "after": "目标GUARD",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11569,
+        "msgid": "OBJ KEEP",
+        "before": "目标主堡",
+        "after": "目标KEEP",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11570,
+        "msgid": "OBJ BULWARK",
+        "before": "目标壁垒",
+        "after": "目标BULWARK",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11571,
+        "msgid": "OBJ EAGLE",
+        "before": "目标雄鹰",
+        "after": "目标EAGLE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11572,
+        "msgid": "OBJ FALCON",
+        "before": "目标猎鹰",
+        "after": "目标FALCON",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11573,
+        "msgid": "OBJ HAWK",
+        "before": "目标苍鹰",
+        "after": "目标HAWK",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11574,
+        "msgid": "OBJ RAVEN",
+        "before": "目标渡鸦",
+        "after": "目标RAVEN",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11575,
+        "msgid": "OBJ VIPER",
+        "before": "目标蝰蛇",
+        "after": "目标VIPER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11576,
+        "msgid": "OBJ COBRA",
+        "before": "目标眼镜蛇",
+        "after": "目标COBRA",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11577,
+        "msgid": "OBJ GATE",
+        "before": "目标大门",
+        "after": "目标GATE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11578,
+        "msgid": "OBJ BREACH",
+        "before": "目标突破口",
+        "after": "目标BREACH",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11579,
+        "msgid": "OBJ PASSAGE",
+        "before": "目标通道",
+        "after": "目标PASSAGE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11580,
+        "msgid": "OBJ THUNDER",
+        "before": "目标雷霆",
+        "after": "目标THUNDER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11581,
+        "msgid": "OBJ TORCH",
+        "before": "目标火炬",
+        "after": "目标TORCH",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11582,
+        "msgid": "OBJ ARROW",
+        "before": "目标利箭",
+        "after": "目标ARROW",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11583,
+        "msgid": "OBJ COPPER",
+        "before": "目标铜",
+        "after": "目标COPPER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11584,
+        "msgid": "OBJ BRONZE",
+        "before": "目标青铜",
+        "after": "目标BRONZE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11585,
+        "msgid": "OBJ SILVER",
+        "before": "目标白银",
+        "after": "目标SILVER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11586,
+        "msgid": "OBJ IRON",
+        "before": "目标铁",
+        "after": "目标IRON",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11587,
+        "msgid": "OBJ STEEL",
+        "before": "目标钢",
+        "after": "目标STEEL",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11588,
+        "msgid": "OBJ GRANITE",
+        "before": "目标花岗岩",
+        "after": "目标GRANITE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11589,
+        "msgid": "OBJ ATLAS",
+        "before": "目标阿特拉斯",
+        "after": "目标ATLAS",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11590,
+        "msgid": "OBJ TITAN",
+        "before": "目标泰坦",
+        "after": "目标TITAN",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11591,
+        "msgid": "OBJ ORION",
+        "before": "目标猎户座",
+        "after": "目标ORION",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11592,
+        "msgid": "OBJ VEGA",
+        "before": "目标织女星",
+        "after": "目标VEGA",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11593,
+        "msgid": "OBJ NOMAD",
+        "before": "目标游牧者",
+        "after": "目标NOMAD",
+        "reason": "G1: objective code retained",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 11594,
+        "msgid": "OBJ RANGER",
+        "before": "目标游骑兵",
+        "after": "目标RANGER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11595,
+        "msgid": "OBJ LINK",
+        "before": "目标链接",
+        "after": "目标LINK",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11596,
+        "msgid": "OBJ HAVEN",
+        "before": "目标避风港",
+        "after": "目标HAVEN",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11597,
+        "msgid": "OBJ LIFELINE",
+        "before": "目标生命线",
+        "after": "目标LIFELINE",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11598,
+        "msgid": "OBJ ALLY",
+        "before": "目标盟友",
+        "after": "目标ALLY",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11599,
+        "msgid": "OBJ ANCHOR",
+        "before": "目标锚点",
+        "after": "目标ANCHOR",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11600,
+        "msgid": "OBJ RELIEF",
+        "before": "目标驰援",
+        "after": "目标RELIEF",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11601,
+        "msgid": "OBJ LANTERN",
+        "before": "目标灯笼",
+        "after": "目标LANTERN",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11602,
+        "msgid": "OBJ EMBER",
+        "before": "目标余烬",
+        "after": "目标EMBER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11603,
+        "msgid": "OBJ HATCHET",
+        "before": "目标手斧",
+        "after": "目标HATCHET",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11604,
+        "msgid": "OBJ NIGHTJAR",
+        "before": "目标夜鹰",
+        "after": "目标NIGHTJAR",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11605,
+        "msgid": "OBJ SPARK",
+        "before": "目标火花",
+        "after": "目标SPARK",
+        "reason": "G1: objective code retained",
+        "zwBefore": 1,
+        "zwAfter": 0
+      },
+      {
+        "index": 11606,
+        "msgid": "OBJ KNOCKER",
+        "before": "目标破门者",
+        "after": "目标KNOCKER",
+        "reason": "G1: objective code retained",
+        "zwBefore": 2,
+        "zwAfter": 0
+      },
+      {
+        "index": 10,
+        "msgid": "ENGLISH",
+        "before": "英语",
+        "after": "ENGLISH",
+        "reason": "G6: language name",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 102,
+        "msgid": "SECTOR %d · %s · %s",
+        "before": "扇区 %d · %s · %s",
+        "after": "区域 %d · %s · %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 103,
+        "msgid": "%s · SECTOR %d %s",
+        "before": "%s · 扇区 %d %s",
+        "after": "%s · 区域 %d %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 104,
+        "msgid": "Sector %d %s: %s, seed %d. %d battles, %d ruins, %d craters.",
+        "before": "扇区 %d %s：%s，种子 %d。%d 场战斗，%d 处废墟，%d 个弹坑。",
+        "after": "区域 %d %s：%s，种子 %d。%d 场战斗，%d 处废墟，%d 个弹坑。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 8,
+        "zwAfter": 8
+      },
+      {
+        "index": 1676,
+        "msgid": "5, 7 or 9 sectors. Each keeps its ground and its ruins between battles.",
+        "before": "5、7 或 9 个扇区。每个扇区在战斗间保留地形与废墟。",
+        "after": "5、7 或 9 个区域。每个区域在战斗间保留地形与废墟。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 9,
+        "zwAfter": 9
+      },
+      {
+        "index": 1688,
+        "msgid": "Random front, persistent sectors.",
+        "before": "随机战线，各扇区状态跨战斗保留。",
+        "after": "随机战线，各区域状态跨战斗保留。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 6,
+        "zwAfter": 6
+      },
+      {
+        "index": 1696,
+        "msgid": "%d SECTORS",
+        "before": "%d 个扇区",
+        "after": "%d 个区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 1697,
+        "msgid": "SECTORS",
+        "before": "扇区",
+        "after": "区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 1711,
+        "msgid": "Battles open with a meeting engagement on the middle sector. The winner exploits (advance or breakthrough, or you delay), then attacks or defends the next line. Every sector keeps its map and its ruins between battles.",
+        "before": "战事以中央扇区的遭遇战打响。胜方扩张战果（选择推进或突破，败方亦可组织迟滞），随后在下一道防线展开攻防。各扇区在多场战斗间会保留原有地图与战损废墟。",
+        "after": "战事以中央区域的遭遇战打响。胜方扩张战果（选择推进或突破，败方亦可组织迟滞），随后在下一道防线展开攻防。各区域在多场战斗间会保留原有地图与战损废墟。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 28,
+        "zwAfter": 28
+      },
+      {
+        "index": 1716,
+        "msgid": "%s ON SECTOR %d",
+        "before": "%s 于扇区 %d",
+        "after": "%s 于区域 %d",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 1732,
+        "msgid": "SECTOR NOW %s",
+        "before": "扇区现归 %s",
+        "after": "区域现归 %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 1733,
+        "msgid": "GENERATING SECTOR GROUND…",
+        "before": "正在生成扇区地形…",
+        "after": "正在生成区域地形…",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 1737,
+        "msgid": "We took the enemy's last sector.",
+        "before": "我们夺取了敌方最后一个扇区。",
+        "after": "我们夺取了敌方最后一个区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 1741,
+        "msgid": "The enemy took our last sector.",
+        "before": "敌方夺取了我们最后一个扇区。",
+        "after": "敌方夺取了我们最后一个区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 1750,
+        "msgid": "WE TOOK THEIR LAST SECTOR",
+        "before": "我们夺取了敌方最后一个扇区",
+        "after": "我们夺取了敌方最后一个区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 5,
+        "zwAfter": 5
+      },
+      {
+        "index": 1751,
+        "msgid": "WE LOST OUR LAST SECTOR",
+        "before": "我们失去了最后一个扇区",
+        "after": "我们失去了最后一个区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 4,
+        "zwAfter": 4
+      },
+      {
+        "index": 1752,
+        "msgid": "SECTOR BALANCE %s · %s",
+        "before": "扇区均势 %s · %s",
+        "after": "区域均势 %s · %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 1784,
+        "msgid": "MISSION · SECTOR",
+        "before": "任务 · 扇区",
+        "after": "任务 · 区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 1841,
+        "msgid": "Built in the skirmish builder for the first battle, then carried from sector to sector: crews, veterancy and losses.",
+        "before": "在遭遇战构建器中为首战组建，随后逐扇区延续：包括乘员、经验等级与战损。",
+        "after": "在遭遇战构建器中为首战组建，随后逐区域延续：包括乘员、经验等级与战损。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 14,
+        "zwAfter": 14
+      },
+      {
+        "index": 1849,
+        "msgid": "HELD ON SECTOR %d %s",
+        "before": "守住扇区 %d %s",
+        "after": "守住区域 %d %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 1855,
+        "msgid": "The battlegroup is built in the skirmish builder for the first battle, then carried from sector to sector.",
+        "before": "战斗群会在首战前于遭遇战构建器中组建，随后逐扇区延续。",
+        "after": "战斗群会在首战前于遭遇战构建器中组建，随后逐区域延续。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 1877,
+        "msgid": "Give up the next battle's sector without a fight: squads refill, replacements arrive, the enemy refits too.",
+        "before": "放弃下一场战斗的扇区而不交战：己方班组补员、补充兵力抵达，敌方也将同步整补。",
+        "after": "放弃下一场战斗的区域而不交战：己方班组补员、补充兵力抵达，敌方也将同步整补。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 13,
+        "zwAfter": 13
+      },
+      {
+        "index": 1878,
+        "msgid": "Give up sector %d %s without a fight to refit the battlegroup? Squads refill and replacements arrive; the enemy refits too.",
+        "before": "不战放弃扇区 %d %s 以整补战斗群？班组将得到补充，增援也会到位；敌方同样会整补。",
+        "after": "不战放弃区域 %d %s 以整补战斗群？班组将得到补充，增援也会到位；敌方同样会整补。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 11,
+        "zwAfter": 11
+      },
+      {
+        "index": 1879,
+        "msgid": "SECTOR %d %s GIVEN UP",
+        "before": "扇区 %d %s 已放弃",
+        "after": "区域 %d %s 已放弃",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2421,
+        "msgid": "Small sector, 2 km x 2 km (40 x 40 hexes)",
+        "before": "小型扇区，2 公里 x 2 公里（40 x 40 六角格）",
+        "after": "小型区域，2 公里 x 2 公里（40 x 40 六角格）",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 2422,
+        "msgid": "Medium sector, 3 km x 3 km (60 x 60 hexes)",
+        "before": "中型扇区，3 公里 x 3 公里（60 x 60 六角格）",
+        "after": "中型区域，3 公里 x 3 公里（60 x 60 六角格）",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 2423,
+        "msgid": "Large sector, 4 km x 4 km (80 x 80 hexes)",
+        "before": "大型扇区，4 公里 x 4 公里（80 x 80 六角格）",
+        "after": "大型区域，4 公里 x 4 公里（80 x 80 六角格）",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 2424,
+        "msgid": "Medium town sector, 3 km x 3 km (60 x 60 hexes)",
+        "before": "中型城镇扇区，3 公里 x 3 公里（60 x 60 六角格）",
+        "after": "中型城镇区域，3 公里 x 3 公里（60 x 60 六角格）",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 4,
+        "zwAfter": 4
+      },
+      {
+        "index": 2425,
+        "msgid": "Unknown sector",
+        "before": "未知扇区",
+        "after": "未知区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 2655,
+        "msgid": "SECTOR",
+        "before": "扇区",
+        "after": "区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2656,
+        "msgid": "SECTOR — CONFIRMED",
+        "before": "扇区 — 已确认",
+        "after": "区域 — 已确认",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 2658,
+        "msgid": "SELECT SECTOR",
+        "before": "选择扇区",
+        "after": "选择区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 2941,
+        "msgid": "This sector's tank cap is full — bench another tank first.",
+        "before": "此扇区坦克上限已满 — 请先搁置另一辆坦克。",
+        "after": "此区域坦克上限已满 — 请先搁置另一辆坦克。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 8,
+        "zwAfter": 8
+      },
+      {
+        "index": 2942,
+        "msgid": "This sector's cap is full — bench another unit first.",
+        "before": "此扇区上限已满 — 请先搁置另一单位。",
+        "after": "此区域上限已满 — 请先搁置另一单位。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 7,
+        "zwAfter": 7
+      },
+      {
+        "index": 2943,
+        "msgid": "This sector's attachment cap is full — bench another first.",
+        "before": "此扇区配属上限已满 — 请先搁置另一配属。",
+        "after": "此区域配属上限已满 — 请先搁置另一配属。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 8,
+        "zwAfter": 8
+      },
+      {
+        "index": 3024,
+        "msgid": "%s SECTOR",
+        "before": "%s 扇区",
+        "after": "%s 区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3172,
+        "msgid": "No confirmed report on this sector yet — %s.",
+        "before": "此扇区尚无确认报告 — %s。",
+        "after": "此区域尚无确认报告 — %s。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 3237,
+        "msgid": "Sector",
+        "before": "扇区",
+        "after": "区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 3323,
+        "msgid": "The battle limit was reached with our side ahead in sectors.",
+        "before": "达到战斗回合上限时，我方在扇区控制上领先。",
+        "after": "达到战斗回合上限时，我方在区域控制上领先。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 9,
+        "zwAfter": 9
+      },
+      {
+        "index": 3324,
+        "msgid": "The battle limit was reached without a decisive lead in sectors.",
+        "before": "达到战斗回合上限时，双方在扇区控制上未分胜负。",
+        "after": "达到战斗回合上限时，双方在区域控制上未分胜负。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 3325,
+        "msgid": "The battle limit was reached with the enemy ahead in sectors.",
+        "before": "达到战斗回合上限时，敌方在扇区控制上领先。",
+        "after": "达到战斗回合上限时，敌方在区域控制上领先。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 9,
+        "zwAfter": 9
+      },
+      {
+        "index": 3367,
+        "msgid": "The operation has a limit of %d battles. If the limit is reached, control of the sectors decides the outcome.",
+        "before": "本次行动最多进行 %d 场战斗。若达到上限，将由扇区控制权决定胜负。",
+        "after": "本次行动最多进行 %d 场战斗。若达到上限，将由区域控制权决定胜负。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 10,
+        "zwAfter": 10
+      },
+      {
+        "index": 3370,
+        "msgid": "Give up the next sector without a fight. Both sides replenish their forces.",
+        "before": "不战放弃下一个扇区。双方均会补充部队。",
+        "after": "不战放弃下一个区域。双方均会补充部队。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 8,
+        "zwAfter": 8
+      },
+      {
+        "index": 3373,
+        "msgid": "Sector intelligence is unconfirmed — %s.",
+        "before": "扇区情报尚未确认 — %s。",
+        "after": "区域情报尚未确认 — %s。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 3374,
+        "msgid": "Time of day: %s. Weather: %s. Sector size: %s (%s).",
+        "before": "时段：%s。天气：%s。扇区尺寸：%s（%s）。",
+        "after": "时段：%s。天气：%s。区域尺寸：%s（%s）。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 7,
+        "zwAfter": 7
+      },
+      {
+        "index": 3523,
+        "msgid": "%s / %s · sector %s",
+        "before": "%s / %s · 扇区 %s",
+        "after": "%s / %s · 区域 %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 4200,
+        "msgid": "No marked objectives in this sector — the mission is decided by the task above.",
+        "before": "此扇区无标记目标 — 胜负由上述任务决定。",
+        "after": "此区域无标记目标 — 胜负由上述任务决定。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 6,
+        "zwAfter": 6
+      },
+      {
+        "index": 4357,
+        "msgid": "[color=#cc8844]Escalation: OPFOR fire direction center plots the active sector[/color]",
+        "before": "[color=#cc8844]局势升级：OPFOR 火力指挥中心标绘活跃扇区[/color]",
+        "after": "[color=#cc8844]局势升级：OPFOR 火力指挥中心标绘活跃区域[/color]",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 7,
+        "zwAfter": 7
+      },
+      {
+        "index": 5510,
+        "msgid": "Open the sector library.",
+        "before": "打开扇区库。",
+        "after": "打开区域库。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 6149,
+        "msgid": "Light / weather: %s / %s. Sector: %s — %s.",
+        "before": "光照 / 天气：%s / %s。扇区：%s — %s。",
+        "after": "光照 / 天气：%s / %s。区域：%s — %s。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      },
+      {
+        "index": 6439,
+        "msgid": "Saved to user://maps. It appears in SKIRMISH under SECTOR, alongside the shipped maps.",
+        "before": "保存至 user://maps。它将出现在遭遇战的扇区下，与自带地图并列。",
+        "after": "保存至 user://maps。它将出现在遭遇战的区域下，与自带地图并列。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 9,
+        "zwAfter": 9
+      },
+      {
+        "index": 7290,
+        "msgid": "Sector %d",
+        "before": "扇区 %d",
+        "after": "区域 %d",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 7291,
+        "msgid": "Sector %d · %s",
+        "before": "扇区 %d · %s",
+        "after": "区域 %d · %s",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
+      },
+      {
+        "index": 7315,
+        "msgid": "IN SECTOR",
+        "before": "位于扇区内",
+        "after": "位于区域内",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 2,
+        "zwAfter": 2
+      },
+      {
+        "index": 7427,
+        "msgid": "OPFOR occupies a prepared defensive belt around the designated objectives in %s. Its immediate purpose is to hold the sector and deny NATO freedom of manoeuvre along the local road net.",
+        "before": "OPFOR 在 %s 的指定目标周围占据预设防御地带。其直接目的是守住该扇区，并阻止北约沿地方道路网自由机动。",
+        "after": "OPFOR 在 %s 的指定目标周围占据预设防御地带。其直接目的是守住该区域，并阻止北约沿地方道路网自由机动。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 18,
+        "zwAfter": 18
+      },
+      {
+        "index": 7428,
+        "msgid": "The %s task force attacks through %s at H-hour to seize all designated objectives within the allotted tactical window, in order to rupture OPFOR's local defence and secure the sector for follow-on forces.",
+        "before": "%s 特遣队于 H 时经 %s 发起进攻，在分配的战术窗口内夺取所有指定目标，以突破 OPFOR 局部防御并为后续部队稳固该扇区。",
+        "after": "%s 特遣队于 H 时经 %s 发起进攻，在分配的战术窗口内夺取所有指定目标，以突破 OPFOR 局部防御并为后续部队稳固该区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 17,
+        "zwAfter": 17
+      },
+      {
+        "index": 9102,
+        "msgid": "Sector balance",
+        "before": "扇区均势",
+        "after": "区域均势",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
+      },
+      {
+        "index": 9172,
+        "msgid": "The balance is the number of sectors you hold minus the number the enemy holds. At the battle limit, a lead of at least two sectors wins. A difference of zero or one sector is a draw.",
+        "before": "均势是你占据的扇区数减去敌方占据的扇区数。在战斗上限时，领先至少两个扇区获胜。相差零或一个扇区为平局。",
+        "after": "均势是你占据的区域数减去敌方占据的区域数。在战斗上限时，领先至少两个区域获胜。相差零或一个区域为平局。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 23,
+        "zwAfter": 23
+      },
+      {
+        "index": 11613,
         "msgid": "◂ SECT",
-        "msgstr": "◂ 扇区",
-        "category": "generated-front-control"
+        "before": "◂ 扇区",
+        "after": "◂ 区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
       },
       {
+        "index": 11614,
         "msgid": "SECT ▸",
-        "msgstr": "扇区 ▸",
-        "category": "generated-front-control"
+        "before": "扇区 ▸",
+        "after": "区域 ▸",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 0,
+        "zwAfter": 0
       },
       {
-        "msgid": "CONT",
-        "msgstr": "等高线",
-        "category": "generated-front-control"
+        "index": 9078,
+        "msgid": "Sector map",
+        "before": "防区地图",
+        "after": "区域地图",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
       },
       {
-        "msgid": "ABANDON",
-        "msgstr": "放弃",
-        "category": "generated-front-control"
+        "index": 9089,
+        "msgid": "Sector keys",
+        "before": "防区按键",
+        "after": "区域按键",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 1,
+        "zwAfter": 1
       },
       {
-        "msgid": "SMALL · 2 KM",
-        "msgstr": "小 · 2 公里",
-        "category": "generated-front-size-distance"
+        "index": 9146,
+        "msgid": "Use ◂ SECT and SECT ▸ to move along the front. NEXT BATTLE jumps to the sector where you will fight next.",
+        "before": "用 ◂ SECT 和 SECT ▸ 沿前线移动。NEXT BATTLE 跳转到你下一场战斗的防区。",
+        "after": "用 ◂ SECT 和 SECT ▸ 沿前线移动。NEXT BATTLE 跳转到你下一场战斗的区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 7,
+        "zwAfter": 7
       },
       {
-        "msgid": "MEDIUM · 3 KM",
-        "msgstr": "中 · 3 公里",
-        "category": "generated-front-size-distance"
+        "index": 9148,
+        "msgid": "The left side shows the operation name, day and battle number. The right side shows how many sectors you control.",
+        "before": "左侧显示行动名称、天数和战斗编号。右侧显示你控制多少防区。",
+        "after": "左侧显示行动名称、天数和战斗编号。右侧显示你控制多少区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 12,
+        "zwAfter": 12
       },
       {
-        "msgid": "LARGE · 4 KM",
-        "msgstr": "大 · 4 公里",
-        "category": "generated-front-size-distance"
+        "index": 9149,
+        "msgid": "The preview shows the selected sector, including ruins and craters left by earlier battles. Its name appears below the map.",
+        "before": "预览显示所选防区，包括先前战斗留下的废墟和弹坑。其名称显示在地图下方。",
+        "after": "预览显示所选区域，包括先前战斗留下的废墟和弹坑。其名称显示在地图下方。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 14,
+        "zwAfter": 14
       },
       {
-        "msgid": "IRON GATE",
-        "msgstr": "铁闸",
-        "category": "operation-codename"
+        "index": 9151,
+        "msgid": "Each row shows the result of a battle and who held each sector afterwards. The outline marks the sector where the battle took place.",
+        "before": "每行显示一场战斗的结果及之后谁占据各防区。轮廓标记战斗发生的防区。",
+        "after": "每行显示一场战斗的结果及之后谁占据各区域。轮廓标记战斗发生的区域。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 13,
+        "zwAfter": 13
       },
       {
-        "msgid": "GREY HERON",
-        "msgstr": "苍鹭",
-        "category": "operation-codename"
+        "index": 9158,
+        "msgid": "Your rear is on the left and the enemy's is on the right. Each sector's colour shows who controls it. Click a sector to see its map below.",
+        "before": "你的后方在左，敌方在右。每个防区的颜色显示谁控制它。点击防区在下方查看其地图。",
+        "after": "你的后方在左，敌方在右。每个区域的颜色显示谁控制它。点击区域在下方查看其地图。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 16,
+        "zwAfter": 16
       },
       {
-        "msgid": "NORTH WIND",
-        "msgstr": "北风",
-        "category": "operation-codename"
+        "index": 9161,
+        "msgid": "A longer front gives you more sectors and a higher battle limit. The limit is one more than the number of sectors, and refit turns count toward it.",
+        "before": "更长的前线给你更多防区和更高的战斗上限。上限比防区数多一，整补回合计入其中。",
+        "after": "更长的前线给你更多区域和更高的战斗上限。上限比区域数多一，整补回合计入其中。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 15,
+        "zwAfter": 15
       },
       {
-        "msgid": "STEEL RAIN",
-        "msgstr": "钢雨",
-        "category": "operation-codename"
+        "index": 9171,
+        "msgid": "The preview shows objectives, your deployment zone and any known enemy information. The label above identifies the sector and map number. The legend below explains the map markers.",
+        "before": "预览显示目标、你的部署区和任何已知敌方信息。上方标签标识防区和地图编号。下方图例解释地图标记。",
+        "after": "预览显示目标、你的部署区和任何已知敌方信息。上方标签标识区域和地图编号。下方图例解释地图标记。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 20,
+        "zwAfter": 20
       },
       {
-        "msgid": "AMBER LINE",
-        "msgstr": "琥珀防线",
-        "category": "operation-codename"
+        "index": 9179,
+        "msgid": "Taking the enemy's last sector ends the operation in a decisive victory. Losing your last sector is a decisive defeat. If the battle limit is reached first, control of the sectors determines the result.",
+        "before": "夺取敌方最后一个防区以决定性胜利结束行动。失去你的最后一个防区是决定性失败。若先达到战斗上限，防区控制决定结果。",
+        "after": "夺取敌方最后一个区域以决定性胜利结束行动。失去你的最后一个区域是决定性失败。若先达到战斗上限，区域控制决定结果。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 24,
+        "zwAfter": 24
       },
       {
-        "msgid": "BLACK FORD",
-        "msgstr": "黑渡",
-        "category": "operation-codename"
+        "index": 9713,
+        "msgid": "Use {REROLL FRONT} or the REROLL key to generate a different front with a new operation name, sectors and maps.",
+        "before": "使用 {REROLL FRONT} 或 REROLL 键生成不同的前线，含新的行动名称、防区与地图。",
+        "after": "使用 {REROLL FRONT} 或 REROLL 键生成不同的前线，含新的行动名称、区域与地图。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 8,
+        "zwAfter": 8
       },
       {
-        "msgid": "WINTER OAK",
-        "msgstr": "冬橡",
-        "category": "operation-codename"
+        "index": 9740,
+        "msgid": "Set up an operation across 5, 7 or 9 sectors. You lead the same battlegroup throughout the campaign, so losses and crew experience carry over between battles. When the settings are ready, select {GENERATE ▸}.",
+        "before": "设置横跨 5、7 或 9 个防区的行动。整个战役中你指挥同一战斗群，因此损失与乘员经验在战斗间延续。设置就绪后选择 {GENERATE ▸}。",
+        "after": "设置横跨 5、7 或 9 个区域的行动。整个战役中你指挥同一战斗群，因此损失与乘员经验在战斗间延续。设置就绪后选择 {GENERATE ▸}。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 21,
+        "zwAfter": 21
       },
       {
-        "msgid": "RED BRIDGE",
-        "msgstr": "红桥",
-        "category": "operation-codename"
+        "index": 9742,
+        "msgid": "After a defeat, choose {REFIT} to give up the next sector without fighting. Your squads regain personnel and you receive replacements, while the enemy also recovers. The refit uses one slot on the operation track.",
+        "before": "战败后，选择 {REFIT} 不战而放弃下一个防区。你的班组恢复人员并获得补充，敌方也恢复。整补占用行动轨道上的一个槽位。",
+        "after": "战败后，选择 {REFIT} 不战而放弃下一个区域。你的班组恢复人员并获得补充，敌方也恢复。整补占用行动轨道上的一个槽位。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 22,
+        "zwAfter": 22
       },
       {
-        "msgid": "LONG SHADOW",
-        "msgstr": "长影",
-        "category": "operation-codename"
+        "index": 9751,
+        "msgid": "The {OPERATION} track has one space per battle, including time spent on refit. Taking the enemy's last sector or losing your own ends the operation immediately. If the track fills first, the side ahead by two or more sectors wins. A smaller difference is a draw.",
+        "before": "{OPERATION} 轨道每场战斗占一格，含整补所用时间。夺取敌方最后一个防区或失去己方防区立即结束行动。若轨道先填满，领先两个或以上防区的一方获胜。差距较小则为平局。",
+        "after": "{OPERATION} 轨道每场战斗占一格，含整补所用时间。夺取敌方最后一个区域或失去己方区域立即结束行动。若轨道先填满，领先两个或以上区域的一方获胜。差距较小则为平局。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 31,
+        "zwAfter": 31
       },
       {
-        "msgid": "SILENT RIVER",
-        "msgstr": "静河",
-        "category": "operation-codename"
+        "index": 10229,
+        "msgid": "The breakout at Kalvarija got the battlegroup's command group out. Since then the Russian offensive has stalled, NATO reserves have moved up, and the initiative has passed to us. The enemy now holds only a salient around Sejny: the last stretch of occupied Polish soil in this sector.",
+        "before": "卡尔瓦里亚的突围使战斗群指挥组成功撤出。此后俄军攻势陷入停滞，北约预备队已经前移，主动权已转入我方手中。敌方如今仅在塞伊内周围占据一个突出部：这是本防区内最后一段被占领的波兰领土。",
+        "after": "卡尔瓦里亚的突围使战斗群指挥组成功撤出。此后俄军攻势陷入停滞，北约预备队已经前移，主动权已转入我方手中。敌方如今仅在塞伊内周围占据一个突出部：这是本区域内最后一段被占领的波兰领土。",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 36,
+        "zwAfter": 36
       },
       {
-        "msgid": "ALDER",
-        "msgstr": "桤木",
-        "category": "sector-codename"
+        "index": 2559,
+        "msgid": "compact local sector",
+        "before": "局部作战地域",
+        "after": "局部作战区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 2,
+        "zwAfter": 2
       },
       {
-        "msgid": "BIRCH",
-        "msgstr": "白桦",
-        "category": "sector-codename"
+        "index": 2560,
+        "msgid": "extended company sector",
+        "before": "扩大的连级作战地域",
+        "after": "扩大的连级作战区域",
+        "reason": "G5: geographic sector -> 区域",
+        "zwBefore": 3,
+        "zwAfter": 3
+      }
+    ]
+  },
+  "verification": {
+    "schema": "steel-wolverines-v106-catalog-independent-check-v1",
+    "artifact": "_work/build-v106/catalog-verification.json",
+    "tally": {
+      "G6": 1,
+      "G2": 88,
+      "G5": 76,
+      "G3": 12,
+      "G1": 50
+    },
+    "badFormat": [],
+    "objectiveCount": 50,
+    "objectiveAllKeepOriginalCode": true,
+    "english": {
+      "index": 10,
+      "comments": [],
+      "msgid": "ENGLISH",
+      "msgstr": "ENGLISH",
+      "raw": "msgid \"ENGLISH\"\r\nmsgstr \"ENGLISH\""
+    },
+    "artilleryNames": [
+      {
+        "index": 558,
+        "msgid": "PzH 2000 155mm",
+        "expected": "PzH 2000 155mm榴弹炮",
+        "actual": "PzH 2000 155mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "CEDAR",
-        "msgstr": "雪松",
-        "category": "sector-codename"
+        "index": 559,
+        "msgid": "CAESAR 155mm",
+        "expected": "CAESAR 155mm榴弹炮",
+        "actual": "CAESAR 155mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "DOGWOOD",
-        "msgstr": "山茱萸",
-        "category": "sector-codename"
+        "index": 560,
+        "msgid": "M/41D 120mm Mortar",
+        "expected": "M/41D 120mm迫击炮",
+        "actual": "M/41D 120mm迫击炮",
+        "match": true
       },
       {
-        "msgid": "ELM",
-        "msgstr": "榆树",
-        "category": "sector-codename"
+        "index": 6960,
+        "msgid": "M119A3 105mm Howitzer",
+        "expected": "M119A3 105mm榴弹炮",
+        "actual": "M119A3 105mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "FIR",
-        "msgstr": "冷杉",
-        "category": "sector-codename"
+        "index": 6961,
+        "msgid": "M777A2 155mm Howitzer",
+        "expected": "M777A2 155mm榴弹炮",
+        "actual": "M777A2 155mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "GORSE",
-        "msgstr": "荆豆",
-        "category": "sector-codename"
+        "index": 11475,
+        "msgid": "RAK 120mm Mortar",
+        "expected": "RAK 120mm迫击炮",
+        "actual": "RAK 120mm迫击炮",
+        "match": true
       },
       {
-        "msgid": "HAZEL",
-        "msgstr": "榛树",
-        "category": "sector-codename"
+        "index": 11476,
+        "msgid": "AHS Krab 155mm",
+        "expected": "AHS Krab 155mm榴弹炮",
+        "actual": "AHS Krab 155mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "IVY",
-        "msgstr": "常春藤",
-        "category": "sector-codename"
+        "index": 11477,
+        "msgid": "K9 Thunder 155mm",
+        "expected": "K9 Thunder 155mm榴弹炮",
+        "actual": "K9 Thunder 155mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "JUNIPER",
-        "msgstr": "杜松",
-        "category": "sector-codename"
+        "index": 11478,
+        "msgid": "2S31 Vena 120mm",
+        "expected": "2S31 Vena 120mm迫榴炮",
+        "actual": "2S31 Vena 120mm迫榴炮",
+        "match": true
       },
       {
-        "msgid": "LARCH",
-        "msgstr": "落叶松",
-        "category": "sector-codename"
+        "index": 11479,
+        "msgid": "2S19 Msta-S 152mm",
+        "expected": "2S19 Msta-S 152mm榴弹炮",
+        "actual": "2S19 Msta-S 152mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "MAPLE",
-        "msgstr": "枫树",
-        "category": "sector-codename"
+        "index": 11480,
+        "msgid": "2S35 Koalitsiya-SV",
+        "expected": "2S35 Koalitsiya-SV 152mm榴弹炮",
+        "actual": "2S35 Koalitsiya-SV 152mm榴弹炮",
+        "match": true
       },
       {
-        "msgid": "OAK",
-        "msgstr": "橡树",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "PINE",
-        "msgstr": "松树",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "ROWAN",
-        "msgstr": "花楸",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "SPRUCE",
-        "msgstr": "云杉",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "THORN",
-        "msgstr": "荆棘",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "WILLOW",
-        "msgstr": "柳树",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "YEW",
-        "msgstr": "紫杉",
-        "category": "sector-codename"
-      },
-      {
-        "msgid": "ASPEN",
-        "msgstr": "白杨",
-        "category": "sector-codename"
+        "index": 11481,
+        "msgid": "M109A7 Paladin 155mm",
+        "expected": "M109A7 Paladin 155mm榴弹炮",
+        "actual": "M109A7 Paladin 155mm榴弹炮",
+        "match": true
       }
     ],
-    "terminologyNote": "GREY HERON is localized as 苍鹭, the standard Chinese bird name, used as an operation codename."
-  }
+    "remainingUGVOrOldNames": []
+  },
+  "examples": {
+    "objectiveCode": "目标ALPHA, 目标BRAVO, 目标EAGLE",
+    "ugv": {
+      "definition": "本课介绍 GOBLIN 无人车。 (the complete translated tutorial sentence is in changes index 8948)",
+      "formation": "Kurier 无人车班",
+      "bay": "无人车舱位",
+      "residualPlayerFacingUGV": 0
+    },
+    "artillery": [
+      "M777A2 155mm榴弹炮",
+      "RAK 120mm迫击炮",
+      "2S31 Vena 120mm迫榴炮"
+    ],
+    "campaignMessages": {
+      "LLF JAVELIN TEAM": "LLF Javelin 小组",
+      "JLTV RWS": "JLTV RWS 轻型战术车",
+      "RAK 120MM MORTAR": "RAK 120mm迫击炮",
+      "JLTV GP": "JLTV GP 通用轻型战术车"
+    },
+    "geographicSector": "◂ 区域 / 区域 ▸",
+    "englishLanguageName": "ENGLISH"
+  },
+  "preservedTechnicalSectorRows": [
+    {
+      "index": 692,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 3954,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 4286,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 4510,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 5123,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 8496,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 8550,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    },
+    {
+      "index": 9036,
+      "preserved": "扇区",
+      "reason": "sensor/radar/thermal direction arc, not a geographic sector"
+    }
+  ],
+  "revisionNotes": [
+    "227 existing catalog entries changed in this release, across five requirement groups; there were no additions or removals of catalog entries.",
+    "The v1.0.6 catalog is byte-identical to the installed user zh.po. No assistant running-game visual check is claimed for this release; the user chose to inspect the display personally.",
+    "Original user-provided base localization and earlier v1.0.5 release remain unchanged as historical inputs/releases."
+  ]
 }

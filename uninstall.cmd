@@ -1,7 +1,7 @@
 @echo off
 chcp 936 >nul
 setlocal EnableExtensions
-title Steel Wolverines 汉化补丁 v1.0.5 卸载
+title Steel Wolverines 汉化补丁 v1.0.6 卸载
 
 rem 注意：本脚本使用 GBK/CP936 编码和 CRLF 换行，请勿改为 UTF-8 或 LF。
 set "LOC=%APPDATA%\Godot\app_userdata\Steel Wolverines- Modern Armored Combat\locale"

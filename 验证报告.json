@@ -1,70 +1,73 @@
 {
   "schema": "steel-wolverines-release-verification-v1",
-  "generatedAt": "2026-12-27T09:33:25.089Z",
-  "release": "v1.0.5",
+  "generatedAt": "2026-12-28T16:28:49.319Z",
+  "release": "v1.0.6",
   "targetGameBuild": "0.8.6.2 Early Access",
   "locale": {
     "entries": 11650,
-    "bytes": 1655023,
-    "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
+    "bytes": 1655047,
+    "sha256": "d49a4a11b16518dff4060389f0e8ccc620f4c692e3f4d77efec59b48ad292b7e",
     "installedUserLocalePath": "C:/Users/Administrator/AppData/Roaming/Godot/app_userdata/Steel Wolverines- Modern Armored Combat/locale/zh.po",
     "installedHashEqualsPackage": true
   },
   "translationReview": {
-    "v104": {
-      "changedExistingEntries": 21
-    },
-    "v105": {
-      "changedExistingEntries": 3,
-      "addedEntries": 37,
-      "operationNames": 10,
-      "sectorNames": 20,
-      "sizeDistanceLabels": 3,
-      "missingConsoleKeys": 4,
-      "standardNameCorrection": "GREY HERON → 苍鹭 (standard Chinese bird name)"
+    "v106": {
+      "changedExistingEntries": 227,
+      "addedEntries": 0,
+      "removedEntries": 0,
+      "tally": {
+        "G6": 1,
+        "G2": 88,
+        "G5": 76,
+        "G3": 12,
+        "G1": 50
+      },
+      "targetCodeEntries": 50,
+      "artilleryShortNames": 12,
+      "geographicSectorEntries": 76,
+      "ugvEntries": 88,
+      "englishLanguageChoice": 1,
+      "badPlaceholderBbcodeNewlineFormat": 0
     },
     "details": "审查摘要.json"
   },
   "runtime": {
-    "source": "_work/runtime-patch/src/generated_campaign_screen.gd",
+    "source": "_work/runtime-patch-v106/src/campaign_map.gd",
     "sourceChangeLines": [
-      1648,
-      1611
+      2327
     ],
     "sourceChangeDescriptions": [
-      "Top sector cells: wrap map_size.to_upper() with Localization.t.",
-      "Hover tooltip: pass the complete translated map-size label instead of raw lower-case map_size."
+      "Recovered _unit_label(unit_id) return value now passes through Localization.t(BattleGroupCreatorClass.unit_display_name(unit_id)); this localizes campaign-message unit names using existing catalog translations."
     ],
+    "recoveredBaseline": "_work/runtime-audit/gdre/recovered/src/ui/campaign_map.gd",
+    "sourceDiffLineCount": 1,
     "compiledGdc": {
-      "path": "payload/scripts/generated_campaign_screen.gdc",
-      "bytes": 48174,
-      "sha256": "8434e79d9a949b6d72c7b36685e0569a03a68fd2a29a3352abb697860045c928"
+      "path": "payload/scripts/campaign_map.gdc",
+      "bytes": 225243,
+      "sha256": "4c60c1b9bf028be3dfae613305d6fbb224c2911a4ac981bdb0e60c39275f714d"
     },
     "roundTripDecompile": {
       "tool": "GDRE Tools v2.7.4",
       "bytecode": "4.5.0-stable",
-      "output": "_work/generated-front-fix/roundtrip-v105/generated_campaign_screen.gd",
-      "bothChangesPresent": true
+      "output": "_work/runtime-patch-v106/roundtrip/campaign_map.gd",
+      "requiredChangePresent": true,
+      "note": "The single recovered source line is present in the decompiled round trip."
     },
     "stagingPck": {
-      "path": "_work/generated-front-fix/v15.pck",
-      "bytes": 844073828,
-      "sha256": "0860b49fdc38d28d747f52669b9e47e5b1ce63b3a1b727eabd6ec29e4095cd27"
+      "path": "_work/runtime-patch-v106/v16.pck",
+      "bytes": 844073636,
+      "sha256": "9b76a565cc51e4b4b12dc8a6cb583c4f4505b97fbb94f1b9d85dbf2f7c704251"
     },
     "referenceAppendPck": {
-      "sha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056",
-      "equalsManifest": true
+      "sha256": "f5bd4ead158548a55e9b268ae0ca6b644d1a2d3a9a8493190106afadafb89ecf",
+      "bytes": 846170236,
+      "scriptCount": 17
     },
     "manifest": {
       "schema": "steel-wolverines-append-patch-v1",
       "formatVersion": 3,
-      "version": "1.0.5",
+      "version": "1.0.6",
       "targetGameBuild": "0.8.6.2",
-      "alignment": 16,
-      "compressionHint": {
-        "rawGdcBytes": 1266286,
-        "zlib9GdcBytes": 1258287
-      },
       "original": {
         "size": 844024332,
         "sha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da",
@@ -74,10 +77,10 @@
         "fileBase": 112
       },
       "patched": {
-        "size": 845944988,
-        "growth": 1920656,
-        "dirOffset": 845290736,
-        "sha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056"
+        "size": 846170236,
+        "growth": 2145904,
+        "dirOffset": 845515984,
+        "sha256": "f5bd4ead158548a55e9b268ae0ca6b644d1a2d3a9a8493190106afadafb89ecf"
       },
       "scripts": [
         {
@@ -152,90 +155,100 @@
         },
         {
           "order": 7,
-          "path": "src/ui/cdu_panel.gdc",
-          "file": "payload/scripts/cdu_panel.gdc",
+          "path": "src/ui/campaign_map.gdc",
+          "file": "payload/scripts/campaign_map.gdc",
           "absoluteOffset": 844998224,
           "relativeOffset": 844998112,
+          "size": 225243,
+          "md5": "f7bbd72bfb9b18c494411f0cd014ed84",
+          "sha256": "4c60c1b9bf028be3dfae613305d6fbb224c2911a4ac981bdb0e60c39275f714d"
+        },
+        {
+          "order": 8,
+          "path": "src/ui/cdu_panel.gdc",
+          "file": "payload/scripts/cdu_panel.gdc",
+          "absoluteOffset": 845223472,
+          "relativeOffset": 845223360,
           "size": 34789,
           "md5": "6f066e6d527ade5ee99735454d5ecfe3",
           "sha256": "18d7119d281635cbdf9a079fadcd119ae67ff7929d413e8f1b1de9211a5be188"
         },
         {
-          "order": 8,
+          "order": 9,
           "path": "src/ui/combat_guide.gdc",
           "file": "payload/scripts/combat_guide.gdc",
-          "absoluteOffset": 845033024,
-          "relativeOffset": 845032912,
+          "absoluteOffset": 845258272,
+          "relativeOffset": 845258160,
           "size": 56260,
           "md5": "73d72a9e481da77713cada93fff617e8",
           "sha256": "25dd58704af5bdcdc0fc80e596eb0a3503a4a8f0cd2bb62efca11f02e1800086"
         },
         {
-          "order": 9,
+          "order": 10,
           "path": "src/ui/generated_campaign_screen.gdc",
           "file": "payload/scripts/generated_campaign_screen.gdc",
-          "absoluteOffset": 845089296,
-          "relativeOffset": 845089184,
+          "absoluteOffset": 845314544,
+          "relativeOffset": 845314432,
           "size": 48174,
           "md5": "a404c49d167d4149d8862b1273b78eeb",
           "sha256": "8434e79d9a949b6d72c7b36685e0569a03a68fd2a29a3352abb697860045c928"
         },
         {
-          "order": 10,
+          "order": 11,
           "path": "src/ui/main_menu.gdc",
           "file": "payload/scripts/main_menu.gdc",
-          "absoluteOffset": 845137472,
-          "relativeOffset": 845137360,
+          "absoluteOffset": 845362720,
+          "relativeOffset": 845362608,
           "size": 35895,
           "md5": "b5391a368d620bf4487a702402fb3e56",
           "sha256": "ec6e9b05f546dba465dd2c369e93f8288b46ecf8611e447faedecdd809174861"
         },
         {
-          "order": 11,
+          "order": 12,
           "path": "src/ui/menu_console.gdc",
           "file": "payload/scripts/menu_console.gdc",
-          "absoluteOffset": 845173376,
-          "relativeOffset": 845173264,
+          "absoluteOffset": 845398624,
+          "relativeOffset": 845398512,
           "size": 10440,
           "md5": "80cc8afb9679d64d4db6d9a5ab9fd189",
           "sha256": "9a01f64d66303f55f37e4632cddc0d073ceee7eb01d5b37b88118ead6d494539"
         },
         {
-          "order": 12,
+          "order": 13,
           "path": "src/ui/mission_briefing.gdc",
           "file": "payload/scripts/mission_briefing.gdc",
-          "absoluteOffset": 845183824,
-          "relativeOffset": 845183712,
+          "absoluteOffset": 845409072,
+          "relativeOffset": 845408960,
           "size": 42763,
           "md5": "fac179f349e860124b116596dc35aa37",
           "sha256": "a845bf6a0d8aa58f3626270ddf1bedbe7036e5396170b642361ca652da4aac2f"
         },
         {
-          "order": 13,
+          "order": 14,
           "path": "src/ui/scenario_board.gdc",
           "file": "payload/scripts/scenario_board.gdc",
-          "absoluteOffset": 845226592,
-          "relativeOffset": 845226480,
+          "absoluteOffset": 845451840,
+          "relativeOffset": 845451728,
           "size": 13959,
           "md5": "c5e7dc0e20f989842209e912c79ff5c1",
           "sha256": "eaf9aff1fff2fec3e1efcbfc0a84fad37223e97d8681259a9d739d64c8f21bb0"
         },
         {
-          "order": 14,
+          "order": 15,
           "path": "src/ui/skirmish_board.gdc",
           "file": "payload/scripts/skirmish_board.gdc",
-          "absoluteOffset": 845240560,
-          "relativeOffset": 845240448,
+          "absoluteOffset": 845465808,
+          "relativeOffset": 845465696,
           "size": 31106,
           "md5": "71899193e6bc9406a0e8a3250726e1d5",
           "sha256": "51e15c833e072e49be302c7986927add7ab140f0e04181792a896ef413563055"
         },
         {
-          "order": 15,
+          "order": 16,
           "path": "src/ui/status_lamp_strip.gdc",
           "file": "payload/scripts/status_lamp_strip.gdc",
-          "absoluteOffset": 845271680,
-          "relativeOffset": 845271568,
+          "absoluteOffset": 845496928,
+          "relativeOffset": 845496816,
           "size": 19050,
           "md5": "32585c9da5ada5359cc37b4a466c4cc8",
           "sha256": "fc82dfb50bc3a134b463c071e7b09f2c9c95d9d4adcd2eed3f398f3767eebd7f"
@@ -245,167 +258,102 @@
   },
   "installer": {
     "ast": {
-      "tokens": 5261,
-      "errors": 0
+      "runtime": {
+        "tokens": 5321,
+        "errors": 0
+      },
+      "vehicles": {
+        "tokens": 1070,
+        "errors": 0
+      }
     },
     "upgradeRollback": {
       "supportsPriorHashes": [
+        "v1.0.5",
         "v1.0.4",
         "v1.0.3"
       ],
-      "testedOnActualInstalledPriorVersion": "v1.0.4",
-      "method": "Full SHA-256 authentication, verify prior size and header directory offset, write original directory offset and truncate to authenticated original; then recreate from verified original backup via same-volume temp and atomic replace."
+      "testedOnActualInstalledPriorVersion": "v1.0.5",
+      "method": "Full SHA-256 authentication; restore authenticated original from verified backup or reverse a verified prior append patch; install v1.0.6 via same-volume temporary file and atomic replacement; retain original backup."
     },
-    "actualLogs": [
-      "_work/diagnostics/cua-recheck-v103/v105-real-install.log",
-      "_work/diagnostics/cua-recheck-v103/v105-refresh-po.log"
-    ],
+    "actualLog": "_work/diagnostics/cua-v106-install-node.log",
     "actualInstallExitCode": 0,
-    "actualRefreshIdempotentExitCode": 0,
+    "actualLogKeyLines": [
+      "Detected the verified v1.0.5 append-only patch; restoring the original before installing v1.0.6.",
+      "Installed append-only runtime localization patch by atomic replacement. PCK grew by 2145904 bytes; original resource data remains at its original offsets and the verified original backup was retained."
+    ],
     "installedJournal": {
       "path": "locale/compat-backup/runtime-append.journal.json",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "state": "Installed",
       "mode": "AtomicReplace",
-      "patchedSha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056",
+      "patchedSha256": "f5bd4ead158548a55e9b268ae0ca6b644d1a2d3a9a8493190106afadafb89ecf",
       "originalShaVerified": true,
       "fullOriginalBackupRetained": true
     },
     "pck": {
       "installedPath": "D:/Software/Steam/steamapps/common/Steel Wolverines Modern Armored Combat/SteelWolverines.pck",
-      "installedBytes": 845944988,
-      "installedSha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056",
+      "installedBytes": 846170236,
+      "installedSha256": "f5bd4ead158548a55e9b268ae0ca6b644d1a2d3a9a8493190106afadafb89ecf",
       "originalBytes": 844024332,
       "originalSha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da",
-      "appendGrowthBytes": 1920656,
-      "newDirOffset": 845290736,
-      "scripts16": true
+      "appendGrowthBytes": 2145904,
+      "newDirOffset": 845515984,
+      "scripts": 17
     },
-    "testsNotPerformedInThisFinalRound": [
-      "uninstall on final actual installed v1.0.5",
-      "direct v1.0.3 → v1.0.5 run",
-      "physical power-loss interruption"
+    "fonts": {
+      "installedHashesEqualPackage": true,
+      "zh": "14ec9d09dad83098938370be17170a747d63084022b05710e3d34b4ddb359091",
+      "zhBold": "97e5eff6dd208ccb814726458c8c7ab4b59327c62b9ee8df3440e7e835209ab9"
+    },
+    "userFilesAtUpgradeVerification": {
+      "filesChecked": 22,
+      "allUnchangedAtThatTime": true,
+      "evidence": "Recorded in confirmed task G14 progress evidence and matching the installer design; later game saves and settings activity are outside this upgrade verification."
+    },
+    "isolatedUninstallFixtureTests": {
+      "evidence": "_work/tests-v106/uninstall-verification-v106.json",
+      "observedAt": "2026-12-28T16:08:33.478Z",
+      "scope": "Isolated original and v1.0.5-upgrade fixtures only. Actual live v1.0.6 installation was not uninstalled.",
+      "tests": [
+        {
+          "fixture": "original",
+          "managedJobId": "pwsh-e0c980ebf4bb4b35",
+          "exitCode": 0,
+          "message": "Restored original SteelWolverines.pck byte-for-byte; append-only localization patch removed.",
+          "pckSha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da",
+          "pckRestoredToOriginal": true,
+          "journalAbsent": true,
+          "originalBackupSha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da"
+        },
+        {
+          "fixture": "v1.0.5-upgrade",
+          "managedJobId": "pwsh-1fb040d4112d4ca6",
+          "exitCode": 0,
+          "message": "Restored original SteelWolverines.pck byte-for-byte; append-only localization patch removed.",
+          "pckSha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da",
+          "pckRestoredToOriginal": true,
+          "journalAbsent": true,
+          "originalBackupSha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da"
+        }
+      ],
+      "liveActualAfterFixtureTests": {
+        "pckSha256": "f5bd4ead158548a55e9b268ae0ca6b644d1a2d3a9a8493190106afadafb89ecf",
+        "poSha256": "d49a4a11b16518dff4060389f0e8ccc620f4c692e3f4d77efec59b48ad292b7e"
+      }
+    },
+    "testsNotPerformedInThisRound": [
+      "Direct v1.0.3 to v1.0.6 or v1.0.4 to v1.0.6 upgrade run",
+      "Physical power-loss interruption",
+      "Uninstall of the actual live v1.0.6 installation; only isolated original and v1.0.5-upgrade fixtures were uninstalled"
     ]
   },
   "cua": {
-    "tool": "DeepSeek Harness CUA, window-scoped input and screenshot observation",
-    "profile": "actual installed game and real user profile; game process launched for review was closed via its own Exit to Desktop button",
-    "finalProcessExited": true,
-    "generatedNewCampaign": false,
-    "progressedExistingCampaign": false,
-    "evidence": [
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v104-03-main-menu.webp",
-        "bytes": 193116,
-        "sha256": "0d3dddb6b3175eebc5a76a8c6e4999142b2140970e556b74105d972dd6da437f",
-        "observation": "v1.0.4 actual profile main menu"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v104-04-campaign-select.webp",
-        "bytes": 187158,
-        "sha256": "201ae3e9ee5602568c21ec654c9a09b8344f1cd8cb293c0e64e825013244e8a1",
-        "observation": "v1.0.4 campaign cards; revised generated front description"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v104-05-generated-selected.webp",
-        "bytes": 180474,
-        "sha256": "b082435da28fe29407f1fac98345261cc2246869029e5dcddd29208a089e2a0d",
-        "observation": "v1.0.4 randomized front selected; revised explanatory and saved-front wording"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v104-06-generated-setup.webp",
-        "bytes": 234602,
-        "sha256": "cdc5019f808e9807fdf8f4d40a34082f9f640a37e6cf1e46829c64838be1abe5",
-        "observation": "v1.0.4 exposed raw bottom LARGE · 4 KM and missing sidebar keys"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v105-02-main-menu.webp",
-        "bytes": 194784,
-        "sha256": "f31e4f2bc8b83e2431b760721fe2c72a3eef613b99cce9718f7ed8220e491210",
-        "observation": "v1.0.5 main menu after startup"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v105-03-campaign-select.webp",
-        "bytes": 180140,
-        "sha256": "b8a424122aa695e57ba210f31c26fe95a50271caf023c685b0f51abd055705fc",
-        "observation": "v1.0.5 campaign selection with revised wording"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v105-04-generated-selected.webp",
-        "bytes": 176864,
-        "sha256": "84e04116cc500139bb9237e06864bbf70685a169fcbadba0139ec2ab0aa1a8c9",
-        "observation": "v1.0.5 randomized front selected"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v105-05-generated-setup.webp",
-        "bytes": 231934,
-        "sha256": "97ca934f832ed6848c14f76ce5dc239894623ae892c791a6f549a55cc85a4792",
-        "observation": "v1.0.5 final generated-front setup: localized names, sizes, controls and bottom status"
-      },
-      {
-        "file": "_work/diagnostics/cua-recheck-v103/v105-07-back-main-menu.webp",
-        "bytes": 197484,
-        "sha256": "ca964b81f8a73d76c4ab1eced898d8a627f5bc9f9e497c711e86b2f1fb6e1438",
-        "observation": "v1.0.5 returned to main menu without generating a campaign"
-      }
-    ],
-    "observedFinalScreenText": {
-      "operation": "行动 静河",
-      "sectors": [
-        "杜松",
-        "松树",
-        "柳树",
-        "橡树",
-        "常春藤",
-        "紫杉",
-        "冷杉"
-      ],
-      "sizes": [
-        "中",
-        "大",
-        "城市"
-      ],
-      "sidebarControls": [
-        "战线",
-        "新",
-        "◂ 扇区",
-        "扇区 ▸",
-        "下一场战斗",
-        "重新生成",
-        "等高线",
-        "北约",
-        "昼间",
-        "夜视",
-        "亮度 −",
-        "亮度 +",
-        "放弃",
-        "帮助",
-        "菜单"
-      ],
-      "bottomStatusExample": "扇区 4 · 橡树 · 中 · 3 公里 · 种子 143549647 · 0 场战斗 · 0 处废墟 · 0 个弹坑",
-      "description": "本次行动最多进行 8 场战斗。若达到上限，将由扇区控制权决定胜负。",
-      "captions": [
-        "警戒",
-        "扇区",
-        "种子",
-        "符号",
-        "背光",
-        "战役"
-      ]
-    },
-    "tooltipVisualRecheck": {
-      "status": "not visually observed",
-      "reason": "Window-scoped mouse move did not trigger tooltip; system-input approval timed out without dispatch; tool not retried. Compiled bytecode round-trip and PO key verify implementation, not visual behavior."
-    },
-    "scopeBoundary": "Opening menus, campaign selection, briefing/task intro and pre-deployment screens only; no post-combat dynamic text, no deployment or battle progression in this final round."
+    "tool": "Not used for v1.0.6 screen review",
+    "screenReviewPerformedByAssistant": false,
+    "reason": "User explicitly chose to check the installed display personally after the assistant opened the game once. The assistant stopped UI inspection and input, and reports only static, compiled-bytecode, installer and hash evidence for this release."
   },
   "packagedFiles": [
-    {
-      "path": "README.md",
-      "bytes": 8960,
-      "sha256": "bd9e52d6987c918f87f4ec4e47739f2a263d291c3e3955a146df14778022ff10",
-      "md5": "0bb956b52cc6048d26f8879aaefeb171"
-    },
     {
       "path": "fonts/zh-bold.otf",
       "bytes": 8608184,
@@ -420,15 +368,15 @@
     },
     {
       "path": "install.cmd",
-      "bytes": 4736,
-      "sha256": "dd94e20640dc1cafde52e90bbd3e16a1dbbc8080bf618bd2cfd09ddd22a344c5",
-      "md5": "ab9dca5fb132ea20d605a642b3620ef3"
+      "bytes": 4744,
+      "sha256": "3250b3a166eb16f6a5b627d323f3300ca3cd7d8063a61af356d65ba8b53d0afe",
+      "md5": "acf3afd2689e79f6e87fb515538f8544"
     },
     {
       "path": "patch_runtime.ps1",
-      "bytes": 31185,
-      "sha256": "e5f5b8df84b626c160ed336c75842eb3787ce41588f2f8b80363844b3f54cc77",
-      "md5": "2bd10ebcc1b0d1a859bff5d31b1b46c0"
+      "bytes": 31701,
+      "sha256": "5b76d813343ee19217790312481881d0537a325017dde846da9a594d0a261c4c",
+      "md5": "2c3dcb61ba82bd86458603d18ad8023a"
     },
     {
       "path": "patch_vehicles.ps1",
@@ -438,9 +386,9 @@
     },
     {
       "path": "payload/manifest.json",
-      "bytes": 6226,
-      "sha256": "eb0e738cea7266d858faa40b303e6af68e14fa92f579ec49bd6b4f1dd4a9ebc5",
-      "md5": "348fb0099312f1daee750b779089f29f"
+      "bytes": 6573,
+      "sha256": "22d2bacd9040892f218b4df3af2722c4b4dbc4d65d95bdb646e846a0170ad36c",
+      "md5": "b2221ea014db3cbc43fb640305923c2c"
     },
     {
       "path": "payload/scripts/armour_rack.gdc",
@@ -473,6 +421,12 @@
       "md5": "aa551a804bc7b2037f95127f13622fdf"
     },
     {
+      "path": "payload/scripts/campaign_map.gdc",
+      "bytes": 225243,
+      "sha256": "4c60c1b9bf028be3dfae613305d6fbb224c2911a4ac981bdb0e60c39275f714d",
+      "md5": "f7bbd72bfb9b18c494411f0cd014ed84"
+    },
+    {
       "path": "payload/scripts/cdu_panel.gdc",
       "bytes": 34789,
       "sha256": "18d7119d281635cbdf9a079fadcd119ae67ff7929d413e8f1b1de9211a5be188",
@@ -491,16 +445,16 @@
       "md5": "a404c49d167d4149d8862b1273b78eeb"
     },
     {
-      "path": "payload/scripts/main.gdc",
-      "bytes": 753130,
-      "sha256": "f63ac6d039c8e85fd5fca23bd67e9d9f72eff276c676d6e16fe64187ee7436a9",
-      "md5": "d22a2e9db563b2e7b98e9ff0388c70f8"
-    },
-    {
       "path": "payload/scripts/main_menu.gdc",
       "bytes": 35895,
       "sha256": "ec6e9b05f546dba465dd2c369e93f8288b46ecf8611e447faedecdd809174861",
       "md5": "b5391a368d620bf4487a702402fb3e56"
+    },
+    {
+      "path": "payload/scripts/main.gdc",
+      "bytes": 753130,
+      "sha256": "f63ac6d039c8e85fd5fca23bd67e9d9f72eff276c676d6e16fe64187ee7436a9",
+      "md5": "d22a2e9db563b2e7b98e9ff0388c70f8"
     },
     {
       "path": "payload/scripts/menu_console.gdc",
@@ -539,23 +493,35 @@
       "md5": "32585c9da5ada5359cc37b4a466c4cc8"
     },
     {
+      "path": "README.md",
+      "bytes": 5235,
+      "sha256": "96f174b5887146bf0f1ed2f890cd4d3a221af4bd409d56a6b5d55b66337c4c4d",
+      "md5": "fe6bcc064ebb6fff0124cf9718d78c92"
+    },
+    {
       "path": "uninstall.cmd",
       "bytes": 2921,
-      "sha256": "b946f8946a2dd49b7e5c6082a7c88519b150da38195388a04df54bed83afd118",
-      "md5": "8e8834403dd7b60da4d341fc3716969d"
+      "sha256": "5e5a993964dc683be0ca8993cd3367cff4694238d04648700e8b5b27502c1a19",
+      "md5": "277d46faabefde625ee5215706d3a710"
     },
     {
       "path": "zh.po",
-      "bytes": 1655023,
-      "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
-      "md5": "2b29bf3bd6a9bd7aa983b423a436f768"
+      "bytes": 1655047,
+      "sha256": "d49a4a11b16518dff4060389f0e8ccc620f4c692e3f4d77efec59b48ad292b7e",
+      "md5": "636b25d259271ba8d808217e1b5a69e0"
     },
     {
       "path": "审查摘要.json",
-      "bytes": 15754,
-      "sha256": "8debd9efe3c90fbb3a3d17cc04eb09db48df2c61d120d7793c11b0e9e0d3df99",
-      "md5": "56fa0e1c91dc212f691bf184cb2b029d"
+      "bytes": 94525,
+      "sha256": "89f1346a58ee3d381be9432e878fdeb8047def69f910a7f7edbb2496f6508844",
+      "md5": "67752e70242cfe9af51e5dbf3600917b"
     }
   ],
-  "selfChecksumNote": "This verification report cannot include its own hash; all other package files at generation time are listed."
+  "selfChecksumNote": "This verification report cannot include its own hash; all other package files at generation time are listed.",
+  "readmeDelivery": {
+    "authoredBy": "Gemini in normal web chat (Neon)",
+    "finalSource": "_work/gemini/readme-v106/README.final.md",
+    "sha256": "96f174b5887146bf0f1ed2f890cd4d3a221af4bd409d56a6b5d55b66337c4c4d",
+    "bytes": 5235
+  }
 }
