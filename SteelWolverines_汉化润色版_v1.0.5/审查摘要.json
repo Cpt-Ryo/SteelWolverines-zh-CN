@@ -1,0 +1,451 @@
+{
+  "schema": "steel-wolverines-translation-audit-summary-v1",
+  "release": "v1.0.5",
+  "targetGameBuild": "0.8.6.2 Early Access",
+  "baselineV103": {
+    "path": "_work/build/layers/cua-polish-pre-v104.zh.po",
+    "bytes": 1653427,
+    "sha256": "a03cffdaecdc855fe85c6a7f74e6229ae9a0cfddc8454d51cd548f414c765123"
+  },
+  "terminologyPolicy": [
+    "Preserve platform/model designations and recognized military abbreviations such as T-72B3, BMPT, KAPS, KASP, JLTV, WOT, FRAGO, OBJ and PL. Do not \"translate\" a designation into a different designation.",
+    "BALANCE in force-comparison context is 实力对比; financial/logistics balances remain 余额.",
+    "ECHELON as a generated force-size selector or editor field is 编制级别; tactical echelon references remain 梯队.",
+    "Reroll controls of the generated front use 重新生成 in all three catalog entries; unrelated game mechanics were not mass-replaced.",
+    "Generated operation and sector codenames are semantic translations into concise, natural Chinese names; GREY HERON uses the standard bird name 苍鹭.",
+    "Missing entries are added explicitly; existing translations outside the listed changes are guarded byte-for-byte in the patch scripts."
+  ],
+  "v104": {
+    "schema": "steel-wolverines-cua-polish-revisions-v1",
+    "generatedAt": "2026-12-27T08:55:05.970Z",
+    "release": "v1.0.4",
+    "sourceReview": "v1.0.3 isolated real-EXE CUA recheck; evidence _work/diagnostics/cua-recheck-v103",
+    "baseline": {
+      "path": "_work/build/layers/cua-polish-pre-v104.zh.po",
+      "bytes": 1653427,
+      "sha256": "a03cffdaecdc855fe85c6a7f74e6229ae9a0cfddc8454d51cd548f414c765123"
+    },
+    "output": {
+      "path": "_work/build/zh.po",
+      "bytes": 1653621,
+      "sha256": "052d4055c10685ca380a405f5c3c4fc874c5d155913d88c2e7b9af02c6fcf2d8",
+      "entries": 11613
+    },
+    "counts": {
+      "revisions": 21,
+      "acronymCorrections": 2,
+      "formLabels": 8
+    },
+    "terminologyNotes": [
+      "BALANCE at PO 2933 is force-strength comparison, not financial balance.",
+      "LP balance uses at PO 6151/7476/7478 and BALANCE FLOOR ADJUSTMENT at PO 234 remain financial/logistics contexts.",
+      "ECHELON at generated setup and editor package sizes uses 编制级别; echelons in tactical prose remain 梯队."
+    ],
+    "changes": [
+      {
+        "index": 2933,
+        "msgid": "BALANCE",
+        "before": "余额",
+        "after": "实力对比",
+        "reason": "context-wrong-financial-term",
+        "zwspAdded": 1
+      },
+      {
+        "index": 1688,
+        "msgid": "Random front, persistent sectors.",
+        "before": "随机战线，持久扇区。",
+        "after": "随机战线，各扇区状态跨战斗保留。",
+        "reason": "native-wording",
+        "zwspAdded": 6
+      },
+      {
+        "index": 1709,
+        "msgid": "REROLL FRONT",
+        "before": "重掷战线",
+        "after": "重新生成战线",
+        "reason": "native-wording",
+        "zwspAdded": 2
+      },
+      {
+        "index": 1677,
+        "msgid": "NO FRONT ON FILE",
+        "before": "无存档战线",
+        "after": "尚无已保存的战线",
+        "reason": "native-wording",
+        "zwspAdded": 2
+      },
+      {
+        "index": 1885,
+        "msgid": "Operation Baltic Vanguard from Phase 1.",
+        "before": "从阶段 1 开始的波罗的海先锋行动。",
+        "after": "波罗的海先锋行动，从阶段 1 开始。",
+        "reason": "syntax",
+        "zwspAdded": 3
+      },
+      {
+        "index": 2646,
+        "msgid": "ECHELON",
+        "before": "梯队",
+        "after": "编制级别",
+        "reason": "force-size-context",
+        "zwspAdded": 1
+      },
+      {
+        "index": 1134,
+        "msgid": "Echelon",
+        "before": "梯队",
+        "after": "编制级别",
+        "reason": "force-size-context-editor",
+        "zwspAdded": 1
+      },
+      {
+        "index": 1560,
+        "msgid": "%s LEAD / %s TACTICAL NET",
+        "before": "由%s领队，通过%s战术通信网联络。",
+        "after": "由%s率领，通过%s战术通信网联络。",
+        "reason": "military-register",
+        "zwspAdded": 3
+      },
+      {
+        "index": 1561,
+        "msgid": "Report objective seizure, loss of combat effectiveness, and sighting of enemy follow-on forces.",
+        "before": "报告夺取目标、战斗力损失以及敌方后续部队动向等情况。",
+        "after": "报告目标夺取、战斗力丧失及发现敌方后续部队的情况。",
+        "reason": "clarity",
+        "zwspAdded": 9
+      },
+      {
+        "index": 10103,
+        "msgid": "A small Polish Territorial Defence force investigates the reports. WOT assault and fire teams are supported by reconnaissance teams in JLTVs, while Lithuanian KASP teams provide additional infantry support in trucks.",
+        "before": "一小队波兰领土防卫军正在核实这些报告。WOT 突击小组与火力组由乘坐 JLTV 的侦察小组支援，立陶宛 KASP 小组则乘坐卡车提供额外步兵支援。",
+        "after": "一支小规模波兰领土防卫军分队正在核实这些报告。乘坐 JLTV 的侦察小组为 WOT 突击小组和火力组提供支援，立陶宛 KASP 小组则搭乘卡车，提供额外的步兵支援。",
+        "reason": "native-wording-grammar",
+        "zwspAdded": 24
+      },
+      {
+        "index": 10107,
+        "msgid": "Unconfirmed reports from local sources indicate the presence of a large, heavily armed group in a nearby town. Its strength, equipment, and affiliation remain unknown. A small Polish Territorial Defence Forces (WOT) patrol, supported by a KAPS reconnaissance vehicle, has been dispatched to investigate the reports and assess the potential threat.",
+        "before": "据当地消息源未经证实的报告，附近城镇出现了一支规模庞大、全副武装的团体。其兵力、装备和归属仍不清楚。已派出一支小型波兰领土防卫军（WOT）巡逻队，在 KASP 侦察车支援下调查这些报告并评估潜在威胁。",
+        "after": "有未经证实的当地消息称，附近城镇出现了一个规模庞大、全副武装的团体。该团体的兵力、装备和隶属关系仍不清楚。已派出波兰领土防卫军（WOT）的一支小型巡逻队，由一辆 KAPS 侦察车提供支援，调查相关报告并评估潜在威胁。",
+        "reason": "acronym-error-and-native-wording",
+        "zwspAdded": 35
+      },
+      {
+        "index": 8779,
+        "msgid": "Unconfirmed reports from local sources indicate the presence of a large, heavily armed group in a nearby town. Its exact strength, equipment, and affiliation remain unknown. A small Territorial Defence Forces (WOT) unit, supported by a KAPS, has been tasked with investigating the situation and identifying any potential threats.",
+        "before": "当地消息源的未经证实报告显示，附近城镇出现一支大规模重武装团体。其确切兵力、装备和归属尚不清楚。一支小型领土防卫军（WOT）分队在 KASP 支援下受命调查情况，识别任何潜在威胁。",
+        "after": "有未经证实的当地消息称，附近城镇出现了一个规模庞大、全副武装的团体。其确切兵力、装备和隶属关系仍不清楚。已指派领土防卫军（WOT）的一支小型分队，由一辆 KAPS 侦察车提供支援，负责调查情况并查明潜在威胁。",
+        "reason": "acronym-error-and-native-wording",
+        "zwspAdded": 34
+      },
+      {
+        "index": 1543,
+        "msgid": "FORM F-2A\n%s",
+        "before": "表格 F-2A\n%s",
+        "after": "F-2A 表格\n%s",
+        "reason": "form-designation",
+        "zwspAdded": 0
+      },
+      {
+        "index": 2764,
+        "msgid": "FORM P-1  /  PERSONNEL FILE",
+        "before": "表格 P-1  /  人员档案",
+        "after": "P-1 表格  /  人员档案",
+        "reason": "form-designation",
+        "zwspAdded": 1
+      },
+      {
+        "index": 3248,
+        "msgid": "FORM P-2  /  POSTING ORDER",
+        "before": "表格 P-2  /  调任命令",
+        "after": "P-2 表格  /  调任命令",
+        "reason": "form-designation",
+        "zwspAdded": 1
+      },
+      {
+        "index": 3249,
+        "msgid": "FORM P-3  /  NAME ENTRY",
+        "before": "表格 P-3  /  姓名录入",
+        "after": "P-3 表格  /  姓名录入",
+        "reason": "form-designation",
+        "zwspAdded": 1
+      },
+      {
+        "index": 3255,
+        "msgid": "FORM P-2 · %s",
+        "before": "表格 P-2 · %s",
+        "after": "P-2 表格 · %s",
+        "reason": "form-designation",
+        "zwspAdded": 0
+      },
+      {
+        "index": 3544,
+        "msgid": "FORM F-2A\nSHEET %d OF 2",
+        "before": "表格 F-2A\n第 %d / 2 页",
+        "after": "F-2A 表格\n第 %d 页，共 2 页",
+        "reason": "form-designation-native-page",
+        "zwspAdded": 1
+      },
+      {
+        "index": 6137,
+        "msgid": "FORM F-2A · SHEET %d OF 2",
+        "before": "表格 F-2A · 第 %d / 2 页",
+        "after": "F-2A 表格 · 第 %d 页，共 2 页",
+        "reason": "form-designation-native-page",
+        "zwspAdded": 1
+      },
+      {
+        "index": 6138,
+        "msgid": "FORM P-1 · %s",
+        "before": "表格 P-1 · %s",
+        "after": "P-1 表格 · %s",
+        "reason": "form-designation",
+        "zwspAdded": 0
+      },
+      {
+        "index": 3367,
+        "msgid": "The operation has a limit of %d battles. If the limit is reached, control of the sectors decides the outcome.",
+        "before": "此行动上限为 %d 场战斗。若达到上限，将由扇区控制权决定胜负。",
+        "after": "本次行动最多进行 %d 场战斗。若达到上限，将由扇区控制权决定胜负。",
+        "reason": "native-wording",
+        "zwspAdded": 10
+      }
+    ]
+  },
+  "v105": {
+    "schema": "steel-wolverines-cua-front-terms-v1",
+    "generatedAt": "2026-12-27T09:16:07.489Z",
+    "release": "v1.0.5",
+    "sourceReview": "real installed v1.0.4 EXE CUA screenshot _work/diagnostics/cua-recheck-v103/v104-06-generated-setup.webp",
+    "baseline": {
+      "path": "_work/build/layers/cua-front-pre-v105.zh.po",
+      "bytes": 1653621,
+      "sha256": "052d4055c10685ca380a405f5c3c4fc874c5d155913d88c2e7b9af02c6fcf2d8"
+    },
+    "output": {
+      "path": "_work/build/zh.po",
+      "bytes": 1655023,
+      "sha256": "851455e9cdd077b897c620c3048711ce16a2756f4cdf788aadd591b6e918b61e",
+      "entries": 11650
+    },
+    "counts": {
+      "revised": 3,
+      "added": 37,
+      "operationNames": 10,
+      "sectorNames": 20,
+      "sizeLabels": 3,
+      "consoleKeys": 4
+    },
+    "changes": [
+      {
+        "index": 1979,
+        "msgid": "REROLL",
+        "before": "重掷",
+        "after": "重新生成",
+        "reason": "native-generated-front-control"
+      },
+      {
+        "index": 2664,
+        "msgid": "REROLL SEED",
+        "before": "重掷种子",
+        "after": "重新生成种子",
+        "reason": "native-generated-front-control"
+      },
+      {
+        "index": 9112,
+        "msgid": "Reroll the front",
+        "before": "重掷前线",
+        "after": "重新生成战线",
+        "reason": "native-generated-front-control"
+      }
+    ],
+    "additions": [
+      {
+        "msgid": "◂ SECT",
+        "msgstr": "◂ 扇区",
+        "category": "generated-front-control"
+      },
+      {
+        "msgid": "SECT ▸",
+        "msgstr": "扇区 ▸",
+        "category": "generated-front-control"
+      },
+      {
+        "msgid": "CONT",
+        "msgstr": "等高线",
+        "category": "generated-front-control"
+      },
+      {
+        "msgid": "ABANDON",
+        "msgstr": "放弃",
+        "category": "generated-front-control"
+      },
+      {
+        "msgid": "SMALL · 2 KM",
+        "msgstr": "小 · 2 公里",
+        "category": "generated-front-size-distance"
+      },
+      {
+        "msgid": "MEDIUM · 3 KM",
+        "msgstr": "中 · 3 公里",
+        "category": "generated-front-size-distance"
+      },
+      {
+        "msgid": "LARGE · 4 KM",
+        "msgstr": "大 · 4 公里",
+        "category": "generated-front-size-distance"
+      },
+      {
+        "msgid": "IRON GATE",
+        "msgstr": "铁闸",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "GREY HERON",
+        "msgstr": "苍鹭",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "NORTH WIND",
+        "msgstr": "北风",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "STEEL RAIN",
+        "msgstr": "钢雨",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "AMBER LINE",
+        "msgstr": "琥珀防线",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "BLACK FORD",
+        "msgstr": "黑渡",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "WINTER OAK",
+        "msgstr": "冬橡",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "RED BRIDGE",
+        "msgstr": "红桥",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "LONG SHADOW",
+        "msgstr": "长影",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "SILENT RIVER",
+        "msgstr": "静河",
+        "category": "operation-codename"
+      },
+      {
+        "msgid": "ALDER",
+        "msgstr": "桤木",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "BIRCH",
+        "msgstr": "白桦",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "CEDAR",
+        "msgstr": "雪松",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "DOGWOOD",
+        "msgstr": "山茱萸",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "ELM",
+        "msgstr": "榆树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "FIR",
+        "msgstr": "冷杉",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "GORSE",
+        "msgstr": "荆豆",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "HAZEL",
+        "msgstr": "榛树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "IVY",
+        "msgstr": "常春藤",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "JUNIPER",
+        "msgstr": "杜松",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "LARCH",
+        "msgstr": "落叶松",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "MAPLE",
+        "msgstr": "枫树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "OAK",
+        "msgstr": "橡树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "PINE",
+        "msgstr": "松树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "ROWAN",
+        "msgstr": "花楸",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "SPRUCE",
+        "msgstr": "云杉",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "THORN",
+        "msgstr": "荆棘",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "WILLOW",
+        "msgstr": "柳树",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "YEW",
+        "msgstr": "紫杉",
+        "category": "sector-codename"
+      },
+      {
+        "msgid": "ASPEN",
+        "msgstr": "白杨",
+        "category": "sector-codename"
+      }
+    ],
+    "terminologyNote": "GREY HERON is localized as 苍鹭, the standard Chinese bird name, used as an operation codename."
+  }
+}

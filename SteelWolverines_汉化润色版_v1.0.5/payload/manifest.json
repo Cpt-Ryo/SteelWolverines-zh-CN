@@ -1,0 +1,187 @@
+{
+  "schema": "steel-wolverines-append-patch-v1",
+  "formatVersion": 3,
+  "version": "1.0.5",
+  "targetGameBuild": "0.8.6.2",
+  "alignment": 16,
+  "compressionHint": {
+    "rawGdcBytes": 1266286,
+    "zlib9GdcBytes": 1258287
+  },
+  "original": {
+    "size": 844024332,
+    "sha256": "672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da",
+    "dirOffset": 843370080,
+    "dirBytes": 654252,
+    "entryCount": 5950,
+    "fileBase": 112
+  },
+  "patched": {
+    "size": 845944988,
+    "growth": 1920656,
+    "dirOffset": 845290736,
+    "sha256": "98a15529891cec77afc73598ef14dc73cb2d797145857be44d9464f3c20e7056"
+  },
+  "scripts": [
+    {
+      "order": 0,
+      "path": "src/core/main.gdc",
+      "file": "payload/scripts/main.gdc",
+      "absoluteOffset": 844024336,
+      "relativeOffset": 844024224,
+      "size": 753130,
+      "md5": "d22a2e9db563b2e7b98e9ff0388c70f8",
+      "sha256": "f63ac6d039c8e85fd5fca23bd67e9d9f72eff276c676d6e16fe64187ee7436a9"
+    },
+    {
+      "order": 1,
+      "path": "src/core/mission_manager.gdc",
+      "file": "payload/scripts/mission_manager.gdc",
+      "absoluteOffset": 844777472,
+      "relativeOffset": 844777360,
+      "size": 111781,
+      "md5": "a3cdb70acf3feb58b5d79e22f58e6496",
+      "sha256": "ef36f559b7994006e5eaab963d50530a8a4e969f4b26fa2774d2f9d55a18ef8c"
+    },
+    {
+      "order": 2,
+      "path": "src/data/armour_rack.gdc",
+      "file": "payload/scripts/armour_rack.gdc",
+      "absoluteOffset": 844889264,
+      "relativeOffset": 844889152,
+      "size": 2191,
+      "md5": "28e4ba69ee3f6bb29099e0518a9a2a39",
+      "sha256": "c1b137fc7b6c87eced43a41f72ec8f0a62af7c69f50fb507f6cc1179152c7bbd"
+    },
+    {
+      "order": 3,
+      "path": "src/ui/battle_overview.gdc",
+      "file": "payload/scripts/battle_overview.gdc",
+      "absoluteOffset": 844891456,
+      "relativeOffset": 844891344,
+      "size": 28405,
+      "md5": "1cfee953af77ee90cfc58e3f6262a16c",
+      "sha256": "50c47f5a62087194a0af07698006f34321f33f05b309fcbe1a1843e202b65af8"
+    },
+    {
+      "order": 4,
+      "path": "src/ui/bms_console.gdc",
+      "file": "payload/scripts/bms_console.gdc",
+      "absoluteOffset": 844919872,
+      "relativeOffset": 844919760,
+      "size": 14345,
+      "md5": "fb5582aa01a00f5282ffaefd31e98ac4",
+      "sha256": "8ebc4db29d3e95fbf671125774a9dd62db0914bb11857654745e79fac148f11b"
+    },
+    {
+      "order": 5,
+      "path": "src/ui/briefing_plan_map.gdc",
+      "file": "payload/scripts/briefing_plan_map.gdc",
+      "absoluteOffset": 844934224,
+      "relativeOffset": 844934112,
+      "size": 30287,
+      "md5": "55eba8ba09546fb45017e4d7986cc81a",
+      "sha256": "9395e7cfe1363d16d8eca980004550a56c49059b86c15b0dd9d5307d27437f00"
+    },
+    {
+      "order": 6,
+      "path": "src/ui/campaign_board.gdc",
+      "file": "payload/scripts/campaign_board.gdc",
+      "absoluteOffset": 844964512,
+      "relativeOffset": 844964400,
+      "size": 33711,
+      "md5": "aa551a804bc7b2037f95127f13622fdf",
+      "sha256": "d17c102d209e93fef37bba6bcf17e16b96f968c707e00d39a41eb7796c24f410"
+    },
+    {
+      "order": 7,
+      "path": "src/ui/cdu_panel.gdc",
+      "file": "payload/scripts/cdu_panel.gdc",
+      "absoluteOffset": 844998224,
+      "relativeOffset": 844998112,
+      "size": 34789,
+      "md5": "6f066e6d527ade5ee99735454d5ecfe3",
+      "sha256": "18d7119d281635cbdf9a079fadcd119ae67ff7929d413e8f1b1de9211a5be188"
+    },
+    {
+      "order": 8,
+      "path": "src/ui/combat_guide.gdc",
+      "file": "payload/scripts/combat_guide.gdc",
+      "absoluteOffset": 845033024,
+      "relativeOffset": 845032912,
+      "size": 56260,
+      "md5": "73d72a9e481da77713cada93fff617e8",
+      "sha256": "25dd58704af5bdcdc0fc80e596eb0a3503a4a8f0cd2bb62efca11f02e1800086"
+    },
+    {
+      "order": 9,
+      "path": "src/ui/generated_campaign_screen.gdc",
+      "file": "payload/scripts/generated_campaign_screen.gdc",
+      "absoluteOffset": 845089296,
+      "relativeOffset": 845089184,
+      "size": 48174,
+      "md5": "a404c49d167d4149d8862b1273b78eeb",
+      "sha256": "8434e79d9a949b6d72c7b36685e0569a03a68fd2a29a3352abb697860045c928"
+    },
+    {
+      "order": 10,
+      "path": "src/ui/main_menu.gdc",
+      "file": "payload/scripts/main_menu.gdc",
+      "absoluteOffset": 845137472,
+      "relativeOffset": 845137360,
+      "size": 35895,
+      "md5": "b5391a368d620bf4487a702402fb3e56",
+      "sha256": "ec6e9b05f546dba465dd2c369e93f8288b46ecf8611e447faedecdd809174861"
+    },
+    {
+      "order": 11,
+      "path": "src/ui/menu_console.gdc",
+      "file": "payload/scripts/menu_console.gdc",
+      "absoluteOffset": 845173376,
+      "relativeOffset": 845173264,
+      "size": 10440,
+      "md5": "80cc8afb9679d64d4db6d9a5ab9fd189",
+      "sha256": "9a01f64d66303f55f37e4632cddc0d073ceee7eb01d5b37b88118ead6d494539"
+    },
+    {
+      "order": 12,
+      "path": "src/ui/mission_briefing.gdc",
+      "file": "payload/scripts/mission_briefing.gdc",
+      "absoluteOffset": 845183824,
+      "relativeOffset": 845183712,
+      "size": 42763,
+      "md5": "fac179f349e860124b116596dc35aa37",
+      "sha256": "a845bf6a0d8aa58f3626270ddf1bedbe7036e5396170b642361ca652da4aac2f"
+    },
+    {
+      "order": 13,
+      "path": "src/ui/scenario_board.gdc",
+      "file": "payload/scripts/scenario_board.gdc",
+      "absoluteOffset": 845226592,
+      "relativeOffset": 845226480,
+      "size": 13959,
+      "md5": "c5e7dc0e20f989842209e912c79ff5c1",
+      "sha256": "eaf9aff1fff2fec3e1efcbfc0a84fad37223e97d8681259a9d739d64c8f21bb0"
+    },
+    {
+      "order": 14,
+      "path": "src/ui/skirmish_board.gdc",
+      "file": "payload/scripts/skirmish_board.gdc",
+      "absoluteOffset": 845240560,
+      "relativeOffset": 845240448,
+      "size": 31106,
+      "md5": "71899193e6bc9406a0e8a3250726e1d5",
+      "sha256": "51e15c833e072e49be302c7986927add7ab140f0e04181792a896ef413563055"
+    },
+    {
+      "order": 15,
+      "path": "src/ui/status_lamp_strip.gdc",
+      "file": "payload/scripts/status_lamp_strip.gdc",
+      "absoluteOffset": 845271680,
+      "relativeOffset": 845271568,
+      "size": 19050,
+      "md5": "32585c9da5ada5359cc37b4a466c4cc8",
+      "sha256": "fc82dfb50bc3a134b463c071e7b09f2c9c95d9d4adcd2eed3f398f3767eebd7f"
+    }
+  ]
+}
